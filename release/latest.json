@@ -1,7 +1,7 @@
 {
-  "version": "1.3.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.3/FubukiDriverUpdater.exe",
-  "sha256": "6440F993F093E8AE391344D473E4F39FF0A1400E426D605987E10D3A3A33FDCC",
-  "notes": "Find the app now also searches your Downloads, Desktop and Documents folders and your other drives, to catch portable tools.\nIf no app seems to use an identified shared driver like inpoutx64, Find the app offers to disable it \u2014 undo any time from History.",
+  "version": "1.3.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.4/FubukiDriverUpdater.exe",
+  "sha256": "6EDFBF2D7359B890117CC552B55B46D579417E9B98ED8F00339C0811C9EA32C0",
+  "notes": "Find the app now checks which running programs have the driver open right now.\nIt explains how the driver starts \u2014 \"manual start + running\" means a program loaded it since the last restart.\nIt shows install records from the Windows event log and when the driver's settings last changed.\nClearer wording when no app is found: \"couldn't find\" isn't the same as \"none exists\".",
   "released": "2026-11-27"
 }

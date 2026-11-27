@@ -1,7 +1,16 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-11-27",
   "entries": [
+    {
+      "pattern": "^mimkrnl$|mimkrnl\\.sys",
+      "product": "Macrium Reflect (image mounter)",
+      "group": "Backup software",
+      "note": "Driver Macrium Reflect uses to open backup images as drives so you can browse them in File Explorer. It's set to start only when needed. If Macrium Reflect is no longer installed, it's a leftover.",
+      "programMatch": "Macrium",
+      "updateUrl": "https://www.macrium.com/products/home",
+      "canRemove": true
+    },
     {
       "pattern": "^vgk$|\\\\riot vanguard\\\\",
       "product": "Riot Vanguard",
@@ -61,7 +70,7 @@
       "pattern": "^xhunter1$|xhunter1\\.sys",
       "product": "XIGNCODE3 anti-cheat (Wellbia)",
       "group": "Anti-cheat",
-      "note": "Anti-cheat driver used by some games (mostly Korean-published titles). It\u0027s commonly left behind after the game is uninstalled. If a game you still play needs it, the game reinstalls it the next time it launches.",
+      "note": "Anti-cheat driver used by some games (mostly Korean-published titles). It's commonly left behind after the game is uninstalled. If a game you still play needs it, the game reinstalls it the next time it launches.",
       "programMatch": "",
       "updateUrl": "",
       "canRemove": true,
@@ -71,18 +80,18 @@
     {
       "pattern": "^rtcore64$|rtcore64\\.sys",
       "product": "MSI Afterburner (RTCore64)",
-      "group": "Overclocking \u0026 hardware-monitoring tools",
-      "note": "Hardware-access driver installed by MSI Afterburner. Versions of RTCore64 have been abused by malware (CVE-2019-16098), and it prevents Windows\u0027 Memory integrity from turning on.",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "Hardware-access driver installed by MSI Afterburner. Versions of RTCore64 have been abused by malware (CVE-2019-16098), and it prevents Windows' Memory integrity from turning on.",
       "programMatch": "MSI Afterburner",
       "updateUrl": "https://www.msi.com/Landing/afterburner/graphics-cards",
       "extraSourceLabel": "CVE-2019-16098 (NIST)",
       "extraSourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-16098"
     },
     {
-      "pattern": "^cpuz\\d\u002B$|\\\\cpuid software\\\\",
+      "pattern": "^cpuz\\d+$|\\\\cpuid software\\\\",
       "product": "CPUID / CPU-Z hardware monitor",
-      "group": "Overclocking \u0026 hardware-monitoring tools",
-      "note": "Loaded by CPU-Z, HWMonitor, or another app that bundles the CPUID monitoring kit. It\u0027s loaded on demand while that app runs.",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "Loaded by CPU-Z, HWMonitor, or another app that bundles the CPUID monitoring kit. It's loaded on demand while that app runs.",
       "programMatch": "CPU-Z|HWMonitor|CPUID",
       "updateUrl": "https://www.cpuid.com/softwares/cpu-z.html",
       "extraSourceLabel": "",
@@ -91,8 +100,8 @@
     {
       "pattern": "\\\\evga\\\\",
       "product": "EVGA Precision",
-      "group": "Overclocking \u0026 hardware-monitoring tools",
-      "note": "Installed by EVGA Precision, EVGA\u0027s graphics card tuning tool. EVGA has left the graphics card business; if your card isn\u0027t an EVGA card you don\u0027t need it.",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "Installed by EVGA Precision, EVGA's graphics card tuning tool. EVGA has left the graphics card business; if your card isn't an EVGA card you don't need it.",
       "programMatch": "EVGA Precision",
       "updateUrl": "",
       "canRemove": true,
@@ -102,7 +111,7 @@
     {
       "pattern": "winring0",
       "product": "WinRing0",
-      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "group": "Overclocking & hardware-monitoring tools",
       "note": "Old hardware-access driver bundled by many fan, RGB and monitoring tools. It is widely listed as vulnerable \u2014 update or remove the app that installed it.",
       "programMatch": "",
       "updateUrl": "",
@@ -112,7 +121,7 @@
     {
       "pattern": "hwinfo",
       "product": "HWiNFO",
-      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "group": "Overclocking & hardware-monitoring tools",
       "note": "Hardware-monitoring driver loaded by HWiNFO while it runs. A copy in a Temp folder means it was started from a portable/temporary copy.",
       "programMatch": "HWiNFO",
       "updateUrl": "https://www.hwinfo.com/download/",
@@ -122,7 +131,7 @@
     {
       "pattern": "ryzenmasterdriver",
       "product": "AMD Ryzen Master",
-      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "group": "Overclocking & hardware-monitoring tools",
       "note": "Installed by AMD Ryzen Master for CPU tuning.",
       "programMatch": "Ryzen Master",
       "updateUrl": "https://www.amd.com/en/products/software/ryzen-master.html",
@@ -133,7 +142,7 @@
       "pattern": "^inpoutx?(32|64)?$|inpoutx?(32|64)\\.sys",
       "product": "InpOut32/64 port-access library",
       "group": "Hardware-access libraries",
-      "note": "A generic driver that lets programs read and write hardware ports directly. Fan controllers, LED tools, some hardware monitors and older software bundle it. Because any of those may depend on it, this app won\u0027t remove it for you.",
+      "note": "A generic driver that lets programs read and write hardware ports directly. Fan controllers, LED tools, some hardware monitors and older software bundle it. Because any of those may depend on it, this app won't remove it for you.",
       "programMatch": "",
       "updateUrl": "",
       "extraSourceLabel": "",
@@ -142,8 +151,8 @@
     {
       "pattern": "googlehaxm|aehd|gvm\\.sys",
       "product": "Android Emulator hypervisor (Google)",
-      "group": "Android emulators \u0026 virtual machines",
-      "note": "Hypervisor driver used by Google\u0027s Android Emulator (Android Studio) and some emulator apps.",
+      "group": "Android emulators & virtual machines",
+      "note": "Hypervisor driver used by Google's Android Emulator (Android Studio) and some emulator apps.",
       "programMatch": "Android Emulator|Android Studio",
       "updateUrl": "",
       "extraSourceLabel": "",
@@ -152,7 +161,7 @@
     {
       "pattern": "bluestacks|bstkdrv",
       "product": "BlueStacks",
-      "group": "Android emulators \u0026 virtual machines",
+      "group": "Android emulators & virtual machines",
       "note": "Hypervisor driver for the BlueStacks Android emulator.",
       "programMatch": "^BlueStacks",
       "updateUrl": "",
@@ -162,7 +171,7 @@
     {
       "pattern": "mumuvmm",
       "product": "MuMu Player",
-      "group": "Android emulators \u0026 virtual machines",
+      "group": "Android emulators & virtual machines",
       "note": "Hypervisor driver for the MuMu Android emulator.",
       "programMatch": "MuMu",
       "updateUrl": "",
@@ -172,7 +181,7 @@
     {
       "pattern": "^vbox(drv|sup|netlwf|usbmon)|\\\\virtualbox\\\\",
       "product": "VirtualBox",
-      "group": "Android emulators \u0026 virtual machines",
+      "group": "Android emulators & virtual machines",
       "note": "Virtual machine driver for Oracle VirtualBox.",
       "programMatch": "VirtualBox",
       "updateUrl": "",
@@ -182,7 +191,7 @@
     {
       "pattern": "^vmx86$|^vmci$|\\\\vmware\\\\",
       "product": "VMware",
-      "group": "Android emulators \u0026 virtual machines",
+      "group": "Android emulators & virtual machines",
       "note": "Virtual machine driver for VMware.",
       "programMatch": "VMware",
       "updateUrl": "",
@@ -192,7 +201,7 @@
     {
       "pattern": "\\\\ldplayer|ldvbox",
       "product": "LDPlayer",
-      "group": "Android emulators \u0026 virtual machines",
+      "group": "Android emulators & virtual machines",
       "note": "Hypervisor driver for the LDPlayer Android emulator.",
       "programMatch": "LDPlayer",
       "updateUrl": "",
@@ -202,7 +211,7 @@
     {
       "pattern": "nox(vbox|vmm)|\\\\nox\\\\",
       "product": "NoxPlayer",
-      "group": "Android emulators \u0026 virtual machines",
+      "group": "Android emulators & virtual machines",
       "note": "Hypervisor driver for the Nox Android emulator.",
       "programMatch": "Nox",
       "updateUrl": "",
@@ -212,7 +221,7 @@
     {
       "pattern": "corsair",
       "product": "Corsair iCUE",
-      "group": "RGB \u0026 peripheral software",
+      "group": "RGB & peripheral software",
       "note": "Drivers for Corsair devices and iCUE lighting control.",
       "programMatch": "iCUE|Corsair",
       "updateUrl": "",
@@ -252,7 +261,7 @@
     {
       "pattern": "^logi_|\\\\logitech\\\\|lghub",
       "product": "Logitech G HUB",
-      "group": "RGB \u0026 peripheral software",
+      "group": "RGB & peripheral software",
       "note": "Drivers for Logitech G devices and lighting.",
       "programMatch": "G HUB|Logitech G",
       "updateUrl": "",
@@ -262,7 +271,7 @@
     {
       "pattern": "^rz|razer",
       "product": "Razer Synapse",
-      "group": "RGB \u0026 peripheral software",
+      "group": "RGB & peripheral software",
       "note": "Drivers for Razer devices and lighting.",
       "programMatch": "Razer Synapse",
       "updateUrl": "",
@@ -272,7 +281,7 @@
     {
       "pattern": "asusgio|lightingservice|\\\\aura\\\\|armoury",
       "product": "ASUS Aura / Armoury Crate",
-      "group": "RGB \u0026 peripheral software",
+      "group": "RGB & peripheral software",
       "note": "ASUS lighting and Armoury Crate drivers.",
       "programMatch": "Armoury Crate|AURA",
       "updateUrl": "",
@@ -282,7 +291,7 @@
     {
       "pattern": "steelseries",
       "product": "SteelSeries GG",
-      "group": "RGB \u0026 peripheral software",
+      "group": "RGB & peripheral software",
       "note": "Drivers for SteelSeries devices.",
       "programMatch": "SteelSeries",
       "updateUrl": "",
@@ -292,7 +301,7 @@
     {
       "pattern": "^msio$|msio64",
       "product": "MSIO (lighting/monitoring kit)",
-      "group": "RGB \u0026 peripheral software",
+      "group": "RGB & peripheral software",
       "note": "Hardware-access driver bundled by some ASUS/MSI lighting and monitoring utilities.",
       "programMatch": "",
       "updateUrl": "",

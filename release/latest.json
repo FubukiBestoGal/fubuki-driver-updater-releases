@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.2.1/FubukiDriverUpdater.exe",
-  "sha256": "59BDE83A3916029B62AE414C817A487C1285C22FEBD807783A62F8463CFD7981",
-  "notes": "Driver Health no longer flags drivers that ship with Windows as unidentified, knows more apps (ACE anti-cheat, HWiNFO, Proton VPN, WireGuard, Revo Uninstaller), and the Wi-Fi + Bluetooth pairing warning now shows.",
-  "released": "2026-11-26"
+  "version": "1.2.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.2.2/FubukiDriverUpdater.exe",
+  "sha256": "BF2787DC66C8125FC4BDCDEEC933DCBE3AA366C39B89CFEFC0E2855EB6679799",
+  "notes": "Fixes the Intel Ethernet update being skipped (the safety check now matches devices the same way Windows does) and confirms driver installs automatically after a restart.",
+  "released": "2026-11-27"
 }

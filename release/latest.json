@@ -1,0 +1,7 @@
+{
+  "version": "1.2.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.2.0/FubukiDriverUpdater.exe",
+  "sha256": "673159E8A2F726CC4F9A6997CF5C0E1C7B78A03AEFD189ADAF71E7584C141CB8",
+  "notes": "One-click app updates, fixed ASUS and Microsoft Update Catalog checks, and Driver Health actions with Investigate links and the UNIDENTIFIED tag.",
+  "released": "2026-11-26"
+}

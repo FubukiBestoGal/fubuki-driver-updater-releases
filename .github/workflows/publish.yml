@@ -1,0 +1,30 @@
+name: Publish release
+# Pushing a new build into release/ publishes it as a GitHub Release.
+# The app checks releases/latest/download/latest.json for updates.
+on:
+  push:
+    branches: [main]
+    paths: ['release/latest.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify checksum and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(jq -r .version release/latest.json)
+          EXPECTED=$(jq -r .sha256 release/latest.json | tr a-f A-F)
+          ACTUAL=$(sha256sum release/FubukiDriverUpdater.exe | cut -d' ' -f1 | tr a-f A-F)
+          if [ "$EXPECTED" != "$ACTUAL" ]; then echo "Checksum mismatch: $EXPECTED vs $ACTUAL"; exit 1; fi
+          NOTES=$(jq -r .notes release/latest.json)
+          if gh release view "v$VERSION" >/dev/null 2>&1; then
+            gh release upload "v$VERSION" release/FubukiDriverUpdater.exe release/latest.json --clobber
+          else
+            gh release create "v$VERSION" release/FubukiDriverUpdater.exe release/latest.json \
+              --title "Fubuki Driver Updater $VERSION" --notes "$NOTES" --latest
+          fi

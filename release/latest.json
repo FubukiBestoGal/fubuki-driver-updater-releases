@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.1/FubukiDriverUpdater.exe",
-  "sha256": "BC4D6FAC9381F591BB756CC445B47D88557716A5F9DEF7E6B50A8F30924B75BE",
-  "notes": "Find the app is faster and shows \"Searching\u2026\" on the button while it works; repeat clicks no longer stack up popups.\nNew Find the app clue: program folders created the same day as the driver (catches installers that don't record an install date).",
+  "version": "1.3.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.2/FubukiDriverUpdater.exe",
+  "sha256": "F95FD6B65ABF455A42D0C44331AB9486386E6D1851F591831F272730570B7A01",
+  "notes": "Find the app is faster, shows \"Searching\u2026\" while it works, and no longer stacks up popups.\nNew Find the app clue: program folders created the same day as the driver.\nDriver Health flags known leftover drivers in Windows' driver folder when their app is gone (e.g. Macrium Reflect's image mounter).",
   "released": "2026-11-27"
 }

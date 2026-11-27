@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "updated": "2026-11-27",
+  "entries": [
+    {
+      "pattern": "^vgk$|\\\\riot vanguard\\\\",
+      "product": "Riot Vanguard",
+      "group": "Anti-cheat",
+      "note": "Required by Riot games (Valorant, League of Legends).",
+      "knownGood": true,
+      "programMatch": "Riot Vanguard",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "easyanticheat",
+      "product": "Easy Anti-Cheat",
+      "group": "Anti-cheat",
+      "note": "Required by games that use Easy Anti-Cheat.",
+      "knownGood": true,
+      "programMatch": "",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^ace-base$|ace-base\\.sys|\\\\anticheatexpert\\\\",
+      "product": "Anti-Cheat Expert (ACE, Tencent)",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat used by a number of online games. Games that use it reinstall it when they launch.",
+      "knownGood": true,
+      "programMatch": "",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^bedaisy$|battleye",
+      "product": "BattlEye",
+      "group": "Anti-cheat",
+      "note": "Required by games that use BattlEye.",
+      "knownGood": true,
+      "programMatch": "",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "faceit",
+      "product": "FACEIT Anti-Cheat",
+      "group": "Anti-cheat",
+      "note": "Required by the FACEIT client.",
+      "knownGood": true,
+      "programMatch": "FACEIT",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^xhunter1$|xhunter1\\.sys",
+      "product": "XIGNCODE3 anti-cheat (Wellbia)",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat driver used by some games (mostly Korean-published titles). It\u0027s commonly left behind after the game is uninstalled. If a game you still play needs it, the game reinstalls it the next time it launches.",
+      "programMatch": "",
+      "updateUrl": "",
+      "canRemove": true,
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^rtcore64$|rtcore64\\.sys",
+      "product": "MSI Afterburner (RTCore64)",
+      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "note": "Hardware-access driver installed by MSI Afterburner. Versions of RTCore64 have been abused by malware (CVE-2019-16098), and it prevents Windows\u0027 Memory integrity from turning on.",
+      "programMatch": "MSI Afterburner",
+      "updateUrl": "https://www.msi.com/Landing/afterburner/graphics-cards",
+      "extraSourceLabel": "CVE-2019-16098 (NIST)",
+      "extraSourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-16098"
+    },
+    {
+      "pattern": "^cpuz\\d\u002B$|\\\\cpuid software\\\\",
+      "product": "CPUID / CPU-Z hardware monitor",
+      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "note": "Loaded by CPU-Z, HWMonitor, or another app that bundles the CPUID monitoring kit. It\u0027s loaded on demand while that app runs.",
+      "programMatch": "CPU-Z|HWMonitor|CPUID",
+      "updateUrl": "https://www.cpuid.com/softwares/cpu-z.html",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "\\\\evga\\\\",
+      "product": "EVGA Precision",
+      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "note": "Installed by EVGA Precision, EVGA\u0027s graphics card tuning tool. EVGA has left the graphics card business; if your card isn\u0027t an EVGA card you don\u0027t need it.",
+      "programMatch": "EVGA Precision",
+      "updateUrl": "",
+      "canRemove": true,
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "winring0",
+      "product": "WinRing0",
+      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "note": "Old hardware-access driver bundled by many fan, RGB and monitoring tools. It is widely listed as vulnerable \u2014 update or remove the app that installed it.",
+      "programMatch": "",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "hwinfo",
+      "product": "HWiNFO",
+      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "note": "Hardware-monitoring driver loaded by HWiNFO while it runs. A copy in a Temp folder means it was started from a portable/temporary copy.",
+      "programMatch": "HWiNFO",
+      "updateUrl": "https://www.hwinfo.com/download/",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "ryzenmasterdriver",
+      "product": "AMD Ryzen Master",
+      "group": "Overclocking \u0026 hardware-monitoring tools",
+      "note": "Installed by AMD Ryzen Master for CPU tuning.",
+      "programMatch": "Ryzen Master",
+      "updateUrl": "https://www.amd.com/en/products/software/ryzen-master.html",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^inpoutx?(32|64)?$|inpoutx?(32|64)\\.sys",
+      "product": "InpOut32/64 port-access library",
+      "group": "Hardware-access libraries",
+      "note": "A generic driver that lets programs read and write hardware ports directly. Fan controllers, LED tools, some hardware monitors and older software bundle it. Because any of those may depend on it, this app won\u0027t remove it for you.",
+      "programMatch": "",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "googlehaxm|aehd|gvm\\.sys",
+      "product": "Android Emulator hypervisor (Google)",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Hypervisor driver used by Google\u0027s Android Emulator (Android Studio) and some emulator apps.",
+      "programMatch": "Android Emulator|Android Studio",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "bluestacks|bstkdrv",
+      "product": "BlueStacks",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Hypervisor driver for the BlueStacks Android emulator.",
+      "programMatch": "^BlueStacks",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "mumuvmm",
+      "product": "MuMu Player",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Hypervisor driver for the MuMu Android emulator.",
+      "programMatch": "MuMu",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^vbox(drv|sup|netlwf|usbmon)|\\\\virtualbox\\\\",
+      "product": "VirtualBox",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Virtual machine driver for Oracle VirtualBox.",
+      "programMatch": "VirtualBox",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^vmx86$|^vmci$|\\\\vmware\\\\",
+      "product": "VMware",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Virtual machine driver for VMware.",
+      "programMatch": "VMware",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "\\\\ldplayer|ldvbox",
+      "product": "LDPlayer",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Hypervisor driver for the LDPlayer Android emulator.",
+      "programMatch": "LDPlayer",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "nox(vbox|vmm)|\\\\nox\\\\",
+      "product": "NoxPlayer",
+      "group": "Android emulators \u0026 virtual machines",
+      "note": "Hypervisor driver for the Nox Android emulator.",
+      "programMatch": "Nox",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "corsair",
+      "product": "Corsair iCUE",
+      "group": "RGB \u0026 peripheral software",
+      "note": "Drivers for Corsair devices and iCUE lighting control.",
+      "programMatch": "iCUE|Corsair",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "protonvpn",
+      "product": "Proton VPN",
+      "group": "VPN",
+      "note": "Network filter driver Proton VPN uses for its kill switch and split tunnelling.",
+      "programMatch": "Proton VPN",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^wireguard$|wireguard\\.sys",
+      "product": "WireGuard VPN tunnel",
+      "group": "VPN",
+      "note": "VPN tunnel driver used by WireGuard and by VPN apps built on it (Proton VPN, Mullvad and others).",
+      "programMatch": "Proton VPN|WireGuard|Mullvad",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "revoprocessdetector",
+      "product": "Revo Uninstaller",
+      "group": "Utility",
+      "note": "Helper driver Revo Uninstaller uses to watch installations so it can remove leftovers later.",
+      "programMatch": "Revo Uninstaller",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^logi_|\\\\logitech\\\\|lghub",
+      "product": "Logitech G HUB",
+      "group": "RGB \u0026 peripheral software",
+      "note": "Drivers for Logitech G devices and lighting.",
+      "programMatch": "G HUB|Logitech G",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^rz|razer",
+      "product": "Razer Synapse",
+      "group": "RGB \u0026 peripheral software",
+      "note": "Drivers for Razer devices and lighting.",
+      "programMatch": "Razer Synapse",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "asusgio|lightingservice|\\\\aura\\\\|armoury",
+      "product": "ASUS Aura / Armoury Crate",
+      "group": "RGB \u0026 peripheral software",
+      "note": "ASUS lighting and Armoury Crate drivers.",
+      "programMatch": "Armoury Crate|AURA",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "steelseries",
+      "product": "SteelSeries GG",
+      "group": "RGB \u0026 peripheral software",
+      "note": "Drivers for SteelSeries devices.",
+      "programMatch": "SteelSeries",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "^msio$|msio64",
+      "product": "MSIO (lighting/monitoring kit)",
+      "group": "RGB \u0026 peripheral software",
+      "note": "Hardware-access driver bundled by some ASUS/MSI lighting and monitoring utilities.",
+      "programMatch": "",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    },
+    {
+      "pattern": "avolute|nahimic",
+      "product": "Nahimic / ASUS Sonic Studio",
+      "group": "Audio enhancers",
+      "note": "Virtual audio driver for Nahimic or ASUS Sonic Studio effects.",
+      "programMatch": "Nahimic|Sonic Studio",
+      "updateUrl": "",
+      "extraSourceLabel": "",
+      "extraSourceUrl": ""
+    }
+  ]
+}

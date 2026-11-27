@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.0/FubukiDriverUpdater.exe",
-  "sha256": "1E8E343B5348581F9902127CADF0DB5DCF011FFF136C5365910235226DB4F7A8",
-  "notes": "Never interrupts you: automatic installs wait while a game or fullscreen app is running, then happen once the PC is idle.\nOnline driver database: Driver Health learns new drivers without needing an app update.\nFind the app: names the program behind shared or unidentified drivers like inpoutx64.\nWhat's new: this window, shown once after each update.\nAutomatic cleanup of old downloads (driver backups are always kept).\nAMD chipset and AMD Software checks (report only).\nMSI and Gigabyte motherboard support pages, plus ASUS; ASRock boards get a link.",
+  "version": "1.3.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.1/FubukiDriverUpdater.exe",
+  "sha256": "BC4D6FAC9381F591BB756CC445B47D88557716A5F9DEF7E6B50A8F30924B75BE",
+  "notes": "Find the app is faster and shows \"Searching\u2026\" on the button while it works; repeat clicks no longer stack up popups.\nNew Find the app clue: program folders created the same day as the driver (catches installers that don't record an install date).",
   "released": "2026-11-27"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.3.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.6/FubukiDriverUpdater.exe",
-  "sha256": "97134A78513007F385176937F12B58ECEA93682EA1751AE656550F1A9A93DBBD",
-  "notes": "Fixed Find the app's \"in use right now\" check, which couldn't read open files.",
+  "version": "1.3.7",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.7/FubukiDriverUpdater.exe",
+  "sha256": "6B5104178BFF1355C4A5615972B259196ACD46ADCBB90EB6AC04467CB9965956",
+  "notes": "Side-effect watch: for 14 days after you disable or remove a driver, scans check Windows' logs for errors naming it and for programs that start crashing. Anything suspicious shows up with a one-click Undo.\nFixed Find the app's \"in use right now\" check.",
   "released": "2026-11-28"
 }

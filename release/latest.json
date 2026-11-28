@@ -1,7 +1,7 @@
 {
-  "version": "1.3.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.5/FubukiDriverUpdater.exe",
-  "sha256": "DBC794BFB0EE9A6CCB28B3FD3143C1C091664DA26EA3992E0CC680A91932D2F1",
-  "notes": "Fubuki Driver Updater now adds itself to the Start menu, so you can find it in Windows Search.",
+  "version": "1.3.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.6/FubukiDriverUpdater.exe",
+  "sha256": "97134A78513007F385176937F12B58ECEA93682EA1751AE656550F1A9A93DBBD",
+  "notes": "Fixed Find the app's \"in use right now\" check, which couldn't read open files.",
   "released": "2026-11-28"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.4/FubukiDriverUpdater.exe",
-  "sha256": "6EDFBF2D7359B890117CC552B55B46D579417E9B98ED8F00339C0811C9EA32C0",
-  "notes": "Find the app now checks which running programs have the driver open right now.\nIt explains how the driver starts \u2014 \"manual start + running\" means a program loaded it since the last restart.\nIt shows install records from the Windows event log and when the driver's settings last changed.\nClearer wording when no app is found: \"couldn't find\" isn't the same as \"none exists\".",
-  "released": "2026-11-27"
+  "version": "1.3.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.5/FubukiDriverUpdater.exe",
+  "sha256": "DBC794BFB0EE9A6CCB28B3FD3143C1C091664DA26EA3992E0CC680A91932D2F1",
+  "notes": "Fubuki Driver Updater now adds itself to the Start menu, so you can find it in Windows Search.",
+  "released": "2026-11-28"
 }

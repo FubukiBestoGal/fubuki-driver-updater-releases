@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.1/FubukiDriverUpdater.exe",
-  "sha256": "B120F9F64F40DACEDA20834DEB21115DD7F78ED4906EEFD4C10B0CE8E39C5413",
-  "notes": "Fixes blank button text, removes the dotted focus outline, keeps the layout tidy on wide screens, and stops web-helper crashes being reported as driver side effects.",
+  "version": "1.4.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.2/FubukiDriverUpdater.exe",
+  "sha256": "F68B9F21A388365397E852760BEC3BFFEE67EF52F29C7736441F63700D92127C",
+  "notes": "Stops suggesting you uninstall MSI Afterburner: tuning and monitoring tools aren't treated as redundant any more, and overlapping tools no longer cost points.",
   "released": "2026-11-29"
 }

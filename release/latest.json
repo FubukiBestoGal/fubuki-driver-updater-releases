@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.0/FubukiDriverUpdater.exe",
-  "sha256": "83400114D11102D768F31AE37F1248889365F33839EDB3B07CEE04960CB063BF",
-  "notes": "New Ledger design with dark mode (Settings > Appearance) and a 0-100 driver health score on Overview.",
+  "version": "1.4.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.1/FubukiDriverUpdater.exe",
+  "sha256": "B120F9F64F40DACEDA20834DEB21115DD7F78ED4906EEFD4C10B0CE8E39C5413",
+  "notes": "Fixes blank button text, removes the dotted focus outline, keeps the layout tidy on wide screens, and stops web-helper crashes being reported as driver side effects.",
   "released": "2026-11-29"
 }

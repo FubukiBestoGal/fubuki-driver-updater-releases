@@ -1,7 +1,7 @@
 {
-  "version": "1.3.8",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.3.8/FubukiDriverUpdater.exe",
-  "sha256": "1FCC8F298AFB375D13BE8F5E0CF96F1EAD7C7BB1FF8700AC295E5C089A807350",
-  "notes": "Side-effect watch fix: no more false alarms from a driver service named \"Driver\"; warnings now quote what Windows actually logged.\nDisabled vulnerable drivers are marked \"(disabled)\" and no longer count as urgent.",
+  "version": "1.4.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.0/FubukiDriverUpdater.exe",
+  "sha256": "83400114D11102D768F31AE37F1248889365F33839EDB3B07CEE04960CB063BF",
+  "notes": "New Ledger design with dark mode (Settings > Appearance) and a 0-100 driver health score on Overview.",
   "released": "2026-11-29"
 }

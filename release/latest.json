@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.6.1/FubukiDriverUpdater.exe",
-  "sha256": "107673C4954DCBBC1889C2C161F5B37D822CB3588A9D2013E87589BFB4E8BCF9",
-  "notes": "Tidier reports: watchers in their own section, vendor drivers first.",
-  "released": "2026-11-29"
+  "version": "1.7.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.7.0/FubukiDriverUpdater.exe",
+  "sha256": "808F1470F022464FD44B50294DA622B9E5CAFAD39253EE52F52DFA9AEFE8F947",
+  "notes": "Crash Detective: finds which driver most likely caused recent blue screens, graphics resets and app crashes, with Undo if Fubuki changed it.",
+  "released": "2026-11-30"
 }

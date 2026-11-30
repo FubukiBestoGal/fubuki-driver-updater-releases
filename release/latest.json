@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.6.0/FubukiDriverUpdater.exe",
-  "sha256": "7ADA9D6EE3DC5F634F493C6B5FE95280C875067BDBB6676E7E3660225F310045",
-  "notes": "Finds devices with no driver, shows every device's status and why each update was picked, adds Dell/HP/Lenovo catalogs, export, support snapshots and a command line.",
+  "version": "1.6.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.6.1/FubukiDriverUpdater.exe",
+  "sha256": "107673C4954DCBBC1889C2C161F5B37D822CB3588A9D2013E87589BFB4E8BCF9",
+  "notes": "Tidier reports: watchers in their own section, vendor drivers first.",
   "released": "2026-11-29"
 }

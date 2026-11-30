@@ -1,7 +1,7 @@
 {
-  "version": "1.11.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.11.2/FubukiDriverUpdater.exe",
-  "sha256": "2C2C56DF91D5E9B75B9752EE3359025EBD37765F9D6503496CDE81E85137D266",
-  "notes": "No internet check: a switched-off Wi-Fi adapter isn't flagged when you're connected by Ethernet.",
+  "version": "1.12.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.12.0/FubukiDriverUpdater.exe",
+  "sha256": "F1814A99C022930F890926F6271748A67B28FB16D74561587DF06851F4993C33",
+  "notes": "Hands-off mode (Plus): approval-tier updates install automatically by strict safety rules. Scan percentage and time left. Spinners on buttons while they work.",
   "released": "2026-11-30"
 }

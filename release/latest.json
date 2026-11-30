@@ -1,7 +1,7 @@
 {
-  "version": "1.4.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.5/FubukiDriverUpdater.exe",
-  "sha256": "BF1AAF06F4EFD1444F8FBDCA246F6629F55E04312DB8A2193364ADF2A9649C4C",
-  "notes": "New side panel on wide windows (next scan, recent activity, watchers, sources) and a Your PC summary on Overview.",
+  "version": "1.5.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.5.0/FubukiDriverUpdater.exe",
+  "sha256": "E49FFF26740003C7A0E703D822CCBCA495E229CDD7D746D004976FC02DD7C7B1",
+  "notes": "Database upgrade: Microsoft's vulnerable driver blocklist as a source, 132 known drivers (up from 31), signer checks, and daily data refreshes.",
   "released": "2026-11-29"
 }

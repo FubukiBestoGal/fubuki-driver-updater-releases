@@ -14,3 +14,17 @@ Source code is private.
   (https://aka.ms/VulnerableDriverBlockList), refreshed daily. That data belongs to Microsoft.
 
 - `baddrivers.json` — known-bad driver versions (Plus blocklist). Curated; each entry needs a public source.
+
+## Gaming setup check
+
+Fubuki checks settings that quietly cost gaming performance and that Windows never mentions:
+
+- **Refresh rate** — a monitor running below the highest rate it supports at the current resolution (e.g. a 144 Hz monitor left at 60 Hz).
+- **Monitor on the motherboard** — a screen plugged into the processor's built-in graphics on a desktop with a graphics card.
+- **PCIe lanes** — a graphics card connected with fewer lanes than it supports.
+- **Resizable BAR** (NVIDIA) — off in the BIOS.
+- **RAM speed** — memory running below the speed printed on the kit because XMP/EXPO is off.
+- **Power plan** — Power saver, or "Best power efficiency" on a desktop.
+- **Game Mode** and **hardware-accelerated GPU scheduling**.
+
+Findings are free and don't affect the health score. Fixes Windows can make itself (refresh rate, power plan, Game Mode, GPU scheduling) are one click in Fubuki Plus and can be undone in History. BIOS settings get step-by-step guidance.

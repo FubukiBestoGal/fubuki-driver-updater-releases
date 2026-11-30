@@ -92,7 +92,9 @@
           "https://www.msi.com/page/afterburner",
           "https://www.guru3d.com/download/msi-afterburner-beta-download/"
         ],
-        "regex": "(\\d+\\.\\d+\\.\\d+)\\s*\\(Final\\)"
+        "regex": "(\\d+\\.\\d+\\.\\d+)\\s*\\(Final\\)",
+        "winget": "Guru3D.Afterburner",
+        "parts": 3
       },
       "versionProgram": "MSI Afterburner"
     },
@@ -109,7 +111,9 @@
         "urls": [
           "https://www.cpuid.com/softwares/cpu-z.html"
         ],
-        "regex": "cpu-z_(\\d+\\.\\d+)"
+        "regex": "cpu-z_(\\d+\\.\\d+)",
+        "winget": "CPUID.CPU-Z",
+        "parts": 2
       },
       "versionProgram": "CPU-Z",
       "latestVersion": "3.02"
@@ -149,7 +153,9 @@
           "https://www.hwinfo.com/download/",
           "https://www.hwinfo.com/"
         ],
-        "regex": "HWiNFO\\s*v?(\\d+\\.\\d+)"
+        "regex": "HWiNFO\\s*v?(\\d+\\.\\d+)",
+        "winget": "REALiX.HWiNFO",
+        "parts": 2
       },
       "versionProgram": "HWiNFO"
     },

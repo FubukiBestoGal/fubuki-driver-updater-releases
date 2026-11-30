@@ -34,6 +34,8 @@ jobs:
           PY
           rm -rf vdbl vdbl.zip
       - name: Newest app versions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/update_versions.py knowledge.json
       - name: Commit changes
         run: |

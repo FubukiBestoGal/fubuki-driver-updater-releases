@@ -157,7 +157,8 @@
         "winget": "REALiX.HWiNFO",
         "parts": 2
       },
-      "versionProgram": "HWiNFO"
+      "versionProgram": "HWiNFO",
+      "latestVersion": "8.60"
     },
     {
       "pattern": "ryzenmasterdriver",

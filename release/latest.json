@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.2/FubukiDriverUpdater.exe",
-  "sha256": "F68B9F21A388365397E852760BEC3BFFEE67EF52F29C7736441F63700D92127C",
-  "notes": "Stops suggesting you uninstall MSI Afterburner: tuning and monitoring tools aren't treated as redundant any more, and overlapping tools no longer cost points.",
+  "version": "1.4.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.3/FubukiDriverUpdater.exe",
+  "sha256": "399C7672C98E77D7A81FC1FC41CB848B062C74F100ED2FA30CD83449154B861B",
+  "notes": "Update buttons now check your installed version first. RTCore64 with the newest MSI Afterburner (4.6.6) is shown as information, not a problem.",
   "released": "2026-11-29"
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated": "2026-11-30",
+  "updated": "2026-11-29",
   "entries": [
     {
-      "pattern": "^mimkrnl$|mimkrnl\\.sys",
+      "pattern": "^mimkrnl$|\\\\mimkrnl\\.sys",
       "product": "Macrium Reflect (image mounter)",
       "group": "Backup software",
       "note": "Driver Macrium Reflect uses to open backup images as drives so you can browse them in File Explorer. It's set to start only when needed. If Macrium Reflect is no longer installed, it's a leftover.",
@@ -20,7 +20,8 @@
       "programMatch": "Riot Vanguard",
       "updateUrl": "",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(Riot Games, Inc.|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "easyanticheat",
@@ -34,7 +35,7 @@
       "extraSourceUrl": ""
     },
     {
-      "pattern": "^ace-base$|ace-base\\.sys|\\\\anticheatexpert\\\\",
+      "pattern": "^ace-base$|\\\\ace-base\\.sys|\\\\anticheatexpert\\\\",
       "product": "Anti-Cheat Expert (ACE, Tencent)",
       "group": "Anti-cheat",
       "note": "Anti-cheat used by a number of online games. Games that use it reinstall it when they launch.",
@@ -67,7 +68,7 @@
       "extraSourceUrl": ""
     },
     {
-      "pattern": "^xhunter1$|xhunter1\\.sys",
+      "pattern": "^xhunter1$|\\\\xhunter1\\.sys",
       "product": "XIGNCODE3 anti-cheat (Wellbia)",
       "group": "Anti-cheat",
       "note": "Anti-cheat driver used by some games (mostly Korean-published titles). It's commonly left behind after the game is uninstalled. If a game you still play needs it, the game reinstalls it the next time it launches.",
@@ -78,7 +79,7 @@
       "extraSourceUrl": ""
     },
     {
-      "pattern": "^rtcore64$|rtcore64\\.sys",
+      "pattern": "^rtcore64$|\\\\rtcore64\\.sys",
       "product": "MSI Afterburner (RTCore64)",
       "group": "Overclocking & hardware-monitoring tools",
       "note": "Hardware-access driver installed by MSI Afterburner. Versions of RTCore64 have been abused by malware (CVE-2019-16098), and it prevents Windows' Memory integrity from turning on.",
@@ -96,7 +97,8 @@
         "winget": "Guru3D.Afterburner",
         "parts": 3
       },
-      "versionProgram": "MSI Afterburner"
+      "versionProgram": "MSI Afterburner",
+      "signer": "^(MICRO-STAR INTERNATIONAL CO., LTD.|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "^cpuz\\d+$|\\\\cpuid software\\\\",
@@ -168,20 +170,22 @@
       "programMatch": "Ryzen Master",
       "updateUrl": "https://www.amd.com/en/products/software/ryzen-master.html",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(Advanced Micro Devices|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
-      "pattern": "^inpoutx?(32|64)?$|inpoutx?(32|64)\\.sys",
+      "pattern": "^inpoutx?(32|64)?$|inpoutx?(32|\\\\64)\\.sys",
       "product": "InpOut32/64 port-access library",
       "group": "Hardware-access libraries",
       "note": "A generic driver that lets programs read and write hardware ports directly. Fan controllers, LED tools, some hardware monitors and older software bundle it. Because any of those may depend on it, this app won't remove it for you.",
       "programMatch": "",
       "updateUrl": "",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(Red Fox UK Limited|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
-      "pattern": "googlehaxm|aehd|gvm\\.sys",
+      "pattern": "googlehaxm|aehd|\\\\gvm\\.sys",
       "product": "Android Emulator hypervisor (Google)",
       "group": "Android emulators & virtual machines",
       "note": "Hypervisor driver used by Google's Android Emulator (Android Studio) and some emulator apps.",
@@ -208,7 +212,8 @@
       "programMatch": "MuMu",
       "updateUrl": "",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(NetEase \\(Hangzhou\\) Network Co\\., Ltd|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "^vbox(drv|sup|netlwf|usbmon)|\\\\virtualbox\\\\",
@@ -268,10 +273,11 @@
       "programMatch": "Proton VPN",
       "updateUrl": "",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(Proton AG|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
-      "pattern": "^wireguard$|wireguard\\.sys",
+      "pattern": "^wireguard$|\\\\wireguard\\.sys",
       "product": "WireGuard VPN tunnel",
       "group": "VPN",
       "note": "VPN tunnel driver used by WireGuard and by VPN apps built on it (Proton VPN, Mullvad and others).",
@@ -298,7 +304,8 @@
       "programMatch": "G HUB|Logitech G",
       "updateUrl": "",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(Logitech Inc|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "^rz|razer",
@@ -348,7 +355,8 @@
       "programMatch": "Nahimic|Sonic Studio",
       "updateUrl": "",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "signer": "^(A-Volute|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "npptnt2|\\\\gameguard\\\\",
@@ -365,7 +373,7 @@
       "knownGood": true
     },
     {
-      "pattern": "^mhyprot\\d*$|mhyprot\\d*\\.sys",
+      "pattern": "^mhyprot\\d*$|\\\\mhyprot\\d*\\.sys",
       "product": "miHoYo protect (mhyprot)",
       "group": "Anti-cheat",
       "note": "Anti-cheat driver from HoYoverse games (Genshin Impact and others). Older versions have been abused by ransomware to switch off antivirus — keep the game updated, or remove the game if you no longer play it.",
@@ -394,7 +402,7 @@
       "programMatch": "ESEA"
     },
     {
-      "pattern": "^equ8|equ8_?\\w*\\.sys",
+      "pattern": "^equ8|\\\\equ8_?\\w*\\.sys",
       "product": "EQU8 anti-cheat",
       "group": "Anti-cheat",
       "note": "Anti-cheat used by some smaller online games.",
@@ -465,7 +473,7 @@
       "programMatch": "DeepCool"
     },
     {
-      "pattern": "^wacom|wacom\\w*\\.sys|wtablet",
+      "pattern": "^wacom|\\\\wacom\\w*\\.sys|wtablet",
       "product": "Wacom tablet driver",
       "group": "Pen tablet drivers",
       "note": "Driver for Wacom pen tablets and displays. Having two tablet brands' drivers installed at once is a common cause of pen problems.",
@@ -496,7 +504,7 @@
       "programMatch": "GAOMON"
     },
     {
-      "pattern": "^vmulti|vmulti\\.sys",
+      "pattern": "^vmulti|\\\\vmulti\\.sys",
       "product": "VMulti virtual HID",
       "group": "Pen tablet drivers",
       "note": "Virtual input device used by OpenTabletDriver and some tablet and controller tools."
@@ -510,10 +518,11 @@
       "updateUrl": "https://3dconnexion.com/drivers/"
     },
     {
-      "pattern": "^pawnio$|pawnio\\.sys",
+      "pattern": "^pawnio$|\\\\pawnio\\.sys",
       "product": "PawnIO",
       "group": "Hardware-access libraries",
-      "note": "Modern hardware-access driver used by OpenRGB, FanControl, LibreHardwareMonitor and others as a safer replacement for WinRing0."
+      "note": "Modern hardware-access driver used by OpenRGB, FanControl, LibreHardwareMonitor and others as a safer replacement for WinRing0.",
+      "signer": "^(namazso\\.eu|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "ntiolib",
@@ -523,7 +532,7 @@
       "programMatch": "MSI Center|Dragon Center|Mystic Light"
     },
     {
-      "pattern": "^gdrv\\d?$|gdrv\\d?\\.sys",
+      "pattern": "^gdrv\\d?$|\\\\gdrv\\d?\\.sys",
       "product": "GIGABYTE utility driver (gdrv)",
       "group": "Hardware-access libraries",
       "note": "Hardware-access driver bundled with GIGABYTE App Center, RGB Fusion and related tools. Microsoft blocks every version of gdrv.sys because it lets programs read and write kernel memory.",
@@ -537,14 +546,14 @@
       "programMatch": "ASRock|Polychrome|A-Tuning"
     },
     {
-      "pattern": "^asio\\d?$|asio\\d?\\.sys|^asupio|asupio\\.sys",
+      "pattern": "^asio\\d?$|\\\\asio\\d?\\.sys|^asupio|\\\\asupio\\.sys",
       "product": "ASUS utility driver (AsIO / AsUpIO)",
       "group": "Hardware-access libraries",
       "note": "Hardware-access driver used by ASUS AI Suite and Armoury Crate for fan control and monitoring. Older versions are listed as vulnerable — keep Armoury Crate updated.",
       "programMatch": "Armoury Crate|AI Suite"
     },
     {
-      "pattern": "^winio(32|64)?$|winio\\d*\\.sys",
+      "pattern": "^winio(32|64)?$|\\\\winio\\d*\\.sys",
       "product": "WinIo library",
       "group": "Hardware-access libraries",
       "note": "Old port-access library bundled with various utilities. Widely listed as vulnerable — update or remove the app that installed it."
@@ -571,7 +580,7 @@
       "note": "CPU tuning tool for laptops. Its driver gives direct access to CPU registers."
     },
     {
-      "pattern": "gpu-?z\\w*\\.sys|\\\\techpowerup\\\\",
+      "pattern": "\\\\gpu-?z\\w*\\.sys|\\\\techpowerup\\\\",
       "product": "TechPowerUp GPU-Z",
       "group": "Overclocking & hardware-monitoring tools",
       "note": "Graphics card information tool; loads its driver while running.",
@@ -588,7 +597,8 @@
       "pattern": "nvvad",
       "product": "NVIDIA Virtual Audio",
       "group": "Virtual audio",
-      "note": "Virtual audio device used by NVIDIA Broadcast, ShadowPlay and GeForce Experience / NVIDIA App."
+      "note": "Virtual audio device used by NVIDIA Broadcast, ShadowPlay and GeForce Experience / NVIDIA App.",
+      "signer": "^(NVIDIA Corporation|Microsoft Windows Hardware Compatibility Publisher)$"
     },
     {
       "pattern": "vbaudio|vb-audio|vbcable",
@@ -631,7 +641,7 @@
       "programMatch": "HidHide"
     },
     {
-      "pattern": "^vjoy|vjoy\\.sys",
+      "pattern": "^vjoy|\\\\vjoy\\.sys",
       "product": "vJoy",
       "group": "Virtual devices",
       "note": "Virtual joystick driver used by controller-mapping and sim tools.",
@@ -686,14 +696,14 @@
       "programMatch": "Blackmagic|Desktop Video"
     },
     {
-      "pattern": "^tap0901$|tap0901\\.sys|^tapwindows|ovpn-dco",
+      "pattern": "^tap0901$|\\\\tap0901\\.sys|^tapwindows|ovpn-dco",
       "product": "OpenVPN / TAP-Windows adapter",
       "group": "VPN",
       "note": "Virtual network adapter used by OpenVPN and many VPN apps (NordVPN, Surfshark and others used it in the past).",
       "programMatch": "OpenVPN|TAP-Windows|NordVPN|Surfshark|ExpressVPN"
     },
     {
-      "pattern": "^wintun$|wintun\\.sys",
+      "pattern": "^wintun$|\\\\wintun\\.sys",
       "product": "Wintun tunnel adapter",
       "group": "VPN",
       "note": "Fast virtual network adapter from the WireGuard project, used by many VPN apps."
@@ -790,7 +800,7 @@
       "programMatch": "Gameloop|GameLoop"
     },
     {
-      "pattern": "^intelhaxm$|intelhaxm\\.sys",
+      "pattern": "^intelhaxm$|\\\\intelhaxm\\.sys",
       "product": "Intel HAXM",
       "group": "Android emulators & virtual machines",
       "note": "Old hardware acceleration for Android emulators. Intel retired it; current emulators use Windows' own hypervisor.",
@@ -938,7 +948,7 @@
       "programMatch": "WinCDEmu"
     },
     {
-      "pattern": "^imdisk|imdisk\\.sys|^awealloc",
+      "pattern": "^imdisk|\\\\imdisk\\.sys|^awealloc",
       "product": "ImDisk",
       "group": "Virtual drives & encryption",
       "note": "Virtual disk driver (RAM disks and image mounting).",
@@ -952,14 +962,14 @@
       "programMatch": "PowerISO"
     },
     {
-      "pattern": "^veracrypt$|veracrypt\\.sys",
+      "pattern": "^veracrypt$|\\\\veracrypt\\.sys",
       "product": "VeraCrypt",
       "group": "Virtual drives & encryption",
       "note": "Disk encryption. Never remove this while encrypted drives exist — you could lose access to them.",
       "programMatch": "VeraCrypt"
     },
     {
-      "pattern": "^truecrypt$|truecrypt\\.sys",
+      "pattern": "^truecrypt$|\\\\truecrypt\\.sys",
       "product": "TrueCrypt",
       "group": "Virtual drives & encryption",
       "note": "Discontinued disk encryption (replaced by VeraCrypt). Never remove it while drives are still encrypted with it.",
@@ -1024,14 +1034,14 @@
       "programMatch": "^Unlocker"
     },
     {
-      "pattern": "^npcap|npcap\\.sys",
+      "pattern": "^npcap|\\\\npcap\\.sys",
       "product": "Npcap",
       "group": "Network tools",
       "note": "Packet capture driver used by Wireshark and Nmap.",
       "programMatch": "Npcap|Wireshark|Nmap"
     },
     {
-      "pattern": "^npf$|npf\\.sys",
+      "pattern": "^npf$|\\\\npf\\.sys",
       "product": "WinPcap",
       "group": "Network tools",
       "note": "Old packet capture driver, replaced by Npcap. Remove it with its uninstaller if nothing needs it.",
@@ -1052,7 +1062,7 @@
       "programMatch": "TeamViewer"
     },
     {
-      "pattern": "^dbk(32|64)$|dbk(32|64)\\.sys",
+      "pattern": "^dbk(32|64)$|dbk(32|\\\\64)\\.sys",
       "product": "Cheat Engine",
       "group": "Game tools",
       "note": "Cheat Engine's kernel driver. Many anti-cheats flag or ban when it's present — remove Cheat Engine if you play online games.",

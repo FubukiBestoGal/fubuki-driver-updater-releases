@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.7.0/FubukiDriverUpdater.exe",
-  "sha256": "808F1470F022464FD44B50294DA622B9E5CAFAD39253EE52F52DFA9AEFE8F947",
-  "notes": "Crash Detective: finds which driver most likely caused recent blue screens, graphics resets and app crashes, with Undo if Fubuki changed it.",
+  "version": "1.8.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.8.0/FubukiDriverUpdater.exe",
+  "sha256": "871622E0D2E3D322918CF35469DADBBDB2571095453A54A86DA97372795ED654",
+  "notes": "Bad-driver blocklist (Plus): block a version and Fubuki also hides it in Windows Update; block on rollback; Crash Detective undo-and-block. Graphics resets now attributed to your display driver.",
   "released": "2026-11-30"
 }

@@ -12,3 +12,5 @@ Source code is private.
   reusing it, in whole or in part, without written permission is prohibited.
 - `msblock.json` — a reformatted copy of Microsoft's public recommended driver block rules
   (https://aka.ms/VulnerableDriverBlockList), refreshed daily. That data belongs to Microsoft.
+
+- `baddrivers.json` — known-bad driver versions (Plus blocklist). Curated; each entry needs a public source.

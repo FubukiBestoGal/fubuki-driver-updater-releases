@@ -1,0 +1,7 @@
+{
+  "copyright": "Copyright (c) 2026 Fubuki Works. All rights reserved. This database is proprietary and is provided solely for use by Fubuki Driver Updater. Copying, redistributing or reusing it, in whole or in part, without written permission is prohibited.",
+  "version": 1,
+  "updated": "2026-11-30",
+  "note": "Driver versions with confirmed, widespread problems. Entries need a public source (vendor advisory, known-issues list or Microsoft safeguard hold). Matched by hardware ID prefix + exact version.",
+  "entries": []
+}

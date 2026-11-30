@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.11.0/FubukiDriverUpdater.exe",
-  "sha256": "74B42F03971B7E0E26724CF80D16378B7E2DE51FEA1756690D610BC1F53CBDD1",
-  "notes": "Guided fixes: No sound, No internet, Wrong resolution, Device problems \u2014 real checks, plain-English results, one-click fixes.",
+  "version": "1.11.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.11.1/FubukiDriverUpdater.exe",
+  "sha256": "561B07B7D2DDE6482942CBECCE9CB132F2630BD9B8902151F992C206F0368F7A",
+  "notes": "Guided fixes: compact results layout, real sound device name, buttons on the Overview side panel, results logged.",
   "released": "2026-11-30"
 }

@@ -86,7 +86,15 @@
       "updateUrl": "https://www.msi.com/Landing/afterburner/graphics-cards",
       "extraSourceLabel": "CVE-2019-16098 (NIST)",
       "extraSourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-16098",
-      "latestVersion": "4.6.6"
+      "latestVersion": "4.6.6",
+      "versionCheck": {
+        "urls": [
+          "https://www.msi.com/page/afterburner",
+          "https://www.guru3d.com/download/msi-afterburner-beta-download/"
+        ],
+        "regex": "(\\d+\\.\\d+\\.\\d+)\\s*\\(Final\\)"
+      },
+      "versionProgram": "MSI Afterburner"
     },
     {
       "pattern": "^cpuz\\d+$|\\\\cpuid software\\\\",
@@ -96,7 +104,14 @@
       "programMatch": "CPU-Z|HWMonitor|CPUID",
       "updateUrl": "https://www.cpuid.com/softwares/cpu-z.html",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "versionCheck": {
+        "urls": [
+          "https://www.cpuid.com/softwares/cpu-z.html"
+        ],
+        "regex": "cpu-z_(\\d+\\.\\d+)"
+      },
+      "versionProgram": "CPU-Z"
     },
     {
       "pattern": "\\\\evga\\\\",
@@ -127,7 +142,15 @@
       "programMatch": "HWiNFO",
       "updateUrl": "https://www.hwinfo.com/download/",
       "extraSourceLabel": "",
-      "extraSourceUrl": ""
+      "extraSourceUrl": "",
+      "versionCheck": {
+        "urls": [
+          "https://www.hwinfo.com/download/",
+          "https://www.hwinfo.com/"
+        ],
+        "regex": "HWiNFO\\s*v?(\\d+\\.\\d+)"
+      },
+      "versionProgram": "HWiNFO"
     },
     {
       "pattern": "ryzenmasterdriver",
@@ -318,6 +341,714 @@
       "updateUrl": "",
       "extraSourceLabel": "",
       "extraSourceUrl": ""
+    },
+    {
+      "pattern": "npptnt2|\\\\gameguard\\\\",
+      "product": "nProtect GameGuard",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat used by several online games (mostly Korean and Japanese titles). Games reinstall it when they launch.",
+      "knownGood": true
+    },
+    {
+      "pattern": "eaanticheat|\\\\ea anticheat\\\\",
+      "product": "EA Javelin Anti-Cheat",
+      "group": "Anti-cheat",
+      "note": "EA's anti-cheat, used by Battlefield, Apex and other EA games.",
+      "knownGood": true
+    },
+    {
+      "pattern": "^mhyprot\\d*$|mhyprot\\d*\\.sys",
+      "product": "miHoYo protect (mhyprot)",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat driver from HoYoverse games (Genshin Impact and others). Older versions have been abused by ransomware to switch off antivirus — keep the game updated, or remove the game if you no longer play it.",
+      "knownGood": true
+    },
+    {
+      "pattern": "denuvo-?anti-?cheat",
+      "product": "Denuvo Anti-Cheat",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat used by some games (e.g. DOOM Eternal at launch, Mortal Kombat).",
+      "knownGood": true
+    },
+    {
+      "pattern": "randgrid",
+      "product": "Activision Ricochet",
+      "group": "Anti-cheat",
+      "note": "Call of Duty's Ricochet anti-cheat driver.",
+      "knownGood": true
+    },
+    {
+      "pattern": "eseadriver",
+      "product": "ESEA anti-cheat",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat for the ESEA Counter-Strike league client.",
+      "knownGood": true,
+      "programMatch": "ESEA"
+    },
+    {
+      "pattern": "^equ8|equ8_?\\w*\\.sys",
+      "product": "EQU8 anti-cheat",
+      "group": "Anti-cheat",
+      "note": "Anti-cheat used by some smaller online games.",
+      "knownGood": true
+    },
+    {
+      "pattern": "\\\\nzxt cam\\\\|\\\\nzxt\\\\",
+      "product": "NZXT CAM",
+      "group": "RGB & peripheral software",
+      "note": "Monitoring, fan and lighting control for NZXT cases, coolers and fans.",
+      "programMatch": "NZXT CAM",
+      "updateUrl": "https://nzxt.com/software/cam"
+    },
+    {
+      "pattern": "hyperx|ngenuity",
+      "product": "HyperX NGENUITY",
+      "group": "RGB & peripheral software",
+      "note": "Lighting and settings software for HyperX keyboards, mice and headsets.",
+      "programMatch": "NGENUITY|HyperX"
+    },
+    {
+      "pattern": "roccat",
+      "product": "ROCCAT Swarm",
+      "group": "RGB & peripheral software",
+      "note": "Settings and lighting software for ROCCAT (now Turtle Beach) peripherals.",
+      "programMatch": "ROCCAT"
+    },
+    {
+      "pattern": "turtle ?beach",
+      "product": "Turtle Beach Control Center",
+      "group": "RGB & peripheral software",
+      "note": "Software for Turtle Beach headsets and peripherals.",
+      "programMatch": "Turtle Beach"
+    },
+    {
+      "pattern": "\\\\glorious\\\\|glorious core",
+      "product": "Glorious CORE",
+      "group": "RGB & peripheral software",
+      "note": "Settings and lighting software for Glorious mice and keyboards.",
+      "programMatch": "Glorious"
+    },
+    {
+      "pattern": "\\\\cooler master\\\\|masterplus",
+      "product": "Cooler Master MasterPlus",
+      "group": "RGB & peripheral software",
+      "note": "Lighting and settings software for Cooler Master hardware.",
+      "programMatch": "MasterPlus|Cooler Master"
+    },
+    {
+      "pattern": "thermaltake|tt rgb",
+      "product": "Thermaltake TT RGB Plus",
+      "group": "RGB & peripheral software",
+      "note": "Lighting and fan control for Thermaltake hardware.",
+      "programMatch": "Thermaltake|TT RGB"
+    },
+    {
+      "pattern": "lian ?li|l-connect",
+      "product": "Lian Li L-Connect",
+      "group": "RGB & peripheral software",
+      "note": "Fan and lighting control for Lian Li fans and cases.",
+      "programMatch": "L-Connect|Lian Li"
+    },
+    {
+      "pattern": "deepcool",
+      "product": "DeepCool software",
+      "group": "RGB & peripheral software",
+      "note": "Display and lighting control for DeepCool coolers.",
+      "programMatch": "DeepCool"
+    },
+    {
+      "pattern": "^wacom|wacom\\w*\\.sys|wtablet",
+      "product": "Wacom tablet driver",
+      "group": "Pen tablet drivers",
+      "note": "Driver for Wacom pen tablets and displays. Having two tablet brands' drivers installed at once is a common cause of pen problems.",
+      "programMatch": "Wacom",
+      "updateUrl": "https://www.wacom.com/support/product-support/drivers"
+    },
+    {
+      "pattern": "huion|hvirtualhid",
+      "product": "Huion tablet driver",
+      "group": "Pen tablet drivers",
+      "note": "Driver for Huion pen tablets and displays. Conflicts with other tablet drivers if more than one is installed.",
+      "programMatch": "Huion",
+      "updateUrl": "https://www.huion.com/download/"
+    },
+    {
+      "pattern": "xp-?pen|\\\\ugee\\\\|ugtablet",
+      "product": "XP-PEN / UGEE tablet driver",
+      "group": "Pen tablet drivers",
+      "note": "Driver for XP-PEN and UGEE pen tablets. Conflicts with other tablet drivers if more than one is installed.",
+      "programMatch": "XP-?PEN|UGEE",
+      "updateUrl": "https://www.xp-pen.com/download"
+    },
+    {
+      "pattern": "gaomon",
+      "product": "GAOMON tablet driver",
+      "group": "Pen tablet drivers",
+      "note": "Driver for GAOMON pen tablets.",
+      "programMatch": "GAOMON"
+    },
+    {
+      "pattern": "^vmulti|vmulti\\.sys",
+      "product": "VMulti virtual HID",
+      "group": "Pen tablet drivers",
+      "note": "Virtual input device used by OpenTabletDriver and some tablet and controller tools."
+    },
+    {
+      "pattern": "3dconnexion|\\\\3dxware|^3dx\\w*$",
+      "product": "3Dconnexion SpaceMouse driver",
+      "group": "Input devices",
+      "note": "Driver for 3Dconnexion SpaceMouse navigation devices used in Blender, CAD and other 3D apps.",
+      "programMatch": "3Dconnexion|3DxWare",
+      "updateUrl": "https://3dconnexion.com/drivers/"
+    },
+    {
+      "pattern": "^pawnio$|pawnio\\.sys",
+      "product": "PawnIO",
+      "group": "Hardware-access libraries",
+      "note": "Modern hardware-access driver used by OpenRGB, FanControl, LibreHardwareMonitor and others as a safer replacement for WinRing0."
+    },
+    {
+      "pattern": "ntiolib",
+      "product": "NTIOLib (MSI utilities)",
+      "group": "Hardware-access libraries",
+      "note": "Hardware-access driver bundled with MSI utilities such as MSI Center, Dragon Center and Mystic Light.",
+      "programMatch": "MSI Center|Dragon Center|Mystic Light"
+    },
+    {
+      "pattern": "^gdrv\\d?$|gdrv\\d?\\.sys",
+      "product": "GIGABYTE utility driver (gdrv)",
+      "group": "Hardware-access libraries",
+      "note": "Hardware-access driver bundled with GIGABYTE App Center, RGB Fusion and related tools. Microsoft blocks every version of gdrv.sys because it lets programs read and write kernel memory.",
+      "programMatch": "GIGABYTE|App Center|RGB Fusion|Control Center"
+    },
+    {
+      "pattern": "asrdrv1\\d+",
+      "product": "ASRock utility driver (AsrDrv)",
+      "group": "Hardware-access libraries",
+      "note": "Hardware-access driver bundled with ASRock A-Tuning, Polychrome RGB and related tools. Older versions are listed as vulnerable.",
+      "programMatch": "ASRock|Polychrome|A-Tuning"
+    },
+    {
+      "pattern": "^asio\\d?$|asio\\d?\\.sys|^asupio|asupio\\.sys",
+      "product": "ASUS utility driver (AsIO / AsUpIO)",
+      "group": "Hardware-access libraries",
+      "note": "Hardware-access driver used by ASUS AI Suite and Armoury Crate for fan control and monitoring. Older versions are listed as vulnerable — keep Armoury Crate updated.",
+      "programMatch": "Armoury Crate|AI Suite"
+    },
+    {
+      "pattern": "^winio(32|64)?$|winio\\d*\\.sys",
+      "product": "WinIo library",
+      "group": "Hardware-access libraries",
+      "note": "Old port-access library bundled with various utilities. Widely listed as vulnerable — update or remove the app that installed it."
+    },
+    {
+      "pattern": "directio",
+      "product": "PassMark DirectIO",
+      "group": "Hardware-access libraries",
+      "note": "Hardware-access driver used by PassMark BurnInTest and PerformanceTest.",
+      "programMatch": "PassMark|BurnInTest|PerformanceTest"
+    },
+    {
+      "pattern": "\\\\aida64|^kerneld",
+      "product": "AIDA64",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "Hardware-monitoring driver loaded by AIDA64 while it runs.",
+      "programMatch": "AIDA64",
+      "updateUrl": "https://www.aida64.com/downloads"
+    },
+    {
+      "pattern": "throttlestop",
+      "product": "ThrottleStop",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "CPU tuning tool for laptops. Its driver gives direct access to CPU registers."
+    },
+    {
+      "pattern": "gpu-?z\\w*\\.sys|\\\\techpowerup\\\\",
+      "product": "TechPowerUp GPU-Z",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "Graphics card information tool; loads its driver while running.",
+      "updateUrl": "https://www.techpowerup.com/gpuz/"
+    },
+    {
+      "pattern": "speedfan",
+      "product": "SpeedFan",
+      "group": "Overclocking & hardware-monitoring tools",
+      "note": "Old fan-control tool (no longer developed). Its driver gives direct hardware access.",
+      "programMatch": "SpeedFan"
+    },
+    {
+      "pattern": "nvvad",
+      "product": "NVIDIA Virtual Audio",
+      "group": "Virtual audio",
+      "note": "Virtual audio device used by NVIDIA Broadcast, ShadowPlay and GeForce Experience / NVIDIA App."
+    },
+    {
+      "pattern": "vbaudio|vb-audio|vbcable",
+      "product": "VB-Audio (VB-Cable / Voicemeeter)",
+      "group": "Virtual audio",
+      "note": "Virtual audio cables and mixer used for streaming and audio routing.",
+      "programMatch": "VB-Audio|Voicemeeter|VB-Cable"
+    },
+    {
+      "pattern": "steamstreaming",
+      "product": "Steam Remote Play audio",
+      "group": "Virtual audio",
+      "note": "Virtual speakers and microphone Steam uses for Remote Play.",
+      "programMatch": "^Steam$"
+    },
+    {
+      "pattern": "dolby",
+      "product": "Dolby Audio / Atmos",
+      "group": "Audio enhancers",
+      "note": "Dolby's audio processing for speakers and headphones."
+    },
+    {
+      "pattern": "\\\\dts\\\\|dtsapo",
+      "product": "DTS Sound / DTS:X",
+      "group": "Audio enhancers",
+      "note": "DTS audio processing, often preinstalled on laptops and motherboards."
+    },
+    {
+      "pattern": "vigembus",
+      "product": "ViGEmBus",
+      "group": "Virtual devices",
+      "note": "Virtual gamepad driver used by DS4Windows, reWASD-style tools and Steam controller utilities. The project is retired, so it gets no new fixes.",
+      "programMatch": "ViGEm|DS4Windows"
+    },
+    {
+      "pattern": "hidhide",
+      "product": "HidHide",
+      "group": "Virtual devices",
+      "note": "Hides physical controllers from games so a virtual one is used instead (DS4Windows and similar).",
+      "programMatch": "HidHide"
+    },
+    {
+      "pattern": "^vjoy|vjoy\\.sys",
+      "product": "vJoy",
+      "group": "Virtual devices",
+      "note": "Virtual joystick driver used by controller-mapping and sim tools.",
+      "programMatch": "vJoy"
+    },
+    {
+      "pattern": "rewasd|hidguardian",
+      "product": "reWASD",
+      "group": "Virtual devices",
+      "note": "Controller remapping software.",
+      "programMatch": "reWASD"
+    },
+    {
+      "pattern": "iddsampledriver|virtual ?display ?driver",
+      "product": "Virtual Display Driver",
+      "group": "Virtual devices",
+      "note": "Adds virtual monitors (used for streaming with Sunshine/Moonlight, Parsec, VR or headless PCs)."
+    },
+    {
+      "pattern": "spacedesk",
+      "product": "spacedesk",
+      "group": "Virtual devices",
+      "note": "Uses another device as an extra screen over the network.",
+      "programMatch": "spacedesk"
+    },
+    {
+      "pattern": "\\\\elgato\\\\|elgato",
+      "product": "Elgato capture / Stream Deck",
+      "group": "Capture & streaming",
+      "note": "Drivers for Elgato capture cards and devices.",
+      "programMatch": "Elgato|4K Capture|Game Capture|Camera Hub"
+    },
+    {
+      "pattern": "avermedia",
+      "product": "AVerMedia capture",
+      "group": "Capture & streaming",
+      "note": "Drivers for AVerMedia capture cards.",
+      "programMatch": "AVerMedia|RECentral|Streaming Center"
+    },
+    {
+      "pattern": "magewell|mwcapture",
+      "product": "Magewell capture",
+      "group": "Capture & streaming",
+      "note": "Drivers for Magewell capture cards.",
+      "programMatch": "Magewell"
+    },
+    {
+      "pattern": "blackmagic|\\\\decklink|desktopvideo",
+      "product": "Blackmagic Desktop Video",
+      "group": "Capture & streaming",
+      "note": "Drivers for Blackmagic DeckLink / Intensity capture cards.",
+      "programMatch": "Blackmagic|Desktop Video"
+    },
+    {
+      "pattern": "^tap0901$|tap0901\\.sys|^tapwindows|ovpn-dco",
+      "product": "OpenVPN / TAP-Windows adapter",
+      "group": "VPN",
+      "note": "Virtual network adapter used by OpenVPN and many VPN apps (NordVPN, Surfshark and others used it in the past).",
+      "programMatch": "OpenVPN|TAP-Windows|NordVPN|Surfshark|ExpressVPN"
+    },
+    {
+      "pattern": "^wintun$|wintun\\.sys",
+      "product": "Wintun tunnel adapter",
+      "group": "VPN",
+      "note": "Fast virtual network adapter from the WireGuard project, used by many VPN apps."
+    },
+    {
+      "pattern": "nordvpn|nordlynx",
+      "product": "NordVPN",
+      "group": "VPN",
+      "note": "NordVPN's network drivers.",
+      "programMatch": "NordVPN"
+    },
+    {
+      "pattern": "expressvpn",
+      "product": "ExpressVPN",
+      "group": "VPN",
+      "note": "ExpressVPN's network drivers.",
+      "programMatch": "ExpressVPN"
+    },
+    {
+      "pattern": "mullvad",
+      "product": "Mullvad VPN",
+      "group": "VPN",
+      "note": "Mullvad VPN's network drivers.",
+      "programMatch": "Mullvad"
+    },
+    {
+      "pattern": "surfshark",
+      "product": "Surfshark",
+      "group": "VPN",
+      "note": "Surfshark VPN's network drivers.",
+      "programMatch": "Surfshark"
+    },
+    {
+      "pattern": "cloudflare ?warp|\\\\cloudflare\\\\",
+      "product": "Cloudflare WARP",
+      "group": "VPN",
+      "note": "Cloudflare's WARP / 1.1.1.1 VPN client.",
+      "programMatch": "Cloudflare WARP"
+    },
+    {
+      "pattern": "tailscale",
+      "product": "Tailscale",
+      "group": "VPN",
+      "note": "Tailscale private-network VPN.",
+      "programMatch": "Tailscale"
+    },
+    {
+      "pattern": "zerotier",
+      "product": "ZeroTier",
+      "group": "VPN",
+      "note": "ZeroTier virtual network.",
+      "programMatch": "ZeroTier"
+    },
+    {
+      "pattern": "hamachi",
+      "product": "LogMeIn Hamachi",
+      "group": "VPN",
+      "note": "Virtual LAN often used for playing older games online.",
+      "programMatch": "Hamachi"
+    },
+    {
+      "pattern": "radmin|rvpnnetmp",
+      "product": "Radmin VPN",
+      "group": "VPN",
+      "note": "Virtual LAN for gaming with friends.",
+      "programMatch": "Radmin VPN"
+    },
+    {
+      "pattern": "windscribe",
+      "product": "Windscribe",
+      "group": "VPN",
+      "note": "Windscribe VPN's network drivers.",
+      "programMatch": "Windscribe"
+    },
+    {
+      "pattern": "private internet access|piavpn|\\\\pia\\\\",
+      "product": "Private Internet Access",
+      "group": "VPN",
+      "note": "PIA VPN's network drivers.",
+      "programMatch": "Private Internet Access"
+    },
+    {
+      "pattern": "\\\\microvirt\\\\|\\\\memu(play|hyperv)?\\\\|^memuhyperv",
+      "product": "MEmu Play",
+      "group": "Android emulators & virtual machines",
+      "note": "Hypervisor driver for the MEmu Android emulator.",
+      "programMatch": "MEmu"
+    },
+    {
+      "pattern": "gameloop|\\\\txgameassistant\\\\|aow_",
+      "product": "Gameloop",
+      "group": "Android emulators & virtual machines",
+      "note": "Tencent's Android emulator for mobile games.",
+      "programMatch": "Gameloop|GameLoop"
+    },
+    {
+      "pattern": "^intelhaxm$|intelhaxm\\.sys",
+      "product": "Intel HAXM",
+      "group": "Android emulators & virtual machines",
+      "note": "Old hardware acceleration for Android emulators. Intel retired it; current emulators use Windows' own hypervisor.",
+      "canRemove": true,
+      "programMatch": "HAXM|Hardware Accelerated Execution"
+    },
+    {
+      "pattern": "sbiedrv",
+      "product": "Sandboxie",
+      "group": "Utility",
+      "note": "Runs programs in an isolated sandbox.",
+      "programMatch": "Sandboxie"
+    },
+    {
+      "pattern": "\\\\kaspersky|klmd|^klif$|^klhk$|^klflt$|^klbackup|^klim6$|^klwfp$|^kldisk",
+      "product": "Kaspersky",
+      "group": "Security software",
+      "note": "Part of Kaspersky security software. If Kaspersky is uninstalled and these remain, use Kaspersky's own removal tool (kavremover).",
+      "programMatch": "Kaspersky"
+    },
+    {
+      "pattern": "\\\\avast|\\\\avg\\\\|^asw\\w+$|^avg\\w+$",
+      "product": "Avast / AVG",
+      "group": "Security software",
+      "note": "Part of Avast or AVG antivirus. Leftovers after uninstalling are common; use Avast's own removal tool (avastclear).",
+      "programMatch": "Avast|AVG"
+    },
+    {
+      "pattern": "\\\\malwarebytes|^mbam\\w*$|mbamswissarmy|farflt|^mwac$",
+      "product": "Malwarebytes",
+      "group": "Security software",
+      "note": "Part of Malwarebytes. If it's uninstalled and these remain, use Malwarebytes' support tool to clean up.",
+      "programMatch": "Malwarebytes"
+    },
+    {
+      "pattern": "\\\\eset\\\\|^ehdrv$|^epfw\\w*$|^eamonm$",
+      "product": "ESET",
+      "group": "Security software",
+      "note": "Part of ESET security software. Use ESET's uninstaller tool if leftovers remain.",
+      "programMatch": "ESET"
+    },
+    {
+      "pattern": "\\\\norton|\\\\symantec\\\\|symevnt|symnets|bhdrvx64",
+      "product": "Norton",
+      "group": "Security software",
+      "note": "Part of Norton security software. Use the Norton Remove and Reinstall tool if leftovers remain.",
+      "programMatch": "Norton"
+    },
+    {
+      "pattern": "\\\\mcafee|^mfe\\w+$",
+      "product": "McAfee",
+      "group": "Security software",
+      "note": "Part of McAfee security software (often preinstalled). Use McAfee's removal tool (MCPR) if leftovers remain.",
+      "programMatch": "McAfee"
+    },
+    {
+      "pattern": "\\\\bitdefender|gzflt|trufos",
+      "product": "Bitdefender",
+      "group": "Security software",
+      "note": "Part of Bitdefender security software. Use Bitdefender's uninstall tool if leftovers remain.",
+      "programMatch": "Bitdefender"
+    },
+    {
+      "pattern": "\\\\sophos",
+      "product": "Sophos",
+      "group": "Security software",
+      "note": "Part of Sophos security software.",
+      "programMatch": "Sophos"
+    },
+    {
+      "pattern": "\\\\trend micro|^tmcomm$|^tmactmon$|^tmevtmgr$",
+      "product": "Trend Micro",
+      "group": "Security software",
+      "note": "Part of Trend Micro security software.",
+      "programMatch": "Trend Micro"
+    },
+    {
+      "pattern": "\\\\webroot|wrkrn|wrcore",
+      "product": "Webroot",
+      "group": "Security software",
+      "note": "Part of Webroot SecureAnywhere.",
+      "programMatch": "Webroot"
+    },
+    {
+      "pattern": "\\\\comodo|^cmdguard$|^cmdhlp$",
+      "product": "Comodo",
+      "group": "Security software",
+      "note": "Part of Comodo security software.",
+      "programMatch": "Comodo"
+    },
+    {
+      "pattern": "\\\\emsisoft",
+      "product": "Emsisoft",
+      "group": "Security software",
+      "note": "Part of Emsisoft Anti-Malware.",
+      "programMatch": "Emsisoft"
+    },
+    {
+      "pattern": "\\\\acronis|snapman|tib_?mounter|vidsflt",
+      "product": "Acronis True Image",
+      "group": "Backup software",
+      "note": "Backup and disk-imaging drivers from Acronis.",
+      "programMatch": "Acronis"
+    },
+    {
+      "pattern": "\\\\easeus|^eudisk|^eubakup|^epmntdrv|^eudskacs",
+      "product": "EaseUS backup / partition tools",
+      "group": "Backup software",
+      "note": "Disk drivers from EaseUS Todo Backup or Partition Master.",
+      "programMatch": "EaseUS"
+    },
+    {
+      "pattern": "\\\\aomei|^ambakdrv|^ammntdrv|^amwrtdrv",
+      "product": "AOMEI Backupper / Partition Assistant",
+      "group": "Backup software",
+      "note": "Disk drivers from AOMEI's backup and partition tools.",
+      "programMatch": "AOMEI"
+    },
+    {
+      "pattern": "\\\\veeam|veeamflt",
+      "product": "Veeam Agent",
+      "group": "Backup software",
+      "note": "Backup drivers from Veeam Agent for Windows.",
+      "programMatch": "Veeam"
+    },
+    {
+      "pattern": "\\\\paragon|^uim_im|^hotcore",
+      "product": "Paragon disk tools",
+      "group": "Backup software",
+      "note": "Drivers from Paragon backup, partition or file-system tools.",
+      "programMatch": "Paragon"
+    },
+    {
+      "pattern": "^dtsoftbus|dtsoftbus\\d+|\\\\daemon tools",
+      "product": "DAEMON Tools",
+      "group": "Virtual drives & encryption",
+      "note": "Virtual disc drive driver from DAEMON Tools.",
+      "programMatch": "DAEMON Tools"
+    },
+    {
+      "pattern": "wincdemu|bazisvirtualcdbus",
+      "product": "WinCDEmu",
+      "group": "Virtual drives & encryption",
+      "note": "Virtual disc drive for mounting ISO files.",
+      "programMatch": "WinCDEmu"
+    },
+    {
+      "pattern": "^imdisk|imdisk\\.sys|^awealloc",
+      "product": "ImDisk",
+      "group": "Virtual drives & encryption",
+      "note": "Virtual disk driver (RAM disks and image mounting).",
+      "programMatch": "ImDisk"
+    },
+    {
+      "pattern": "scdemu|\\\\poweriso",
+      "product": "PowerISO",
+      "group": "Virtual drives & encryption",
+      "note": "Virtual disc drive from PowerISO.",
+      "programMatch": "PowerISO"
+    },
+    {
+      "pattern": "^veracrypt$|veracrypt\\.sys",
+      "product": "VeraCrypt",
+      "group": "Virtual drives & encryption",
+      "note": "Disk encryption. Never remove this while encrypted drives exist — you could lose access to them.",
+      "programMatch": "VeraCrypt"
+    },
+    {
+      "pattern": "^truecrypt$|truecrypt\\.sys",
+      "product": "TrueCrypt",
+      "group": "Virtual drives & encryption",
+      "note": "Discontinued disk encryption (replaced by VeraCrypt). Never remove it while drives are still encrypted with it.",
+      "programMatch": "TrueCrypt"
+    },
+    {
+      "pattern": "primocache|fancycache",
+      "product": "PrimoCache",
+      "group": "Virtual drives & encryption",
+      "note": "Disk caching software.",
+      "programMatch": "PrimoCache"
+    },
+    {
+      "pattern": "\\\\iobit\\\\|iobitunlocker|imfforcedelete",
+      "product": "IObit software",
+      "group": "Utility",
+      "note": "Drivers from IObit tools (Driver Booster, Advanced SystemCare, IObit Unlocker). They're often left behind after uninstalling.",
+      "programMatch": "IObit|Driver Booster|Advanced SystemCare",
+      "canRemove": true
+    },
+    {
+      "pattern": "\\\\driver easy|drivereasy",
+      "product": "Driver Easy",
+      "group": "Utility",
+      "note": "Driver from the Driver Easy updater, often left behind after uninstalling.",
+      "programMatch": "Driver Easy",
+      "canRemove": true
+    },
+    {
+      "pattern": "\\\\outbyte",
+      "product": "Outbyte",
+      "group": "Utility",
+      "note": "Driver from Outbyte's PC Repair / Driver Updater, often bundled with other downloads.",
+      "programMatch": "Outbyte",
+      "canRemove": true
+    },
+    {
+      "pattern": "procexp\\d*",
+      "product": "Sysinternals Process Explorer",
+      "group": "Utility",
+      "note": "Microsoft Sysinternals' Task Manager replacement loads this while it runs."
+    },
+    {
+      "pattern": "kprocesshacker",
+      "product": "Process Hacker",
+      "group": "Utility",
+      "note": "Advanced task manager (replaced by System Informer). Microsoft blocks older versions of its driver.",
+      "programMatch": "Process Hacker"
+    },
+    {
+      "pattern": "ksysteminformer",
+      "product": "System Informer",
+      "group": "Utility",
+      "note": "Advanced task manager (formerly Process Hacker).",
+      "programMatch": "System Informer"
+    },
+    {
+      "pattern": "^unlockerdriver",
+      "product": "Unlocker",
+      "group": "Utility",
+      "note": "File-unlocking tool by Cedrick Collomb.",
+      "programMatch": "^Unlocker"
+    },
+    {
+      "pattern": "^npcap|npcap\\.sys",
+      "product": "Npcap",
+      "group": "Network tools",
+      "note": "Packet capture driver used by Wireshark and Nmap.",
+      "programMatch": "Npcap|Wireshark|Nmap"
+    },
+    {
+      "pattern": "^npf$|npf\\.sys",
+      "product": "WinPcap",
+      "group": "Network tools",
+      "note": "Old packet capture driver, replaced by Npcap. Remove it with its uninstaller if nothing needs it.",
+      "programMatch": "WinPcap"
+    },
+    {
+      "pattern": "parsec",
+      "product": "Parsec",
+      "group": "Remote access",
+      "note": "Low-latency remote desktop / game streaming (virtual display, audio and gamepad drivers).",
+      "programMatch": "Parsec"
+    },
+    {
+      "pattern": "\\\\teamviewer\\\\|teamviewervpn|tvmonitor",
+      "product": "TeamViewer",
+      "group": "Remote access",
+      "note": "Remote-control software.",
+      "programMatch": "TeamViewer"
+    },
+    {
+      "pattern": "^dbk(32|64)$|dbk(32|64)\\.sys",
+      "product": "Cheat Engine",
+      "group": "Game tools",
+      "note": "Cheat Engine's kernel driver. Many anti-cheats flag or ban when it's present — remove Cheat Engine if you play online games.",
+      "programMatch": "Cheat Engine"
     }
   ]
 }

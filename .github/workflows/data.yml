@@ -1,0 +1,43 @@
+name: Refresh driver data
+# Daily: Microsoft's vulnerable driver blocklist -> msblock.json, and newest app versions -> knowledge.json.
+# The app reads both files from this repo on every scan, so users get fresh data without an app update.
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Microsoft vulnerable driver blocklist
+        run: |
+          curl -sSL -o vdbl.zip https://aka.ms/VulnerableDriverBlockList
+          unzip -o -q vdbl.zip -d vdbl
+          XML=$(find vdbl -name 'DriverPolicy_Enforced.xml' | head -1)
+          [ -n "$XML" ] || { echo "Blocklist XML not found in download"; exit 1; }
+          python3 tools/build_msblock.py "$XML" msblock.json.new
+          # keep yesterday's file if today's looks broken (far fewer entries)
+          python3 - <<'PY'
+          import json, os
+          new = json.load(open('msblock.json.new'))
+          old = json.load(open('msblock.json')) if os.path.exists('msblock.json') else None
+          n = len(new['hashes']) + len(new['signers'])
+          if old and n < 0.8 * (len(old['hashes']) + len(old['signers'])):
+              raise SystemExit(f"New blocklist has only {n} entries - keeping the old one")
+          if old and old.get('policyVersion') == new.get('policyVersion'):
+              print('Blocklist unchanged'); os.remove('msblock.json.new')
+          else:
+              os.replace('msblock.json.new', 'msblock.json'); print('Blocklist updated to', new['policyVersion'])
+          PY
+          rm -rf vdbl vdbl.zip
+      - name: Newest app versions
+        run: python3 tools/update_versions.py knowledge.json
+      - name: Commit changes
+        run: |
+          git config user.name "fubuki-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add msblock.json knowledge.json
+          git diff --cached --quiet || { git commit -m "Refresh driver data $(date -u +%F)"; git push; }

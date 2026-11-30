@@ -1,7 +1,7 @@
 {
-  "version": "1.13.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.13.0/FubukiDriverUpdater.exe",
-  "sha256": "A65E3CEAFE05F4E95B8A9C8574B716BE6139FB3AA6E7D6B9AEF8C5F305BBCB82",
-  "notes": "Game Ready alerts (daily, free), Security watch (daily vulnerable-driver alerts, Pro), hands-off installs missing game runtimes.",
+  "version": "1.14.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.14.0/FubukiDriverUpdater.exe",
+  "sha256": "A4D1C931786DAA646834247521495732B845329545F14DD698FE509C268909D0",
+  "notes": "Max tools: hardware early warning, Driver Time Machine, Reinstall Kit and offline mode (History \u2192 Recovery tools).",
   "released": "2026-11-30"
 }

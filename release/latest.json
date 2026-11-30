@@ -1,7 +1,7 @@
 {
-  "version": "1.11.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.11.1/FubukiDriverUpdater.exe",
-  "sha256": "561B07B7D2DDE6482942CBECCE9CB132F2630BD9B8902151F992C206F0368F7A",
-  "notes": "Guided fixes: compact results layout, real sound device name, buttons on the Overview side panel, results logged.",
+  "version": "1.11.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.11.2/FubukiDriverUpdater.exe",
+  "sha256": "2C2C56DF91D5E9B75B9752EE3359025EBD37765F9D6503496CDE81E85137D266",
+  "notes": "No internet check: a switched-off Wi-Fi adapter isn't flagged when you're connected by Ethernet.",
   "released": "2026-11-30"
 }

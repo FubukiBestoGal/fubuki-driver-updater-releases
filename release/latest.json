@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.8.1/FubukiDriverUpdater.exe",
-  "sha256": "EE6EDD2C188FFF7061B07A32BB7BB1D1B0999FC9B7A73C11C530C36FFB1096A6",
-  "notes": "Crash Detective: Windows graphics diagnostic snapshots (0x193) are now an informational note, not counted as crashes.",
+  "version": "1.9.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.9.0/FubukiDriverUpdater.exe",
+  "sha256": "4A9CDE65573D03F0F652DEAE994F0AE99C837B3A1BBF366E21742F9D5D47F7FF",
+  "notes": "Gaming setup check: refresh rate, RAM speed (XMP/EXPO), monitor cable, PCIe lanes, Resizable BAR, power plan, Game Mode. Plus: one-click fixes with Undo.",
   "released": "2026-11-30"
 }

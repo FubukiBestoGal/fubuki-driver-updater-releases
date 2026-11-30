@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "entries": [
     {
       "pattern": "^mimkrnl$|mimkrnl\\.sys",
@@ -111,7 +111,8 @@
         ],
         "regex": "cpu-z_(\\d+\\.\\d+)"
       },
-      "versionProgram": "CPU-Z"
+      "versionProgram": "CPU-Z",
+      "latestVersion": "3.02"
     },
     {
       "pattern": "\\\\evga\\\\",

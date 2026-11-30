@@ -1,7 +1,7 @@
 {
-  "version": "1.14.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.14.0/FubukiDriverUpdater.exe",
-  "sha256": "A4D1C931786DAA646834247521495732B845329545F14DD698FE509C268909D0",
-  "notes": "Max tools: hardware early warning, Driver Time Machine, Reinstall Kit and offline mode (History \u2192 Recovery tools).",
+  "version": "1.14.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.14.1/FubukiDriverUpdater.exe",
+  "sha256": "F8A5E16B6E156A802F8F718EDBFFFA98470F866EAE1A000930C1BBFAA6CB0DE4",
+  "notes": "Hardware early warning: SSD wear, temperature and read-error counters now read correctly.",
   "released": "2026-11-30"
 }

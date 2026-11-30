@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.5.0/FubukiDriverUpdater.exe",
-  "sha256": "E49FFF26740003C7A0E703D822CCBCA495E229CDD7D746D004976FC02DD7C7B1",
-  "notes": "Database upgrade: Microsoft's vulnerable driver blocklist as a source, 132 known drivers (up from 31), signer checks, and daily data refreshes.",
+  "version": "1.6.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.6.0/FubukiDriverUpdater.exe",
+  "sha256": "7ADA9D6EE3DC5F634F493C6B5FE95280C875067BDBB6676E7E3660225F310045",
+  "notes": "Finds devices with no driver, shows every device's status and why each update was picked, adds Dell/HP/Lenovo catalogs, export, support snapshots and a command line.",
   "released": "2026-11-29"
 }

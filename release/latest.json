@@ -1,7 +1,7 @@
 {
-  "version": "1.4.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.4/FubukiDriverUpdater.exe",
-  "sha256": "8082576C23DE5E58F0A57EA1B4B54C507B7852E9341DEB970F09E0D0AE33A110",
-  "notes": "Side-effect watchers now live in a collapsible Driver Health Watchers section at the bottom of the Health page.",
+  "version": "1.4.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.5/FubukiDriverUpdater.exe",
+  "sha256": "BF1AAF06F4EFD1444F8FBDCA246F6629F55E04312DB8A2193364ADF2A9649C4C",
+  "notes": "New side panel on wide windows (next scan, recent activity, watchers, sources) and a Your PC summary on Overview.",
   "released": "2026-11-29"
 }

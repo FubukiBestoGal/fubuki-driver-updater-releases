@@ -1,7 +1,7 @@
 {
-  "version": "1.4.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.3/FubukiDriverUpdater.exe",
-  "sha256": "399C7672C98E77D7A81FC1FC41CB848B062C74F100ED2FA30CD83449154B861B",
-  "notes": "Update buttons now check your installed version first. RTCore64 with the newest MSI Afterburner (4.6.6) is shown as information, not a problem.",
+  "version": "1.4.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.4.4/FubukiDriverUpdater.exe",
+  "sha256": "8082576C23DE5E58F0A57EA1B4B54C507B7852E9341DEB970F09E0D0AE33A110",
+  "notes": "Side-effect watchers now live in a collapsible Driver Health Watchers section at the bottom of the Health page.",
   "released": "2026-11-29"
 }

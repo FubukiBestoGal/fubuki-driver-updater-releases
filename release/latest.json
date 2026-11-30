@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.10.0/FubukiDriverUpdater.exe",
-  "sha256": "E02D246AC61E9F2E3148914C30B07B8471514A87A3A2E8A287AFB40738F947AA",
-  "notes": "Game runtimes: finds games that failed to start over a missing DLL and installs the right official runtime (Visual C++, DirectX, XNA, PhysX) via winget. Monitor names read from the monitor.",
+  "version": "1.11.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.11.0/FubukiDriverUpdater.exe",
+  "sha256": "74B42F03971B7E0E26724CF80D16378B7E2DE51FEA1756690D610BC1F53CBDD1",
+  "notes": "Guided fixes: No sound, No internet, Wrong resolution, Device problems \u2014 real checks, plain-English results, one-click fixes.",
   "released": "2026-11-30"
 }

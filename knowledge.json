@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "entries": [
     {
       "pattern": "^mimkrnl$|mimkrnl\\.sys",
@@ -85,7 +85,8 @@
       "programMatch": "MSI Afterburner",
       "updateUrl": "https://www.msi.com/Landing/afterburner/graphics-cards",
       "extraSourceLabel": "CVE-2019-16098 (NIST)",
-      "extraSourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-16098"
+      "extraSourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-16098",
+      "latestVersion": "4.6.6"
     },
     {
       "pattern": "^cpuz\\d+$|\\\\cpuid software\\\\",
@@ -112,7 +113,7 @@
       "pattern": "winring0",
       "product": "WinRing0",
       "group": "Overclocking & hardware-monitoring tools",
-      "note": "Old hardware-access driver bundled by many fan, RGB and monitoring tools. It is widely listed as vulnerable \u2014 update or remove the app that installed it.",
+      "note": "Old hardware-access driver bundled by many fan, RGB and monitoring tools. It is widely listed as vulnerable — update or remove the app that installed it.",
       "programMatch": "",
       "updateUrl": "",
       "extraSourceLabel": "",

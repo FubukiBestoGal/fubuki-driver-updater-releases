@@ -28,3 +28,9 @@ Fubuki checks settings that quietly cost gaming performance and that Windows nev
 - **Game Mode** and **hardware-accelerated GPU scheduling**.
 
 Findings are free and don't affect the health score. Fixes Windows can make itself (refresh rate, power plan, Game Mode, GPU scheduling) are one click in Fubuki Plus and can be undone in History. BIOS settings get step-by-step guidance.
+
+## Game runtimes and launch errors
+
+Fubuki flags a game runtime only when there's evidence it's needed: Windows recorded a game failing to start because one of its files was missing (e.g. "MSVCP140.dll was not found"), or an installed Steam game ships that runtime and it isn't installed. Visual C++ 2015–2022 is always checked, since nearly every current game needs it.
+
+Covered: Visual C++ 2005–2022, the DirectX End-User Runtime (June 2010 files), XNA 4.0, legacy PhysX and OpenAL. Installs use winget with the official Microsoft or NVIDIA packages, which winget verifies by hash. Fubuki never offers Flash, Silverlight or Java browser plugins.

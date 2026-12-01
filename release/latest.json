@@ -1,7 +1,7 @@
 {
-  "version": "1.16.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.16.0/FubukiDriverUpdater.exe",
-  "sha256": "8C475969E3A65873385542E464D871C54A8AFD0784762BDA6CDD3260502B0ECA",
-  "notes": "Settings \u2192 Preview a plan: see the app as a Free, Plus, Pro or Max customer (testing only).",
+  "version": "2.0.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.0.0/FubukiDriverUpdater.exe",
+  "sha256": "33804507A9FF18395317CD11CABA62B9A707AD285EA492F0292EDAE3449127A9",
+  "notes": "2.0 redesign: new tabs with counts, Overview feature cards, collapsible sections, Hardware case view (Max), Gaming tab, Tools tab, Your plan page.",
   "released": "2026-12-01"
 }

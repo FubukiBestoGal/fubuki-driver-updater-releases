@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.2.0/FubukiDriverUpdater.exe",
-  "sha256": "641B4281AB27E602EC03F7618A67410C9D5B587CA6688F359DD570E0314B0630",
-  "notes": "2.2.0: every tab rebuilt to match the approved design blueprint.",
+  "version": "2.2.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.2.1/FubukiDriverUpdater.exe",
+  "sha256": "0DB45132902528FCDF27EB3090A623CB675772C4281C8DDC03EF5BBF40BB64B3",
+  "notes": "2.2.1: Hardware header spacing fix.",
   "released": "2026-12-01"
 }

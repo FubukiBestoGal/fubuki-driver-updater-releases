@@ -1,7 +1,7 @@
 {
-  "version": "1.14.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.14.1/FubukiDriverUpdater.exe",
-  "sha256": "F8A5E16B6E156A802F8F718EDBFFFA98470F866EAE1A000930C1BBFAA6CB0DE4",
-  "notes": "Hardware early warning: SSD wear, temperature and read-error counters now read correctly.",
-  "released": "2026-11-30"
+  "version": "1.15.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.15.0/FubukiDriverUpdater.exe",
+  "sha256": "3896F4AA2FF491570B59228A540CBD5C28FFA38F72AA8B27C24D1D3955A73B3D",
+  "notes": "Hardware early warning reads each NVMe drive's own health log: exact wear, power-on hours, errors, TB written.",
+  "released": "2026-12-01"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.15.0/FubukiDriverUpdater.exe",
-  "sha256": "3896F4AA2FF491570B59228A540CBD5C28FFA38F72AA8B27C24D1D3955A73B3D",
-  "notes": "Hardware early warning reads each NVMe drive's own health log: exact wear, power-on hours, errors, TB written.",
+  "version": "1.16.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v1.16.0/FubukiDriverUpdater.exe",
+  "sha256": "8C475969E3A65873385542E464D871C54A8AFD0784762BDA6CDD3260502B0ECA",
+  "notes": "Settings \u2192 Preview a plan: see the app as a Free, Plus, Pro or Max customer (testing only).",
   "released": "2026-12-01"
 }

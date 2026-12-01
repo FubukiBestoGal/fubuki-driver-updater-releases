@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.0.0/FubukiDriverUpdater.exe",
-  "sha256": "33804507A9FF18395317CD11CABA62B9A707AD285EA492F0292EDAE3449127A9",
-  "notes": "2.0 redesign: new tabs with counts, Overview feature cards, collapsible sections, Hardware case view (Max), Gaming tab, Tools tab, Your plan page.",
+  "version": "2.0.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.0.1/FubukiDriverUpdater.exe",
+  "sha256": "E01DBECAAE2459DB50E7AD4C224954B5BF25C256301E788D71427A5C031719F3",
+  "notes": "2.0.1: fixes the window not responding to clicks after a scan; full-width Overview; CPU maker on Hardware.",
   "released": "2026-12-01"
 }

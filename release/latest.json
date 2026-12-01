@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.1.0/FubukiDriverUpdater.exe",
-  "sha256": "2E9D93FF4B7C227ADD5431217D15D4C64EBB8859C0E73A7A9C43122227B1A081",
-  "notes": "2.1.0: Overview, section headers and finding rows now follow the approved design; fixes nearly invisible section text.",
+  "version": "2.2.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.2.0/FubukiDriverUpdater.exe",
+  "sha256": "641B4281AB27E602EC03F7618A67410C9D5B587CA6688F359DD570E0314B0630",
+  "notes": "2.2.0: every tab rebuilt to match the approved design blueprint.",
   "released": "2026-12-01"
 }

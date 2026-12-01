@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.0.1/FubukiDriverUpdater.exe",
-  "sha256": "E01DBECAAE2459DB50E7AD4C224954B5BF25C256301E788D71427A5C031719F3",
-  "notes": "2.0.1: fixes the window not responding to clicks after a scan; full-width Overview; CPU maker on Hardware.",
+  "version": "2.1.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.1.0/FubukiDriverUpdater.exe",
+  "sha256": "2E9D93FF4B7C227ADD5431217D15D4C64EBB8859C0E73A7A9C43122227B1A081",
+  "notes": "2.1.0: Overview, section headers and finding rows now follow the approved design; fixes nearly invisible section text.",
   "released": "2026-12-01"
 }

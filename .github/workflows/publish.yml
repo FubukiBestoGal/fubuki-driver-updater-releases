@@ -28,3 +28,14 @@ jobs:
             gh release create "v$VERSION" release/FubukiDriverUpdater.exe release/latest.json \
               --title "Fubuki Driver Updater $VERSION" --notes "$NOTES" --latest
           fi
+      - name: Keep only the newest 3 releases (work-in-progress builds)
+        # Pre-launch rule (Justyn, Dec 1 2026): while the product is a work in progress, older builds are deleted
+        # together with their tags. At the official launch release, delete .github/prune-releases to turn this off.
+        if: hashFiles('.github/prune-releases') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release list -L 100 --json tagName,createdAt -q 'sort_by(.createdAt) | reverse | .[3:] | .[].tagName' |
+          while read -r tag; do
+            gh release delete "$tag" --yes --cleanup-tag && echo "Deleted $tag"
+          done

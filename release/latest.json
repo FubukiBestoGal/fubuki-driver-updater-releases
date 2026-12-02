@@ -1,7 +1,7 @@
 {
-  "version": "2.4.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.4.2/FubukiDriverUpdater.exe",
-  "sha256": "B23CD49C56EBEDF92F99431CC98F616DF2AE2318D03E5CDD6A50881F1CC34C34",
-  "notes": "2.4.2: crash timeline, Updates section bodies and Settings pages match the design.",
+  "version": "2.5.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.5.0/FubukiDriverUpdater.exe",
+  "sha256": "19E22C1F62BBB91CCF7D33FB68F74E44041BB8AB6793F2560351BBB9613C9598",
+  "notes": "Built-in installer: Fubuki now installs into Program Files, shows up in Windows Installed apps and uninstalls cleanly. Existing users get a one-time Install properly offer.",
   "released": "2026-12-01"
 }

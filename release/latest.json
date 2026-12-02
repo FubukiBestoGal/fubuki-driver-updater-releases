@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.3.0/FubukiDriverUpdater.exe",
-  "sha256": "20DE9171E1A9C11302203E56D6D07B3C0F552F11FC1878A549146B87D3317D6C",
-  "notes": "2.3.0: graphics updates open the NVIDIA App when it's installed; gaming fixes always shown; closer to the blueprint.",
+  "version": "2.3.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.3.1/FubukiDriverUpdater.exe",
+  "sha256": "5AB63F3A64C4543AE8C3A0EE227244C4FC4C015BEA50D5ACD61B70E82FD4F5ED",
+  "notes": "2.3.1: fixes oval buttons, cleaner plan edges, all seven Health sections.",
   "released": "2026-12-01"
 }

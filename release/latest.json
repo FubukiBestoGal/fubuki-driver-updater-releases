@@ -1,7 +1,7 @@
 {
-  "version": "2.3.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.3.1/FubukiDriverUpdater.exe",
-  "sha256": "5AB63F3A64C4543AE8C3A0EE227244C4FC4C015BEA50D5ACD61B70E82FD4F5ED",
-  "notes": "2.3.1: fixes oval buttons, cleaner plan edges, all seven Health sections.",
+  "version": "2.4.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.4.0/FubukiDriverUpdater.exe",
+  "sha256": "97AC6FA7E3C4728691E8AFC7699AD31C2E32FB4B0695AB11B2093EF2E3B436F6",
+  "notes": "2.4.0: Gaming is Plus, Hands-Off is Pro; locked features show only problems; hover descriptions; icons; bigger tabs.",
   "released": "2026-12-01"
 }

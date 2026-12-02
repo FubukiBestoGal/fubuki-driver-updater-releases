@@ -1,7 +1,7 @@
 {
-  "version": "2.4.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.4.1/FubukiDriverUpdater.exe",
-  "sha256": "DF2319EEDABC3E470F19DE243A8E7996C5A853F26DF2883BAB44686F1A9CD895",
-  "notes": "2.4.1: card buttons line up at the bottom-left of every card.",
+  "version": "2.4.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.4.2/FubukiDriverUpdater.exe",
+  "sha256": "B23CD49C56EBEDF92F99431CC98F616DF2AE2318D03E5CDD6A50881F1CC34C34",
+  "notes": "2.4.2: crash timeline, Updates section bodies and Settings pages match the design.",
   "released": "2026-12-01"
 }

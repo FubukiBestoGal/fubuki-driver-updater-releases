@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.5.0/FubukiDriverUpdater.exe",
-  "sha256": "19E22C1F62BBB91CCF7D33FB68F74E44041BB8AB6793F2560351BBB9613C9598",
-  "notes": "Built-in installer: Fubuki now installs into Program Files, shows up in Windows Installed apps and uninstalls cleanly. Existing users get a one-time Install properly offer.",
-  "released": "2026-12-01"
+  "version": "2.5.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.5.1/FubukiDriverUpdater.exe",
+  "sha256": "0306B6B76D1B914E81A13718C6996DFDFD503FD0B3CC5101BA45098F87180C87",
+  "notes": "Catalog offers matched by chip no longer say they are for your exact hardware ID.",
+  "released": "2026-12-03"
 }

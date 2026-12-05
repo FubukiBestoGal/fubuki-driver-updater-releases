@@ -1,0 +1,10 @@
+name = "fubuki-reports"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Create the KV namespace with:  npx wrangler kv namespace create IDS   and paste its id below.
+[[kv_namespaces]]
+binding = "IDS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# Set the key the daily Catalog job uses with:  npx wrangler secret put FEED_KEY

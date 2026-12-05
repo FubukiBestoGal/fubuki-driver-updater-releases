@@ -1,0 +1,31 @@
+name: Refresh Catalog feed
+# Daily: Microsoft Update Catalog search results for known hardware IDs -> catalog/<VENDOR>.json.
+# The app reads these instead of every PC searching the Catalog. Downloads still come from Microsoft.
+on:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalog-feed
+  cancel-in-progress: false
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look up hardware IDs in the Catalog
+        env:
+          FUBUKI_REPORTS_URL: ${{ secrets.FUBUKI_REPORTS_URL }}
+          FUBUKI_REPORTS_KEY: ${{ secrets.FUBUKI_REPORTS_KEY }}
+        run: python3 tools/build_catalog.py .
+      - name: Commit changes
+        run: |
+          git config user.name "fubuki-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add catalog
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh Catalog feed $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done

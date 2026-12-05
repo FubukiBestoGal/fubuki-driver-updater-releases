@@ -5,7 +5,7 @@
  },
  "boards": {
   "asus|prime b650-plus": {
-   "checked": "2026-12-05T01:54:43Z",
+   "checked": "2026-12-05T16:06:51Z",
    "files": [
     {
      "c": "LAN",
@@ -491,7 +491,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650-a gaming wifi": {
-   "checked": "2026-12-05T01:54:36Z",
+   "checked": "2026-12-05T16:06:50Z",
    "files": [
     {
      "c": "LAN",
@@ -1097,7 +1097,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-f gaming wifi": {
-   "checked": "2026-12-05T01:54:39Z",
+   "checked": "2026-12-05T16:06:51Z",
    "files": [
     {
      "c": "LAN",
@@ -1711,7 +1711,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-e gaming wifi": {
-   "checked": "2026-12-05T01:54:45Z",
+   "checked": "2026-12-05T16:06:52Z",
    "files": [
     {
      "c": "LAN",
@@ -2157,7 +2157,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-e gaming wifi": {
-   "checked": "2026-12-05T01:54:50Z",
+   "checked": "2026-12-05T16:06:53Z",
    "files": [
     {
      "c": "LAN",
@@ -2731,7 +2731,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus wifi": {
-   "checked": "2026-12-05T01:54:41Z",
+   "checked": "2026-12-05T16:06:51Z",
    "files": [
     {
      "c": "LAN",
@@ -3353,7 +3353,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x870-plus wifi": {
-   "checked": "2026-12-05T01:54:47Z",
+   "checked": "2026-12-05T16:06:52Z",
    "files": [
     {
      "c": "LAN",
@@ -3871,7 +3871,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   }
  },
- "generated": "2026-12-05T01:36:55Z",
+ "generated": "2026-12-05T15:54:40Z",
  "nvidia": {
   "devices": {
    "1E02": {

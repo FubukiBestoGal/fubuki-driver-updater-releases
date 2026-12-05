@@ -255,6 +255,8 @@ def main():
         "nvidia": build_nvidia(old),
         "amd": build_amd(old),
         "boards": build_boards(old, os.path.join(here, "boards.txt")),
+        # Address of the opt-in device-report service (service/endpoint.txt); the app stays quiet while it's empty.
+        "reportUrl": open(os.path.join(here, "service", "endpoint.txt")).read().strip() if os.path.exists(os.path.join(here, "service", "endpoint.txt")) else "",
     }
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(feed, f, indent=1, ensure_ascii=False, sort_keys=True)

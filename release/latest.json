@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.6.0/FubukiDriverUpdater.exe",
-  "sha256": "7E948366312C7D9751FA9A0394A226218392D5493E8C6EE6A17B4B4ABA255631",
-  "notes": "Fubuki driver feed: NVIDIA, AMD and motherboard versions are now looked up centrally every 6 hours instead of by every PC. Downloads still come straight from the vendors.",
-  "released": "2026-12-04"
+  "version": "2.7.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.7.0/FubukiDriverUpdater.exe",
+  "sha256": "15E5998F9610211DEA19C3197535461FE1AF7DA62F34641C0C3B263C429A09FE",
+  "notes": "Daily driver check: Catalog results now come from Fubuki's daily check, a light feed-only check runs between full scans, and the new Help improve driver coverage option shares only hardware IDs.",
+  "released": "2026-12-05"
 }

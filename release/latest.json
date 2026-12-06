@@ -1,7 +1,7 @@
 {
-  "version": "2.9.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.1/FubukiDriverUpdater.exe",
-  "sha256": "A77002CCF99C5BEBCECC4398FC785881058358361E9B42872AD76DC869AE66B9",
-  "notes": "Every Dell, HP and Lenovo business model now comes from the daily feed (about 4,300 models). HP falls back to the nearest Windows release's list. Automated tests added.",
+  "version": "2.9.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.2/FubukiDriverUpdater.exe",
+  "sha256": "411FED3DD3D059F0D20A752A1CAE6694DB03342A8A2A179D2D0E5FC6BB38B74E",
+  "notes": "New brand mark: the Rarity Swirl now turns slowly beside the Fubuki wordmark.",
   "released": "2026-12-06"
 }

@@ -18,7 +18,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = "FubukiDriverUpdater-Feed/1.0 (+https://github.com/FubukiBestoGal/fubuki-driver-updater-releases)"
+UA = "FubukiDriverFeed/1.0 (+https://github.com/FubukiBestoGal/fubuki-driver-updater-releases)"
 PCI_IDS = "https://pci-ids.ucw.cz/v2.2/pci.ids"
 NV_CANARY = "2782"          # RTX 4070 Ti: if its version hasn't changed, no other GeForce driver has either
 NV_FULL_EVERY_H = 20        # otherwise a full pass at most about once a day

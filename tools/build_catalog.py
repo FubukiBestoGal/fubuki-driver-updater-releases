@@ -18,7 +18,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = "FubukiDriverUpdater-Feed/1.0 (+https://github.com/FubukiBestoGal/fubuki-driver-updater-releases)"
+UA = "FubukiDriverFeed/1.0 (+https://github.com/FubukiBestoGal/fubuki-driver-updater-releases)"
 SEARCH = "https://www.catalog.update.microsoft.com/Search.aspx?q="
 MAX_SEARCHES = int(os.environ.get("MAX_SEARCHES", "1500"))
 REFRESH_H = 22

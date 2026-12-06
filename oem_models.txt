@@ -1,6 +1,3 @@
-# PC models the daily Dell / HP / Lenovo check always covers. Opted-in app reports add to these automatically.
+# Every Dell, HP and Lenovo model in the makers' own catalogs is built daily automatically (tools/build_oem.py).
+# List extra models here only if a catalog misses them; opted-in app reports add to this automatically.
 # Dell|<system SKU>|<10|11>    HP|<platform ID>|<10|11>|<Windows release>    Lenovo|<machine type>|<10|11>
-Dell|0A6F|11
-Dell|0B0F|11
-HP|8AB8|11|24H2
-Lenovo|21HM|11

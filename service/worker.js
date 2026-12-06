@@ -41,7 +41,7 @@ export default {
       return Response.json({ ok: true, received: ids.length + boards.length + oem.length, added });
     }
     if (req.method === "GET" && url.pathname === "/v1/ids") {
-      if (req.headers.get("Authorization") !== "Bearer " + env.FEED_KEY) return new Response("forbidden", { status: 403 });
+      if (!env.FEED_KEY || env.FEED_KEY.length < 16 || req.headers.get("Authorization") !== "Bearer " + env.FEED_KEY) return new Response("forbidden", { status: 403 });
       return Response.json({ ids: await listAll(env, "id:"), boards: await listAll(env, "board:"), oem: await listAll(env, "oem:") });
     }
     return new Response("Fubuki device-report service", { status: 404 });

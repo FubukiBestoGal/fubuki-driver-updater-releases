@@ -1,0 +1,16 @@
+name: Checks
+# On every push: the report service's tests and a syntax check of the feed scripts.
+on:
+  push:
+    paths: ['service/**', 'tools/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test service/test.mjs
+      - run: python3 -m py_compile tools/*.py

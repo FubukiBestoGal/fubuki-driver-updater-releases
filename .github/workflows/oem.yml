@@ -1,0 +1,40 @@
+name: Refresh PC-maker driver lists
+# Daily: every Dell, HP and Lenovo model their official catalogs list -> oem/index.json + shared lists in oem/b/.
+# The app reads its own model's list instead of every PC downloading the makers' catalogs. Downloads stay the makers' own.
+on:
+  schedule:
+    - cron: '7 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: driver-feed-oem
+  cancel-in-progress: false
+jobs:
+  oem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lenovo package cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.fubuki-oem-cache
+          key: oem-cache-${{ github.run_id }}
+          restore-keys: oem-cache-
+      - name: Build lists
+        env:
+          FUBUKI_REPORTS_URL: ${{ secrets.FUBUKI_REPORTS_URL }}
+          FUBUKI_REPORTS_KEY: ${{ secrets.FUBUKI_REPORTS_KEY }}
+        run: |
+          sudo apt-get install -y -qq cabextract >/dev/null
+          export FUBUKI_OEM_CACHE=$HOME/.fubuki-oem-cache
+          python3 tools/build_oem.py .
+      - name: Commit changes
+        run: |
+          git config user.name "fubuki-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A oem
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Refresh PC-maker driver lists $(date -u +'%F')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done

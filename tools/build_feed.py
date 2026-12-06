@@ -231,8 +231,7 @@ def build_boards(old, boards_file):
         key = board_key(maker, model)
         try:
             if maker.lower() == "asus": files, page = asus(model)
-            elif maker.lower() == "msi": files, page = msi(model)
-            elif maker.lower() == "gigabyte": files, page = gigabyte(model)
+            elif maker.lower() in ("msi", "gigabyte"): continue   # refused from GitHub; the home runner covers these
             else:
                 log(f"Board {line}: unknown maker"); continue
             boards[key] = {"page": page, "checked": iso(now()), "files": files}
@@ -241,6 +240,27 @@ def build_boards(old, boards_file):
             log(f"Board {maker} {model}: failed ({e}) - keeping previous" if key in boards else f"Board {maker} {model}: failed ({e})")
         time.sleep(PAUSE)
     return boards
+
+def merge_home(feed, here):
+    """MSI, Gigabyte and AMD refuse GitHub's data centre, so the home runner (on Justyn's PC) looks them up and
+    publishes homefeed.json; its results are merged here while they're less than 3 days old."""
+    path = os.path.join(here, "homefeed.json")
+    if not os.path.exists(path):
+        return
+    try:
+        home = json.load(open(path, encoding="utf-8-sig"))
+        age = now() - dt.datetime.fromisoformat(home["generated"].replace("Z", "+00:00"))
+        if age.total_seconds() > 3 * 86400:
+            log(f"homefeed.json is {age.days} days old - not merged")
+            return
+        amd = home.get("amd") or {}
+        if amd.get("adrenalin"): feed["amd"]["adrenalin"] = amd["adrenalin"]
+        feed["amd"]["chipsets"].update(amd.get("chipsets") or {})
+        feed["boards"].update(home.get("boards") or {})
+        feed["home"] = {"generated": home["generated"], "boards": len(home.get("boards") or {}), "problems": len(home.get("errors") or [])}
+        log(f"Merged home runner results from {home['generated']}: {len(home.get('boards') or {})} boards, {len(amd.get('chipsets') or {})} AMD chipsets")
+    except Exception as e:
+        log(f"homefeed.json unreadable: {e}")
 
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else "driverfeed.json"
@@ -253,11 +273,12 @@ def main():
         "version": 1,
         "generated": iso(now()),
         "nvidia": build_nvidia(old),
-        "amd": build_amd(old),
+        "amd": old.get("amd") or {"adrenalin": None, "chipsets": {}},   # AMD blocks GitHub; the home runner supplies it
         "boards": build_boards(old, os.path.join(here, "boards.txt")),
         # Address of the opt-in device-report service (service/endpoint.txt); the app stays quiet while it's empty.
         "reportUrl": open(os.path.join(here, "service", "endpoint.txt")).read().strip() if os.path.exists(os.path.join(here, "service", "endpoint.txt")) else "",
     }
+    merge_home(feed, here)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(feed, f, indent=1, ensure_ascii=False, sort_keys=True)
     print(f"Wrote {out_path}: {len(feed['nvidia'].get('devices', {}))} NVIDIA devices, "

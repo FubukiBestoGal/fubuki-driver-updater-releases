@@ -124,7 +124,10 @@ def hp(board, win11, release):
     if not by_url:
         tags = {}
         for e in doc.iter(): tags[local(e.tag)] = tags.get(local(e.tag), 0) + 1
-        print(f"  HP {ref}: no drivers matched; root={local(doc.tag)} tags={sorted(tags.items(), key=lambda x: -x[1])[:25]}")
+        print(f"  HP {ref}: no drivers matched")
+        dv = next(doc.iter("Device"), None); up = next((u for u in doc.iter("UpdateInfo") if u.findtext("Id")), None)
+        print("  SAMPLE DEVICE:", ET.tostring(dv, encoding="unicode")[:1200] if dv is not None else None)
+        print("  SAMPLE UPDATE:", ET.tostring(up, encoding="unicode")[:1200] if up is not None else None)
     return list(by_url.values())
 
 # ---------------- Lenovo ----------------

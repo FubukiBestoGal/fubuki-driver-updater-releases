@@ -1,0 +1,6 @@
+# PC models the daily Dell / HP / Lenovo check always covers. Opted-in app reports add to these automatically.
+# Dell|<system SKU>|<10|11>    HP|<platform ID>|<10|11>|<Windows release>    Lenovo|<machine type>|<10|11>
+Dell|0A6F|11
+Dell|0B0F|11
+HP|8AB8|11|24H2
+Lenovo|21HM|11

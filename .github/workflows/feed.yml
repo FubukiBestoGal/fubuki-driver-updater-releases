@@ -17,12 +17,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build feed
+        env:
+          FUBUKI_REPORTS_URL: ${{ secrets.FUBUKI_REPORTS_URL }}
+          FUBUKI_REPORTS_KEY: ${{ secrets.FUBUKI_REPORTS_KEY }}
         run: python3 tools/build_feed.py driverfeed.json
+      - name: PC-maker driver lists (Dell, HP, Lenovo)
+        env:
+          FUBUKI_REPORTS_URL: ${{ secrets.FUBUKI_REPORTS_URL }}
+          FUBUKI_REPORTS_KEY: ${{ secrets.FUBUKI_REPORTS_KEY }}
+        run: |
+          sudo apt-get install -y -qq cabextract >/dev/null
+          python3 tools/build_oem.py .
       - name: Commit changes
         run: |
           git config user.name "fubuki-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add driverfeed.json
+          git add driverfeed.json oem
           git diff --cached --quiet && exit 0
           git commit -m "Refresh driver feed $(date -u +'%F %H:%M')"
           for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done

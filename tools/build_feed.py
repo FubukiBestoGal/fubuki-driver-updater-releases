@@ -220,11 +220,24 @@ def gigabyte(model):
 def board_key(maker, model):
     return maker.lower() + "|" + re.sub(r"\s+", " ", model.strip().lower())
 
+def reported(kind):
+    """Boards or PC models reported by opted-in copies of the app (when the report service is set up)."""
+    url, key = os.environ.get("FUBUKI_REPORTS_URL", ""), os.environ.get("FUBUKI_REPORTS_KEY", "")
+    if not (url and key):
+        return []
+    try:
+        req = urllib.request.Request(url.rstrip("/") + "/v1/ids", headers={"Authorization": "Bearer " + key, "User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return list(json.loads(r.read()).get(kind, []))
+    except Exception as e:
+        log(f"Reported {kind} unavailable: {e}")
+        return []
+
 def build_boards(old, boards_file):
     boards = dict(old.get("boards") or {})
-    if not os.path.exists(boards_file):
-        return boards
-    for raw in open(boards_file, encoding="utf-8"):
+    lines = list(open(boards_file, encoding="utf-8")) if os.path.exists(boards_file) else []
+    lines += reported("boards")
+    for raw in lines:
         line = raw.split("#", 1)[0].strip()
         if not line or "|" not in line: continue
         maker, model = [x.strip() for x in line.split("|", 1)]

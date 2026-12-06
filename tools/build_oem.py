@@ -121,6 +121,10 @@ def hp(board, win11, release):
             e = by_url.setdefault(url, {"t": u.findtext("Name") or "", "v": u.findtext("Version") or "", "d": date_of(u.findtext("DateReleased")),
                                         "u": url, "s": u.findtext("SHA256") or "", "m": u.findtext("MD5") or "", "c": u.findtext("Category") or "", "hw": [], "mode": "either"})
             if hwid not in e["hw"]: e["hw"].append(hwid)
+    if not by_url:
+        tags = {}
+        for e in doc.iter(): tags[local(e.tag)] = tags.get(local(e.tag), 0) + 1
+        print(f"  HP {ref}: no drivers matched; root={local(doc.tag)} tags={sorted(tags.items(), key=lambda x: -x[1])[:25]}")
     return list(by_url.values())
 
 # ---------------- Lenovo ----------------

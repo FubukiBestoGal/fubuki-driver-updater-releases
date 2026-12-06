@@ -1,7 +1,7 @@
 {
-  "version": "2.8.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.8.0/FubukiDriverUpdater.exe",
-  "sha256": "96BA562DFB2DCD5C26481A941246C1140CC70FC1895A9D74792ED76D69919663",
-  "notes": "First-run welcome, third-party credits in About, signature checks on Dell and HP catalogs, and wider driver-feed coverage.",
+  "version": "2.9.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.0/FubukiDriverUpdater.exe",
+  "sha256": "722E0C119CAD9091B84DE115CA65FB5C24C652AF3823CBD860DDF0CA4912D608",
+  "notes": "The feed does the fetching: Dell, HP, Lenovo, MSI, Gigabyte and AMD results now come from Fubuki's daily feed. Fixed HP driver lists.",
   "released": "2026-12-05"
 }

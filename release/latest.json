@@ -1,7 +1,7 @@
 {
-  "version": "2.9.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.2/FubukiDriverUpdater.exe",
-  "sha256": "411FED3DD3D059F0D20A752A1CAE6694DB03342A8A2A179D2D0E5FC6BB38B74E",
-  "notes": "New brand mark: the Rarity Swirl now turns slowly beside the Fubuki wordmark.",
+  "version": "2.9.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.3/FubukiDriverUpdater.exe",
+  "sha256": "E6DCA032F13445A21B05E16C7D512385E0E6EB64607009E40CBBABC100A87BC7",
+  "notes": "Bigger brand mark beside the Fubuki wordmark.",
   "released": "2026-12-06"
 }

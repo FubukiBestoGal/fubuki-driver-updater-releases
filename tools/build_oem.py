@@ -111,7 +111,11 @@ def hp(board, win11, release):
         if u.findtext("Id"): updates.setdefault(u.findtext("Id"), u)
     by_url = {}
     for d in doc.iter("Device"):
+        # A reference file describes a sample PC: HardwareId is often empty, so fall back to the device instance ID
+        # without its instance part ("PCI\VEN_8086&DEV_A0E8&SUBSYS_8AB8103C&REV_20\3&11583659&0&A8" -> first two parts).
         hwid = (d.findtext("HardwareId") or "").strip().upper()
+        if not hwid:
+            hwid = "\\".join((d.findtext("DeviceId") or "").strip().upper().split("\\")[:2])
         if "\\" not in hwid: continue
         for ref_el in d.iter("UpdateInfo"):
             u = updates.get(ref_el.get("IdRef") or "")
@@ -121,13 +125,6 @@ def hp(board, win11, release):
             e = by_url.setdefault(url, {"t": u.findtext("Name") or "", "v": u.findtext("Version") or "", "d": date_of(u.findtext("DateReleased")),
                                         "u": url, "s": u.findtext("SHA256") or "", "m": u.findtext("MD5") or "", "c": u.findtext("Category") or "", "hw": [], "mode": "either"})
             if hwid not in e["hw"]: e["hw"].append(hwid)
-    if not by_url:
-        tags = {}
-        for e in doc.iter(): tags[local(e.tag)] = tags.get(local(e.tag), 0) + 1
-        print(f"  HP {ref}: no drivers matched")
-        dv = next(doc.iter("Device"), None); up = next((u for u in doc.iter("UpdateInfo") if u.findtext("Id")), None)
-        print("  SAMPLE DEVICE:", " ".join(ET.tostring(dv, encoding="unicode").split())[:1500] if dv is not None else None)
-        print("  SAMPLE UPDATE:", " ".join(ET.tostring(up, encoding="unicode").split())[:1500] if up is not None else None)
     return list(by_url.values())
 
 # ---------------- Lenovo ----------------

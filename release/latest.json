@@ -1,7 +1,7 @@
 {
-  "version": "2.9.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.5/FubukiDriverUpdater.exe",
-  "sha256": "69F10373428D9BDD12D4582D296620E448A15C7CFE886837DE59A9A886C90A98",
-  "notes": "Tab names now match the wordmark size, and shrink to fit on narrow windows.",
+  "version": "2.9.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.6/FubukiDriverUpdater.exe",
+  "sha256": "25FE8DA6B5ACD867A5D035010D8723DBDC62922BF48BEFCE7064F2B4AF1E2167",
+  "notes": "Tab names keep the full wordmark size on windows 1280 px wide and up.",
   "released": "2026-12-06"
 }

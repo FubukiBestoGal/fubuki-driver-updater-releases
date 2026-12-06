@@ -1,7 +1,7 @@
 {
-  "version": "2.9.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.3/FubukiDriverUpdater.exe",
-  "sha256": "E6DCA032F13445A21B05E16C7D512385E0E6EB64607009E40CBBABC100A87BC7",
-  "notes": "Bigger brand mark beside the Fubuki wordmark.",
+  "version": "2.9.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.4/FubukiDriverUpdater.exe",
+  "sha256": "9CDA51E97682C8323EC4CCF1C98C3FCD7D66844712431E2C5EE1BAF673A5461C",
+  "notes": "New app icon: the Rarity Swirl, in the title bar, taskbar, Start menu and tray. Bigger tab names in the top bar.",
   "released": "2026-12-06"
 }

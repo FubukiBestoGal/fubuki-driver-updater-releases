@@ -1,7 +1,7 @@
 {
-  "version": "2.9.8",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.8/FubukiDriverUpdater.exe",
-  "sha256": "46A64C78774C24D831F44CC6455EEE700647124FEA78F0253A08703AE2AA1F99",
-  "notes": "Fixed: tab names now show at the wordmark size and no longer overlap the top bar line.",
+  "version": "2.9.9",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.9.9/FubukiDriverUpdater.exe",
+  "sha256": "2C17E7E6C16D102E0E8160383A1E7D62C82B282AB1BA4F6D004991C1EBBFDF8E",
+  "notes": "Tab names a little smaller, just under the wordmark.",
   "released": "2026-12-06"
 }

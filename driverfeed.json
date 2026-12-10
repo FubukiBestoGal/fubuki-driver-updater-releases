@@ -5,7 +5,7 @@
  },
  "boards": {
   "asus|prime b550m-a wifi ii": {
-   "checked": "2026-12-10T03:35:38Z",
+   "checked": "2026-12-10T23:34:21Z",
    "files": [
     {
      "c": "LAN",
@@ -363,7 +363,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b650-plus": {
-   "checked": "2026-12-10T03:35:25Z",
+   "checked": "2026-12-10T23:34:09Z",
    "files": [
     {
      "c": "LAN",
@@ -849,7 +849,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b650m-a wifi ii": {
-   "checked": "2026-12-10T03:35:55Z",
+   "checked": "2026-12-10T23:34:36Z",
    "files": [
     {
      "c": "LAN",
@@ -1335,7 +1335,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b760m-a wifi": {
-   "checked": "2026-12-10T03:36:18Z",
+   "checked": "2026-12-10T23:34:59Z",
    "files": [
     {
      "c": "LAN",
@@ -1869,7 +1869,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b840m-a wifi": {
-   "checked": "2026-12-10T03:36:04Z",
+   "checked": "2026-12-10T23:34:44Z",
    "files": [
     {
      "c": "LAN",
@@ -2251,7 +2251,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime x670-p wifi": {
-   "checked": "2026-12-10T03:35:48Z",
+   "checked": "2026-12-10T23:34:29Z",
    "files": [
     {
      "c": "LAN",
@@ -2769,7 +2769,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime z790-p wifi": {
-   "checked": "2026-12-10T03:36:11Z",
+   "checked": "2026-12-10T23:34:51Z",
    "files": [
     {
      "c": "LAN",
@@ -3351,7 +3351,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime z890-p wifi": {
-   "checked": "2026-12-10T03:36:24Z",
+   "checked": "2026-12-10T23:35:06Z",
    "files": [
     {
      "c": "LAN",
@@ -3811,6 +3811,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "98C67A6961497140C79F57D3B42770743E43F6275338BF152CF6F59573F39796",
+     "t": "ASUS MB Manager v1.02.53 for Windows 11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/MB_ModelApp_1.02.53.zip?model=PRIME Z890-P WIFI",
+     "v": "1.02.53"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-10-15",
      "s": "C80491031BA951D1F5FD792BBAB90831EF3CABF83BD4F7F30DA0E7AEA851EF39",
      "t": "ASUS MB Manager v1.02.06 for Windows 11 64-bit.",
@@ -3933,7 +3941,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b550-f gaming wifi ii": {
-   "checked": "2026-12-10T03:35:34Z",
+   "checked": "2026-12-10T23:34:18Z",
    "files": [
     {
      "c": "LAN",
@@ -4299,7 +4307,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650-a gaming wifi": {
-   "checked": "2026-12-10T03:35:18Z",
+   "checked": "2026-12-10T23:34:02Z",
    "files": [
     {
      "c": "LAN",
@@ -4905,7 +4913,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-e gaming wifi": {
-   "checked": "2026-12-10T03:35:51Z",
+   "checked": "2026-12-10T23:34:32Z",
    "files": [
     {
      "c": "LAN",
@@ -5519,7 +5527,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-f gaming wifi": {
-   "checked": "2026-12-10T03:35:20Z",
+   "checked": "2026-12-10T23:34:05Z",
    "files": [
     {
      "c": "LAN",
@@ -6133,7 +6141,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b760-f gaming wifi": {
-   "checked": "2026-12-10T03:36:14Z",
+   "checked": "2026-12-10T23:34:54Z",
    "files": [
     {
      "c": "LAN",
@@ -6691,7 +6699,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b850-a gaming wifi": {
-   "checked": "2026-12-10T03:36:00Z",
+   "checked": "2026-12-10T23:34:41Z",
    "files": [
     {
      "c": "LAN",
@@ -7073,7 +7081,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b860-f gaming wifi": {
-   "checked": "2026-12-10T03:36:26Z",
+   "checked": "2026-12-10T23:35:08Z",
    "files": [
     {
      "c": "LAN",
@@ -7525,6 +7533,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "98C67A6961497140C79F57D3B42770743E43F6275338BF152CF6F59573F39796",
+     "t": "ASUS MB Manager v1.02.53 for Windows 11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/MB_ModelApp_1.02.53.zip?model=ROG STRIX B860-F GAMING WIFI",
+     "v": "1.02.53"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-10-15",
      "s": "C80491031BA951D1F5FD792BBAB90831EF3CABF83BD4F7F30DA0E7AEA851EF39",
      "t": "ASUS MB Manager v1.02.06 for Windows 11 64-bit.",
@@ -7655,7 +7671,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x670e-e gaming wifi": {
-   "checked": "2026-12-10T03:35:41Z",
+   "checked": "2026-12-10T23:34:23Z",
    "files": [
     {
      "c": "LAN",
@@ -8205,7 +8221,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x670e-f gaming wifi": {
-   "checked": "2026-12-10T03:35:43Z",
+   "checked": "2026-12-10T23:34:25Z",
    "files": [
     {
      "c": "LAN",
@@ -8763,7 +8779,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870-a gaming wifi": {
-   "checked": "2026-12-10T03:35:57Z",
+   "checked": "2026-12-10T23:34:38Z",
    "files": [
     {
      "c": "LAN",
@@ -9193,7 +9209,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-e gaming wifi": {
-   "checked": "2026-12-10T03:35:27Z",
+   "checked": "2026-12-10T23:34:11Z",
    "files": [
     {
      "c": "LAN",
@@ -9639,7 +9655,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-h gaming wifi7": {
-   "checked": "2026-12-10T03:35:59Z",
+   "checked": "2026-12-10T23:34:39Z",
    "files": [
     {
      "c": "LAN",
@@ -9957,7 +9973,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-a gaming wifi ii": {
-   "checked": "2026-12-10T03:36:06Z",
+   "checked": "2026-12-10T23:34:46Z",
    "files": [
     {
      "c": "LAN",
@@ -10297,6 +10313,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "4FFC4C309FE965DD893C6833693BF8A6CE3A543C4817A37664C582437BEFE4C4",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_DIP_SystemInformation_EzUpdate_v3.03.45.zip?model=ROG STRIX Z790-A GAMING WIFI II",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "2F222EFCB57DC898E4E324B2D1BCEE8BD69331E01C607DB9EEEDAA3FFA83DE4B",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -10411,7 +10435,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-e gaming wifi": {
-   "checked": "2026-12-10T03:35:33Z",
+   "checked": "2026-12-10T23:34:16Z",
    "files": [
     {
      "c": "LAN",
@@ -10847,6 +10871,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "35BD2C321821612D96905DED5BB3A54779072DE8BB61156B69E66ED61A30331A",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_DIP_SystemInformation_v3.03.45.zip?model=ROG STRIX Z790-E GAMING WIFI",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "B12201EADC08C1340A43710081E6BF7A1296D367E7C832DF32F4A7CFD1556606",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -10985,7 +11017,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z890-e gaming wifi": {
-   "checked": "2026-12-10T03:36:20Z",
+   "checked": "2026-12-10T23:35:01Z",
    "files": [
     {
      "c": "LAN",
@@ -11439,7 +11471,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b550-plus wifi ii": {
-   "checked": "2026-12-10T03:35:36Z",
+   "checked": "2026-12-10T23:34:20Z",
    "files": [
     {
      "c": "LAN",
@@ -11781,7 +11813,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus": {
-   "checked": "2026-12-10T03:35:53Z",
+   "checked": "2026-12-10T23:34:34Z",
    "files": [
     {
      "c": "LAN",
@@ -12251,7 +12283,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus wifi": {
-   "checked": "2026-12-10T03:35:23Z",
+   "checked": "2026-12-10T23:34:07Z",
    "files": [
     {
      "c": "LAN",
@@ -12873,7 +12905,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b760-plus wifi": {
-   "checked": "2026-12-10T03:36:16Z",
+   "checked": "2026-12-10T23:34:57Z",
    "files": [
     {
      "c": "LAN",
@@ -13423,7 +13455,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b850-plus wifi": {
-   "checked": "2026-12-10T03:36:02Z",
+   "checked": "2026-12-10T23:34:42Z",
    "files": [
     {
      "c": "LAN",
@@ -13877,7 +13909,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x670e-plus wifi": {
-   "checked": "2026-12-10T03:35:46Z",
+   "checked": "2026-12-10T23:34:27Z",
    "files": [
     {
      "c": "LAN",
@@ -14395,7 +14427,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x870-plus wifi": {
-   "checked": "2026-12-10T03:35:30Z",
+   "checked": "2026-12-10T23:34:14Z",
    "files": [
     {
      "c": "LAN",
@@ -14913,7 +14945,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming z790-plus wifi": {
-   "checked": "2026-12-10T03:36:08Z",
+   "checked": "2026-12-10T23:34:49Z",
    "files": [
     {
      "c": "LAN",
@@ -15487,7 +15519,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming z890-plus wifi": {
-   "checked": "2026-12-10T03:36:22Z",
+   "checked": "2026-12-10T23:35:03Z",
    "files": [
     {
      "c": "LAN",
@@ -15931,6 +15963,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "98C67A6961497140C79F57D3B42770743E43F6275338BF152CF6F59573F39796",
+     "t": "ASUS MB Manager v1.02.53 for Windows 11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/MB_ModelApp_1.02.53.zip?model=TUF GAMING Z890-PLUS WIFI",
+     "v": "1.02.53"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-10-15",
      "s": "C80491031BA951D1F5FD792BBAB90831EF3CABF83BD4F7F30DA0E7AEA851EF39",
      "t": "ASUS MB Manager v1.02.06 for Windows 11 64-bit.",
@@ -16053,7 +16093,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   }
  },
- "generated": "2026-12-10T03:35:15Z",
+ "generated": "2026-12-10T23:28:47Z",
  "nvidia": {
   "devices": {
    "1E02": {
@@ -16953,7 +16993,7 @@
     "version": "621.47"
    }
   },
-  "lastFull": "2026-12-09T12:01:23Z"
+  "lastFull": "2026-12-10T23:34:00Z"
  },
  "reportUrl": "",
  "version": 1

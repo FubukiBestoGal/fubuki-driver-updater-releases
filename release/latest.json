@@ -1,7 +1,7 @@
 {
-  "version": "2.10.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.0/FubukiDriverUpdater.exe",
-  "sha256": "CB172D93135F8CE674D7FB8656840A12F9E68DF7D0B9629BDA5859AC6356D2F5",
-  "notes": "Paid plans now need a real licence; copies without one run the Free plan.",
+  "version": "2.10.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.1/FubukiDriverUpdater.exe",
+  "sha256": "94B77D335A87C1974527C5AF230B62C345CBE8641AB110C5122077718583CD65",
+  "notes": "Calmer Overview, new tab order, paid sections last, scan progress shows once.",
   "released": "2026-12-10"
 }

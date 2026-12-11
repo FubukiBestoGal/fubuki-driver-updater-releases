@@ -1,7 +1,7 @@
 {
-  "version": "2.10.9",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.9/FubukiDriverUpdater.exe",
-  "sha256": "63E013C9BAB81ED421544D831BBD283BB4F8E0E516C119AFB23BA34AD686F793",
-  "notes": "Plus badge fix; Overview plan cards sized properly.",
+  "version": "2.11.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.11.0/FubukiDriverUpdater.exe",
+  "sha256": "37E935545531C6159F563AFB19F32D9D92FF421B43318F1F9D50743A5A50B3F3",
+  "notes": "Watchers panel, Redundant drivers, maker update pages, text fix.",
   "released": "2026-12-10"
 }

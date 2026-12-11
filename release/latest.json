@@ -1,7 +1,7 @@
 {
-  "version": "2.10.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.5/FubukiDriverUpdater.exe",
-  "sha256": "577F972EDCA1C64C742872D2FBDC189C656717E3DCB6C18852C99AB9291BB316",
-  "notes": "Clearer Overview cards: titles, results, stat tiles.",
+  "version": "2.10.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.6/FubukiDriverUpdater.exe",
+  "sha256": "FB4B5603C927F152B7307DF143B9BA0AC6E151421A6D56C9B17ACCF528DD8BE1",
+  "notes": "Plan tiles match the main cards.",
   "released": "2026-12-10"
 }

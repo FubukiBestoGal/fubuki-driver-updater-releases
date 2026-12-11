@@ -1,7 +1,7 @@
 {
-  "version": "2.11.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.11.0/FubukiDriverUpdater.exe",
-  "sha256": "37E935545531C6159F563AFB19F32D9D92FF421B43318F1F9D50743A5A50B3F3",
-  "notes": "Watchers panel, Redundant drivers, maker update pages, text fix.",
+  "version": "2.11.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.11.1/FubukiDriverUpdater.exe",
+  "sha256": "D9F6B4CAB40D34A77E08E858479D41BA5A44716B65BCE17887BCA63300C29B6A",
+  "notes": "Stricter redundant check, smarter watchers, Nahimic link.",
   "released": "2026-12-10"
 }

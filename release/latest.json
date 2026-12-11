@@ -1,7 +1,7 @@
 {
-  "version": "2.10.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.4/FubukiDriverUpdater.exe",
-  "sha256": "FD840C2EB048018D16EDC7549A71DE254A1CB892AF32972D50A70F15922EC9EA",
-  "notes": "Overview cards fill the window.",
+  "version": "2.10.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.5/FubukiDriverUpdater.exe",
+  "sha256": "577F972EDCA1C64C742872D2FBDC189C656717E3DCB6C18852C99AB9291BB316",
+  "notes": "Clearer Overview cards: titles, results, stat tiles.",
   "released": "2026-12-10"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "2.10.8",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.8/FubukiDriverUpdater.exe",
-  "sha256": "56C5676EBE08F958F7081F64678AFFEE43A4BAF2D97CD2554148B0C8D82CC163",
-  "notes": "Blocked versions locked correctly; sections open by results.",
+  "version": "2.10.9",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.9/FubukiDriverUpdater.exe",
+  "sha256": "63E013C9BAB81ED421544D831BBD283BB4F8E0E516C119AFB23BA34AD686F793",
+  "notes": "Plus badge fix; Overview plan cards sized properly.",
   "released": "2026-12-10"
 }

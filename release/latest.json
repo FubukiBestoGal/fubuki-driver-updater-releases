@@ -1,7 +1,7 @@
 {
-  "version": "2.10.7",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.7/FubukiDriverUpdater.exe",
-  "sha256": "8D991B45CD28683E1BF5E702E17ABD81F16B5B277FADD3EFA3A2FB54A682BA51",
-  "notes": "Same layout rules on every tab.",
+  "version": "2.10.8",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.8/FubukiDriverUpdater.exe",
+  "sha256": "56C5676EBE08F958F7081F64678AFFEE43A4BAF2D97CD2554148B0C8D82CC163",
+  "notes": "Blocked versions locked correctly; sections open by results.",
   "released": "2026-12-10"
 }

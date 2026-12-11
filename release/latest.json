@@ -1,7 +1,7 @@
 {
-  "version": "2.10.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.2/FubukiDriverUpdater.exe",
-  "sha256": "0929804EF6CC08F0F232DE9FD4339BF4757B8FE90C78CA0AFBA35D15C94D2B11",
-  "notes": "Admin PC plan switch for the owner's PC.",
+  "version": "2.10.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.3/FubukiDriverUpdater.exe",
+  "sha256": "DAEA8695AE88332141B59E18B5F1F85543F2355B5BD78851DB5C41B963DCF343",
+  "notes": "Overview: taller main cards, colour-coded plan tiles.",
   "released": "2026-12-10"
 }

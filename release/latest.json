@@ -1,7 +1,7 @@
 {
-  "version": "2.10.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.1/FubukiDriverUpdater.exe",
-  "sha256": "94B77D335A87C1974527C5AF230B62C345CBE8641AB110C5122077718583CD65",
-  "notes": "Calmer Overview, new tab order, paid sections last, scan progress shows once.",
+  "version": "2.10.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.2/FubukiDriverUpdater.exe",
+  "sha256": "0929804EF6CC08F0F232DE9FD4339BF4757B8FE90C78CA0AFBA35D15C94D2B11",
+  "notes": "Admin PC plan switch for the owner's PC.",
   "released": "2026-12-10"
 }

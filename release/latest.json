@@ -1,7 +1,7 @@
 {
-  "version": "2.10.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.3/FubukiDriverUpdater.exe",
-  "sha256": "DAEA8695AE88332141B59E18B5F1F85543F2355B5BD78851DB5C41B963DCF343",
-  "notes": "Overview: taller main cards, colour-coded plan tiles.",
+  "version": "2.10.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.10.4/FubukiDriverUpdater.exe",
+  "sha256": "FD840C2EB048018D16EDC7549A71DE254A1CB892AF32972D50A70F15922EC9EA",
+  "notes": "Overview cards fill the window.",
   "released": "2026-12-10"
 }

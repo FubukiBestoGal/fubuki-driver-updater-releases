@@ -5,7 +5,7 @@
  },
  "boards": {
   "asus|prime b550m-a wifi ii": {
-   "checked": "2026-12-11T15:43:33Z",
+   "checked": "2026-12-12T09:59:22Z",
    "files": [
     {
      "c": "LAN",
@@ -363,7 +363,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b650-plus": {
-   "checked": "2026-12-11T15:43:31Z",
+   "checked": "2026-12-12T09:59:11Z",
    "files": [
     {
      "c": "LAN",
@@ -396,6 +396,14 @@
      "t": "Realtek RTL8125 LAN driver V1125.9.614.2022 For Windows 11 64-bit.<br/>Realtek RTL8125 LAN driver V10.60.615.2022 For Windows 10 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/04LAN/DRV_LAN_Realtek_8125_SZ-TSD_W11_64_V112596142022_20220908B.zip?model=PRIME B650-PLUS",
      "v": "1125.9.614.2022"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=PRIME B650-PLUS",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -556,6 +564,14 @@
      "t": "Realtek Audio Driver V6.0.9350.1 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6676/Realtek_Audio_Driver_V6.0.9350.1_WIN10_WIN11_64-bit.zip?model=PRIME B650-PLUS",
      "v": "6.0.9350.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=PRIME B650-PLUS",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -768,17 +784,17 @@
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
-     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=PRIME B650-PLUS",
+     "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
+     "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=PRIME B650-PLUS",
      "v": "9.3.3.218"
     },
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
-     "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=PRIME B650-PLUS",
+     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
+     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=PRIME B650-PLUS",
      "v": "9.3.3.218"
     },
     {
@@ -817,16 +833,16 @@
      "c": "SATA",
      "d": "2023-12-19",
      "s": "",
-     "t": "AMD RAID Driver V9.3.2.255 For Windows 10 64-bit, Windows 11 64-bit. (WHQL)",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_TP_TSD_W11_64_V932255_20231124B.zip?model=PRIME B650-PLUS",
+     "t": "AMD RaidXpert2 V9.3.2.255 for Windows 10 64-bit, Windows 11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RaidXpert2_TP_TSD_W11_64_V932255_20231124B.zip?model=PRIME B650-PLUS",
      "v": "9.3.2.255"
     },
     {
      "c": "SATA",
      "d": "2023-12-19",
      "s": "",
-     "t": "AMD RaidXpert2 V9.3.2.255 for Windows 10 64-bit, Windows 11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RaidXpert2_TP_TSD_W11_64_V932255_20231124B.zip?model=PRIME B650-PLUS",
+     "t": "AMD RAID Driver V9.3.2.255 For Windows 10 64-bit, Windows 11 64-bit. (WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_TP_TSD_W11_64_V932255_20231124B.zip?model=PRIME B650-PLUS",
      "v": "9.3.2.255"
     },
     {
@@ -849,7 +865,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b650m-a wifi ii": {
-   "checked": "2026-12-11T15:43:36Z",
+   "checked": "2026-12-12T09:59:35Z",
    "files": [
     {
      "c": "LAN",
@@ -906,6 +922,14 @@
      "t": "Realtek WIFI Driver V6001.15.124.0 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6700/Realtek_WIFI_Driver_V6001.15.124.0_WIN10_WIN11_64-bit.zip?model=PRIME B650M-A WIFI II",
      "v": "6001.15.124.0"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=PRIME B650M-A WIFI II",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -1042,6 +1066,14 @@
      "t": "Realtek Audio Driver V6.0.9381.1 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6700/Realtek_Audio_Driver_V6.0.9381.1_WIN10_WIN11_64-bit.zip?model=PRIME B650M-A WIFI II",
      "v": "6.0.9381.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=PRIME B650M-A WIFI II",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -1254,14 +1286,6 @@
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
-     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=PRIME B650M-A WIFI II",
-     "v": "9.3.3.218"
-    },
-    {
-     "c": "SATA",
-     "d": "2025-06-16",
      "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
      "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=PRIME B650M-A WIFI II",
@@ -1269,11 +1293,11 @@
     },
     {
      "c": "SATA",
-     "d": "2025-01-16",
-     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
-     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=PRIME B650M-A WIFI II",
-     "v": "9.3.3.117"
+     "d": "2025-06-16",
+     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
+     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=PRIME B650M-A WIFI II",
+     "v": "9.3.3.218"
     },
     {
      "c": "SATA",
@@ -1281,6 +1305,14 @@
      "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
      "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=PRIME B650M-A WIFI II",
+     "v": "9.3.3.117"
+    },
+    {
+     "c": "SATA",
+     "d": "2025-01-16",
+     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
+     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=PRIME B650M-A WIFI II",
      "v": "9.3.3.117"
     },
     {
@@ -1335,7 +1367,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b760m-a wifi": {
-   "checked": "2026-12-11T15:43:41Z",
+   "checked": "2026-12-12T09:59:56Z",
    "files": [
     {
      "c": "LAN",
@@ -1869,7 +1901,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b840m-a wifi": {
-   "checked": "2026-12-11T15:43:38Z",
+   "checked": "2026-12-12T09:59:42Z",
    "files": [
     {
      "c": "LAN",
@@ -1942,6 +1974,14 @@
      "t": "MediaTek Wi-Fi Driver V3.4.0.1063 for Windows Win10 64bit& Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6852/MediaTek_Wi-Fi_Driver_V3.4.0.1063_WIN10_WIN11_64-bit.zip?model=PRIME B840M-A WIFI",
      "v": "3.4.0.1063"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=PRIME B840M-A WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -2022,6 +2062,14 @@
      "t": "Realtek Audio Driver V6.0.9700.1 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6852/Realtek_Audio_Driver_V6.0.9700.1_WIN10_WIN11_64-bit.zip?model=PRIME B840M-A WIFI",
      "v": "6.0.9700.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=PRIME B840M-A WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -2202,17 +2250,17 @@
     {
      "c": "SATA",
      "d": "2025-01-16",
-     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
-     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=PRIME B840M-A WIFI",
+     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
+     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=PRIME B840M-A WIFI",
      "v": "9.3.3.117"
     },
     {
      "c": "SATA",
      "d": "2025-01-16",
-     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
-     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=PRIME B840M-A WIFI",
+     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
+     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=PRIME B840M-A WIFI",
      "v": "9.3.3.117"
     },
     {
@@ -2251,7 +2299,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime x670-p wifi": {
-   "checked": "2026-12-11T15:43:35Z",
+   "checked": "2026-12-12T09:59:29Z",
    "files": [
     {
      "c": "LAN",
@@ -2300,6 +2348,14 @@
      "t": "Realtek RTL8852BE WiFi driver V6001.15.124.0 For Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/08WIRELESS/DRV_WiFi_RTK_8852BE_SZ-TSD_W11_64_V6001151240_20220908B.zip?model=PRIME X670-P WIFI",
      "v": "6001.15.124.0"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=PRIME X670-P WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -2444,6 +2500,14 @@
      "t": "Realtek Audio Driver V6.0.9381.1 For Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/01AUDIO/DRV_Audio_RTK_SZ_RTK_W11_64_V6093811_20220815R.zip?model=PRIME X670-P WIFI",
      "v": "6.0.9381.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=PRIME X670-P WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -2769,7 +2833,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime z790-p wifi": {
-   "checked": "2026-12-11T15:43:39Z",
+   "checked": "2026-12-12T09:59:49Z",
    "files": [
     {
      "c": "LAN",
@@ -3351,7 +3415,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime z890-p wifi": {
-   "checked": "2026-12-11T15:43:42Z",
+   "checked": "2026-12-12T10:00:02Z",
    "files": [
     {
      "c": "LAN",
@@ -3941,7 +4005,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b550-f gaming wifi ii": {
-   "checked": "2026-12-11T15:43:32Z",
+   "checked": "2026-12-12T09:59:19Z",
    "files": [
     {
      "c": "LAN",
@@ -4307,7 +4371,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650-a gaming wifi": {
-   "checked": "2026-12-11T15:43:29Z",
+   "checked": "2026-12-12T09:59:05Z",
    "files": [
     {
      "c": "LAN",
@@ -4412,6 +4476,14 @@
      "t": "MediaTek Wi-Fi Driver V3.3.0.525 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6660/MediaTek_Wi-Fi_Driver_V3.3.0.525_WIN10_WIN11_64-bit.zip?model=ROG STRIX B650-A GAMING WIFI",
      "v": "3.3.0.525"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=ROG STRIX B650-A GAMING WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -4556,6 +4628,14 @@
      "t": "Realtek Audio Driver V6.3.9600.2333 For Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/01AUDIO/DRV_Audio_RTK_USB_SZ_W11_64_V6396002333_20220815R.zip?model=ROG STRIX B650-A GAMING WIFI",
      "v": "6.3.9600.2333"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=ROG STRIX B650-A GAMING WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -4848,17 +4928,17 @@
     {
      "c": "SATA",
      "d": "2025-01-16",
-     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
-     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B650-A GAMING WIFI",
+     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
+     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B650-A GAMING WIFI",
      "v": "9.3.3.117"
     },
     {
      "c": "SATA",
      "d": "2025-01-16",
-     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
-     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B650-A GAMING WIFI",
+     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
+     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B650-A GAMING WIFI",
      "v": "9.3.3.117"
     },
     {
@@ -4913,7 +4993,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-e gaming wifi": {
-   "checked": "2026-12-11T15:43:35Z",
+   "checked": "2026-12-12T09:59:32Z",
    "files": [
     {
      "c": "LAN",
@@ -5018,6 +5098,14 @@
      "t": "MediaTek Wi-Fi Driver V3.3.0.525 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6687/MediaTek_Wi-Fi_Driver_V3.3.0.525_WIN10_WIN11_64-bit.zip?model=ROG STRIX B650E-E GAMING WIFI",
      "v": "3.3.0.525"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=ROG STRIX B650E-E GAMING WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -5170,6 +5258,14 @@
      "t": "Realtek Audio Driver V6.3.9600.2333 For Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/01AUDIO/DRV_Audio_RTK_USB_SZ_W11_64_V6396002333_20220815R.zip?model=ROG STRIX B650E-E GAMING WIFI",
      "v": "6.3.9600.2333"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=ROG STRIX B650E-E GAMING WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -5527,7 +5623,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-f gaming wifi": {
-   "checked": "2026-12-11T15:43:30Z",
+   "checked": "2026-12-12T09:59:07Z",
    "files": [
     {
      "c": "LAN",
@@ -5632,6 +5728,14 @@
      "t": "MediaTek Wi-Fi Driver V3.3.0.525 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6687/MediaTek_Wi-Fi_Driver_V3.3.0.525_WIN10_WIN11_64-bit.zip?model=ROG STRIX B650E-F GAMING WIFI",
      "v": "3.3.0.525"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=ROG STRIX B650E-F GAMING WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -5784,6 +5888,14 @@
      "t": "Realtek Audio Driver V6.3.9600.2333 For Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/01AUDIO/DRV_Audio_RTK_USB_SZ_W11_64_V6396002333_20220815R.zip?model=ROG STRIX B650E-F GAMING WIFI",
      "v": "6.3.9600.2333"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=ROG STRIX B650E-F GAMING WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -6141,7 +6253,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b760-f gaming wifi": {
-   "checked": "2026-12-11T15:43:40Z",
+   "checked": "2026-12-12T09:59:51Z",
    "files": [
     {
      "c": "LAN",
@@ -6699,7 +6811,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b850-a gaming wifi": {
-   "checked": "2026-12-11T15:43:37Z",
+   "checked": "2026-12-12T09:59:39Z",
    "files": [
     {
      "c": "LAN",
@@ -6756,6 +6868,14 @@
      "t": "WiFi driver v5.4.0.2418 for Windows 11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/08WIRELESS/DRV_WiFi_MTK_MT7925_27_SZ-TSD_W11_64_V5402418_20240924R.zip?model=ROG STRIX B850-A GAMING WIFI",
      "v": "5.4.0.2418"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=ROG STRIX B850-A GAMING WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -6828,6 +6948,14 @@
      "t": "Realtek Audio Driver V6.3.9600.2393 for Windows 11,Windows 10 64-bit.(WHQL)",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6870/Realtek_Audio_Driver_V6.3.9600.2393_WIN10_WIN11_64-bit.zip?model=ROG STRIX B850-A GAMING WIFI",
      "v": "6.3.9600.2393"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=ROG STRIX B850-A GAMING WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -7016,14 +7144,6 @@
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
-     "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=ROG STRIX B850-A GAMING WIFI",
-     "v": "9.3.3.218"
-    },
-    {
-     "c": "SATA",
-     "d": "2025-06-16",
      "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
      "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=ROG STRIX B850-A GAMING WIFI",
@@ -7031,11 +7151,11 @@
     },
     {
      "c": "SATA",
-     "d": "2025-01-16",
-     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
-     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B850-A GAMING WIFI",
-     "v": "9.3.3.117"
+     "d": "2025-06-16",
+     "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
+     "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=ROG STRIX B850-A GAMING WIFI",
+     "v": "9.3.3.218"
     },
     {
      "c": "SATA",
@@ -7043,6 +7163,14 @@
      "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
      "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B850-A GAMING WIFI",
+     "v": "9.3.3.117"
+    },
+    {
+     "c": "SATA",
+     "d": "2025-01-16",
+     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
+     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=ROG STRIX B850-A GAMING WIFI",
      "v": "9.3.3.117"
     },
     {
@@ -7081,7 +7209,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b860-f gaming wifi": {
-   "checked": "2026-12-11T15:43:42Z",
+   "checked": "2026-12-12T10:00:05Z",
    "files": [
     {
      "c": "LAN",
@@ -7671,7 +7799,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x670e-e gaming wifi": {
-   "checked": "2026-12-11T15:43:34Z",
+   "checked": "2026-12-12T09:59:24Z",
    "files": [
     {
      "c": "LAN",
@@ -8221,7 +8349,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x670e-f gaming wifi": {
-   "checked": "2026-12-11T15:43:34Z",
+   "checked": "2026-12-12T09:59:26Z",
    "files": [
     {
      "c": "LAN",
@@ -8779,7 +8907,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870-a gaming wifi": {
-   "checked": "2026-12-11T15:43:37Z",
+   "checked": "2026-12-12T09:59:36Z",
    "files": [
     {
      "c": "LAN",
@@ -9209,7 +9337,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-e gaming wifi": {
-   "checked": "2026-12-11T15:43:31Z",
+   "checked": "2026-12-12T09:59:13Z",
    "files": [
     {
      "c": "LAN",
@@ -9655,7 +9783,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-h gaming wifi7": {
-   "checked": "2026-12-11T15:43:37Z",
+   "checked": "2026-12-12T09:59:38Z",
    "files": [
     {
      "c": "LAN",
@@ -9973,7 +10101,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-a gaming wifi ii": {
-   "checked": "2026-12-11T15:43:39Z",
+   "checked": "2026-12-12T09:59:44Z",
    "files": [
     {
      "c": "LAN",
@@ -10435,7 +10563,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-e gaming wifi": {
-   "checked": "2026-12-11T15:43:32Z",
+   "checked": "2026-12-12T09:59:18Z",
    "files": [
     {
      "c": "LAN",
@@ -11017,7 +11145,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z890-e gaming wifi": {
-   "checked": "2026-12-11T15:43:41Z",
+   "checked": "2026-12-12T09:59:57Z",
    "files": [
     {
      "c": "LAN",
@@ -11471,7 +11599,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b550-plus wifi ii": {
-   "checked": "2026-12-11T15:43:33Z",
+   "checked": "2026-12-12T09:59:20Z",
    "files": [
     {
      "c": "LAN",
@@ -11813,7 +11941,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus": {
-   "checked": "2026-12-11T15:43:36Z",
+   "checked": "2026-12-12T09:59:34Z",
    "files": [
     {
      "c": "LAN",
@@ -11838,6 +11966,14 @@
      "t": "Realtek RTL8125 LAN driver V1125.9.614.2022 For Windows 11 64-bit.<br/>Realtek RTL8125 LAN driver V10.60.615.2022 For Windows 10 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/04LAN/DRV_LAN_Realtek_8125_SZ-TSD_W11_64_V112596142022_20220908B.zip?model=TUF GAMING B650-PLUS",
      "v": "1125.9.614.2022"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=TUF GAMING B650-PLUS",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -11990,6 +12126,14 @@
      "t": "Realtek Audio Driver V6.0.9357.1 for Windows 10 64-bit& Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6674/Realtek_Audio_Driver_V6.0.9357.1_WIN10_WIN11_64-bit.zip?model=TUF GAMING B650-PLUS",
      "v": "6.0.9357.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=TUF GAMING B650-PLUS",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -12283,7 +12427,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus wifi": {
-   "checked": "2026-12-11T15:43:30Z",
+   "checked": "2026-12-12T09:59:10Z",
    "files": [
     {
      "c": "LAN",
@@ -12380,6 +12524,14 @@
      "t": "Realtek RTL8852BE WiFi driver V6001.15.124.0 For Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/08WIRELESS/DRV_WiFi_RTK_8852BE_SZ-TSD_W11_64_V6001151240_20220908B.zip?model=TUF GAMING B650-PLUS WIFI",
      "v": "6001.15.124.0"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=TUF GAMING B650-PLUS WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -12532,6 +12684,14 @@
      "t": "Realtek Audio Driver V6.0.9357.1 for Windows 10 64-bit& Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6674/Realtek_Audio_Driver_V6.0.9357.1_WIN10_WIN11_64-bit.zip?model=TUF GAMING B650-PLUS WIFI",
      "v": "6.0.9357.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=TUF GAMING B650-PLUS WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -12905,7 +13065,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b760-plus wifi": {
-   "checked": "2026-12-11T15:43:40Z",
+   "checked": "2026-12-12T09:59:54Z",
    "files": [
     {
      "c": "LAN",
@@ -13455,7 +13615,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b850-plus wifi": {
-   "checked": "2026-12-11T15:43:38Z",
+   "checked": "2026-12-12T09:59:41Z",
    "files": [
     {
      "c": "LAN",
@@ -13571,6 +13731,14 @@
     },
     {
      "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=TUF GAMING B850-PLUS WIFI",
+     "v": "8.09.10.2141"
+    },
+    {
+     "c": "Chipset",
      "d": "2026-05-11",
      "s": "C321BB5DD816A6D0373BD722EAF4B0551D0EDBD045D9B4369E8566E0DF618050",
      "t": "AMD Chipset driver v8.03.25.247 for Windows 10/11 64-bit.",
@@ -13656,6 +13824,14 @@
      "t": "AMD Graphics Driver V32.0.11024.2 for Windows 10 64-bit& Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6855/AMD_Graphics_Driver_V32.0.11024.2_WIN10_WIN11_64-bit.zip?model=TUF GAMING B850-PLUS WIFI",
      "v": "32.0.11024.2"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=TUF GAMING B850-PLUS WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -13844,14 +14020,6 @@
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
-     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING B850-PLUS WIFI",
-     "v": "9.3.3.218"
-    },
-    {
-     "c": "SATA",
-     "d": "2025-06-16",
      "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
      "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING B850-PLUS WIFI",
@@ -13859,11 +14027,11 @@
     },
     {
      "c": "SATA",
-     "d": "2025-01-16",
-     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
-     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING B850-PLUS WIFI",
-     "v": "9.3.3.117"
+     "d": "2025-06-16",
+     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
+     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING B850-PLUS WIFI",
+     "v": "9.3.3.218"
     },
     {
      "c": "SATA",
@@ -13871,6 +14039,14 @@
      "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
      "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING B850-PLUS WIFI",
+     "v": "9.3.3.117"
+    },
+    {
+     "c": "SATA",
+     "d": "2025-01-16",
+     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
+     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING B850-PLUS WIFI",
      "v": "9.3.3.117"
     },
     {
@@ -13909,7 +14085,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x670e-plus wifi": {
-   "checked": "2026-12-11T15:43:34Z",
+   "checked": "2026-12-12T09:59:28Z",
    "files": [
     {
      "c": "LAN",
@@ -14006,6 +14182,14 @@
      "t": "MediaTek Wi-Fi Driver V3.3.0.525 for Windows 10 64-bit & Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6674/MediaTek_Wi-Fi_Driver_V3.3.0.525_WIN10_WIN11_64-bit.zip?model=TUF GAMING X670E-PLUS WIFI",
      "v": "3.3.0.525"
+    },
+    {
+     "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=TUF GAMING X670E-PLUS WIFI",
+     "v": "8.09.10.2141"
     },
     {
      "c": "Chipset",
@@ -14126,6 +14310,14 @@
      "t": "Realtek Audio Driver V6.0.9357.1 for Windows 10 64-bit& Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6674/Realtek_Audio_Driver_V6.0.9357.1_WIN10_WIN11_64-bit.zip?model=TUF GAMING X670E-PLUS WIFI",
      "v": "6.0.9357.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=TUF GAMING X670E-PLUS WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -14346,14 +14538,6 @@
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
-     "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING X670E-PLUS WIFI",
-     "v": "9.3.3.218"
-    },
-    {
-     "c": "SATA",
-     "d": "2025-06-16",
      "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
      "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING X670E-PLUS WIFI",
@@ -14361,11 +14545,11 @@
     },
     {
      "c": "SATA",
-     "d": "2025-01-16",
-     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
-     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING X670E-PLUS WIFI",
-     "v": "9.3.3.117"
+     "d": "2025-06-16",
+     "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
+     "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING X670E-PLUS WIFI",
+     "v": "9.3.3.218"
     },
     {
      "c": "SATA",
@@ -14373,6 +14557,14 @@
      "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
      "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING X670E-PLUS WIFI",
+     "v": "9.3.3.117"
+    },
+    {
+     "c": "SATA",
+     "d": "2025-01-16",
+     "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
+     "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING X670E-PLUS WIFI",
      "v": "9.3.3.117"
     },
     {
@@ -14427,7 +14619,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x870-plus wifi": {
-   "checked": "2026-12-11T15:43:31Z",
+   "checked": "2026-12-12T09:59:15Z",
    "files": [
     {
      "c": "LAN",
@@ -14543,6 +14735,14 @@
     },
     {
      "c": "Chipset",
+     "d": "2026-12-11",
+     "s": "77A2AEEBD3E1A99EA0B065108DCD6B8F5DE20922FED31217520BB6500801ACE9",
+     "t": "AMD Chipset Driver V8.09.10.2141 for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/03CHIPSET/DRV_Chipset_AMD_AM5_SZ-TSD_W11_64_V809102141_20261211R.zip?model=TUF GAMING X870-PLUS WIFI",
+     "v": "8.09.10.2141"
+    },
+    {
+     "c": "Chipset",
      "d": "2026-05-11",
      "s": "C321BB5DD816A6D0373BD722EAF4B0551D0EDBD045D9B4369E8566E0DF618050",
      "t": "AMD Chipset driver v8.03.25.247 for Windows 10/11 64-bit.",
@@ -14620,6 +14820,14 @@
      "t": "Realtek Audio Driver V6.0.9700.1 for Windows 10 64-bit& Win11 64-bit---(WHQL).",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/M6855/Realtek_Audio_Driver_V6.0.9700.1_WIN10_WIN11_64-bit.zip?model=TUF GAMING X870-PLUS WIFI",
      "v": "6.0.9700.1"
+    },
+    {
+     "c": "VGA Drivers",
+     "d": "2026-12-11",
+     "s": "E3D00606662AF5939F83FC89C41A0061D1766B4F97B298FF8CA6ED6E98BA04E4",
+     "t": "AMD Graphics Driver V2026.11.23 (Package version)  for Windows 10 64-bit, Windows 11 64-bit.(WHQL)",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/07VGA/DRV_VGA_AMD_AM5_SZ-TSD_W11_64_V20261123_20261211R.zip?model=TUF GAMING X870-PLUS WIFI",
+     "v": "2026.11.23"
     },
     {
      "c": "VGA Drivers",
@@ -14880,14 +15088,6 @@
     {
      "c": "SATA",
      "d": "2025-06-16",
-     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
-     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING X870-PLUS WIFI",
-     "v": "9.3.3.218"
-    },
-    {
-     "c": "SATA",
-     "d": "2025-06-16",
      "s": "8BD49BC7FAC1B9319F31B0D15B19144DB0C20BC4FEC47DE46C9B667B818EA90B",
      "t": "AMD RAID Driver V9.3.3.218 for Windows 10/11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING X870-PLUS WIFI",
@@ -14895,11 +15095,11 @@
     },
     {
      "c": "SATA",
-     "d": "2025-01-16",
-     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
-     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
-     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING X870-PLUS WIFI",
-     "v": "9.3.3.117"
+     "d": "2025-06-16",
+     "s": "1C30FE1CE006329AA27F0C1D13D0CFADA62934240B14632C50D95F894544B686",
+     "t": "AMD RAIDXpert2 v9.3.3.218 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933218_20250616R.zip?model=TUF GAMING X870-PLUS WIFI",
+     "v": "9.3.3.218"
     },
     {
      "c": "SATA",
@@ -14907,6 +15107,14 @@
      "s": "311088CF04FE00812BE6C939111980EDE7E5ABE52E68279CCE1E7EB6535F61FF",
      "t": "AMD RAIDXpert2 Utility v9.3.3.117 for Windows10, Windows11 64-bit.",
      "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_Xpert2_AM5_SZ-TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING X870-PLUS WIFI",
+     "v": "9.3.3.117"
+    },
+    {
+     "c": "SATA",
+     "d": "2025-01-16",
+     "s": "0699AD038CF6451D61F52ABDCF205E2392851042FDA359FD661EA3274C459E1D",
+     "t": "AMD RAID Driver V9.3.3.117 for Windows 10 64-bit& Win11 64-bit",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/05SATA/DRV_RAID_AMD_RAID_Driver_SZ_TSD_W11_64_V933117_20250116R.zip?model=TUF GAMING X870-PLUS WIFI",
      "v": "9.3.3.117"
     },
     {
@@ -14945,7 +15153,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming z790-plus wifi": {
-   "checked": "2026-12-11T15:43:39Z",
+   "checked": "2026-12-12T09:59:46Z",
    "files": [
     {
      "c": "LAN",
@@ -15519,7 +15727,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming z890-plus wifi": {
-   "checked": "2026-12-11T15:43:42Z",
+   "checked": "2026-12-12T10:00:00Z",
    "files": [
     {
      "c": "LAN",
@@ -16093,7 +16301,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   }
  },
- "generated": "2026-12-11T15:43:29Z",
+ "generated": "2026-12-12T09:54:21Z",
  "nvidia": {
   "devices": {
    "1E02": {
@@ -16993,7 +17201,7 @@
     "version": "621.47"
    }
   },
-  "lastFull": "2026-12-10T23:34:00Z"
+  "lastFull": "2026-12-12T09:59:03Z"
  },
  "reportUrl": "",
  "version": 1

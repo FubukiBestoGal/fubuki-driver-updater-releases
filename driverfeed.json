@@ -5,7 +5,7 @@
  },
  "boards": {
   "asus|prime b550m-a wifi ii": {
-   "checked": "2026-12-17T06:32:21Z",
+   "checked": "2026-12-17T13:43:33Z",
    "files": [
     {
      "c": "LAN",
@@ -363,7 +363,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b650-plus": {
-   "checked": "2026-12-17T06:32:19Z",
+   "checked": "2026-12-17T13:43:20Z",
    "files": [
     {
      "c": "LAN",
@@ -865,7 +865,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b650m-a wifi ii": {
-   "checked": "2026-12-17T06:32:24Z",
+   "checked": "2026-12-17T13:43:49Z",
    "files": [
     {
      "c": "LAN",
@@ -1367,7 +1367,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b760m-a wifi": {
-   "checked": "2026-12-17T06:32:29Z",
+   "checked": "2026-12-17T13:44:14Z",
    "files": [
     {
      "c": "LAN",
@@ -1763,6 +1763,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "2C4450B4FC641B1BCBBF9EF86A27E376D07201153875B5A2905F20BDDEF307EE",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_PPSU_SystemInformation_v3.03.45.zip?model=PRIME B760M-A WIFI",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "2CBB48443A8C71E31C5FA85DF7F90BB15FC4B9AD7FBB329820D44B5B9E679A05",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -1901,7 +1909,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime b840m-a wifi": {
-   "checked": "2026-12-17T06:32:26Z",
+   "checked": "2026-12-17T13:44:00Z",
    "files": [
     {
      "c": "LAN",
@@ -2299,7 +2307,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime x670-p wifi": {
-   "checked": "2026-12-17T06:32:23Z",
+   "checked": "2026-12-17T13:43:42Z",
    "files": [
     {
      "c": "LAN",
@@ -2833,7 +2841,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime z790-p wifi": {
-   "checked": "2026-12-17T06:32:28Z",
+   "checked": "2026-12-17T13:44:07Z",
    "files": [
     {
      "c": "LAN",
@@ -3261,6 +3269,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "2C4450B4FC641B1BCBBF9EF86A27E376D07201153875B5A2905F20BDDEF307EE",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_PPSU_SystemInformation_v3.03.45.zip?model=PRIME Z790-P WIFI",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "2CBB48443A8C71E31C5FA85DF7F90BB15FC4B9AD7FBB329820D44B5B9E679A05",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -3415,7 +3431,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|prime z890-p wifi": {
-   "checked": "2026-12-17T06:32:30Z",
+   "checked": "2026-12-17T13:44:21Z",
    "files": [
     {
      "c": "LAN",
@@ -4005,7 +4021,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b550-f gaming wifi ii": {
-   "checked": "2026-12-17T06:32:21Z",
+   "checked": "2026-12-17T13:43:29Z",
    "files": [
     {
      "c": "LAN",
@@ -4371,7 +4387,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650-a gaming wifi": {
-   "checked": "2026-12-17T06:32:18Z",
+   "checked": "2026-12-17T13:43:12Z",
    "files": [
     {
      "c": "LAN",
@@ -4993,7 +5009,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-e gaming wifi": {
-   "checked": "2026-12-17T06:32:24Z",
+   "checked": "2026-12-17T13:43:45Z",
    "files": [
     {
      "c": "LAN",
@@ -5623,7 +5639,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b650e-f gaming wifi": {
-   "checked": "2026-12-17T06:32:18Z",
+   "checked": "2026-12-17T13:43:14Z",
    "files": [
     {
      "c": "LAN",
@@ -6253,7 +6269,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b760-f gaming wifi": {
-   "checked": "2026-12-17T06:32:28Z",
+   "checked": "2026-12-17T13:44:10Z",
    "files": [
     {
      "c": "LAN",
@@ -6673,6 +6689,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "2C4450B4FC641B1BCBBF9EF86A27E376D07201153875B5A2905F20BDDEF307EE",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_PPSU_SystemInformation_v3.03.45.zip?model=ROG STRIX B760-F GAMING WIFI",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "2CBB48443A8C71E31C5FA85DF7F90BB15FC4B9AD7FBB329820D44B5B9E679A05",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -6811,7 +6835,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b850-a gaming wifi": {
-   "checked": "2026-12-17T06:32:26Z",
+   "checked": "2026-12-17T13:43:56Z",
    "files": [
     {
      "c": "LAN",
@@ -7209,7 +7233,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix b860-f gaming wifi": {
-   "checked": "2026-12-17T06:32:31Z",
+   "checked": "2026-12-17T13:44:23Z",
    "files": [
     {
      "c": "LAN",
@@ -7799,7 +7823,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x670e-e gaming wifi": {
-   "checked": "2026-12-17T06:32:22Z",
+   "checked": "2026-12-17T13:43:35Z",
    "files": [
     {
      "c": "LAN",
@@ -8349,7 +8373,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x670e-f gaming wifi": {
-   "checked": "2026-12-17T06:32:22Z",
+   "checked": "2026-12-17T13:43:37Z",
    "files": [
     {
      "c": "LAN",
@@ -8907,7 +8931,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870-a gaming wifi": {
-   "checked": "2026-12-17T06:32:25Z",
+   "checked": "2026-12-17T13:43:52Z",
    "files": [
     {
      "c": "LAN",
@@ -9337,7 +9361,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-e gaming wifi": {
-   "checked": "2026-12-17T06:32:19Z",
+   "checked": "2026-12-17T13:43:22Z",
    "files": [
     {
      "c": "LAN",
@@ -9783,7 +9807,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix x870e-h gaming wifi7": {
-   "checked": "2026-12-17T06:32:25Z",
+   "checked": "2026-12-17T13:43:54Z",
    "files": [
     {
      "c": "LAN",
@@ -10101,7 +10125,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-a gaming wifi ii": {
-   "checked": "2026-12-17T06:32:27Z",
+   "checked": "2026-12-17T13:44:01Z",
    "files": [
     {
      "c": "LAN",
@@ -10563,7 +10587,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z790-e gaming wifi": {
-   "checked": "2026-12-17T06:32:20Z",
+   "checked": "2026-12-17T13:43:27Z",
    "files": [
     {
      "c": "LAN",
@@ -11145,7 +11169,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|rog strix z890-e gaming wifi": {
-   "checked": "2026-12-17T06:32:29Z",
+   "checked": "2026-12-17T13:44:16Z",
    "files": [
     {
      "c": "LAN",
@@ -11599,7 +11623,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b550-plus wifi ii": {
-   "checked": "2026-12-17T06:32:21Z",
+   "checked": "2026-12-17T13:43:31Z",
    "files": [
     {
      "c": "LAN",
@@ -11941,7 +11965,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus": {
-   "checked": "2026-12-17T06:32:24Z",
+   "checked": "2026-12-17T13:43:47Z",
    "files": [
     {
      "c": "LAN",
@@ -12427,7 +12451,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b650-plus wifi": {
-   "checked": "2026-12-17T06:32:19Z",
+   "checked": "2026-12-17T13:43:17Z",
    "files": [
     {
      "c": "LAN",
@@ -13065,7 +13089,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b760-plus wifi": {
-   "checked": "2026-12-17T06:32:29Z",
+   "checked": "2026-12-17T13:44:11Z",
    "files": [
     {
      "c": "LAN",
@@ -13477,6 +13501,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "2C4450B4FC641B1BCBBF9EF86A27E376D07201153875B5A2905F20BDDEF307EE",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_PPSU_SystemInformation_v3.03.45.zip?model=TUF GAMING B760-PLUS WIFI",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "2CBB48443A8C71E31C5FA85DF7F90BB15FC4B9AD7FBB329820D44B5B9E679A05",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -13615,7 +13647,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming b850-plus wifi": {
-   "checked": "2026-12-17T06:32:26Z",
+   "checked": "2026-12-17T13:43:58Z",
    "files": [
     {
      "c": "LAN",
@@ -14085,7 +14117,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x670e-plus wifi": {
-   "checked": "2026-12-17T06:32:23Z",
+   "checked": "2026-12-17T13:43:40Z",
    "files": [
     {
      "c": "LAN",
@@ -14619,7 +14651,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming x870-plus wifi": {
-   "checked": "2026-12-17T06:32:20Z",
+   "checked": "2026-12-17T13:43:25Z",
    "files": [
     {
      "c": "LAN",
@@ -15153,7 +15185,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming z790-plus wifi": {
-   "checked": "2026-12-17T06:32:27Z",
+   "checked": "2026-12-17T13:44:04Z",
    "files": [
     {
      "c": "LAN",
@@ -15573,6 +15605,14 @@
     },
     {
      "c": "Software and Utility",
+     "d": "2026-12-10",
+     "s": "2C4450B4FC641B1BCBBF9EF86A27E376D07201153875B5A2905F20BDDEF307EE",
+     "t": "ASUS AI Suite 3 V3.03.45 for Windows 10/11 64-bit.",
+     "u": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/AI_Suite_3_v3.03.45/AISuite3_PPSU_SystemInformation_v3.03.45.zip?model=TUF GAMING Z790-PLUS WIFI",
+     "v": "3.03.45"
+    },
+    {
+     "c": "Software and Utility",
      "d": "2026-07-29",
      "s": "2CBB48443A8C71E31C5FA85DF7F90BB15FC4B9AD7FBB329820D44B5B9E679A05",
      "t": "ASUS AI Suite 3 V3.03.44",
@@ -15727,7 +15767,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   },
   "asus|tuf gaming z890-plus wifi": {
-   "checked": "2026-12-17T06:32:30Z",
+   "checked": "2026-12-17T13:44:18Z",
    "files": [
     {
      "c": "LAN",
@@ -16301,7 +16341,7 @@
    "page": "https://rog.asus.com/support/download-center/"
   }
  },
- "generated": "2026-12-17T06:32:18Z",
+ "generated": "2026-12-17T13:43:10Z",
  "nvidia": {
   "devices": {
    "1E02": {

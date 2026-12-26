@@ -23,7 +23,8 @@ SEARCH = "https://www.catalog.update.microsoft.com/Search.aspx?q="
 MAX_SEARCHES = int(os.environ.get("MAX_SEARCHES", "1500"))
 REFRESH_H = 22
 PAUSE = 1.0
-KEEP_ROWS = 10
+KEEP_VERSIONS = 3   # per Windows release
+KEEP_COPIES = 3     # of one version, per Windows release
 QUERY_RE = re.compile(r"^[A-Z0-9_&]{6,90}$")
 
 def now():
@@ -57,10 +58,35 @@ def parse(page):
 def vkey(v):
     return [int(x) for x in re.findall(r"\d+", v)]
 
+def release(r):
+    """The Windows release an entry is for ("26H1", "24H2", "Vibranium", ...): each needs its own newest drivers."""
+    m = re.search(r"Windows (10|11)[^,]*,? (?:version )?(\d\dH\d|\d{4}|Vibranium)?", r["p"])
+    return (m.group(1), m.group(2) or "") if m else ("", "")
+
 def useful(rows):
-    keep = [r for r in rows if "Driver" in r["c"] and ("Windows 11" in r["p"] or "Windows 10" in r["p"])]
-    keep.sort(key=lambda r: vkey(r["v"]), reverse=True)
-    return keep[:KEEP_ROWS]
+    """Newest first, keeping room for every Windows release: the newest entries are often for a release most PCs don't run."""
+    keep = {r["id"]: r for r in rows if "Driver" in r["c"] and ("Windows 11" in r["p"] or "Windows 10" in r["p"])}
+    ordered = sorted(keep.values(), key=lambda r: vkey(r["v"]), reverse=True)
+    out, versions, copies = [], {}, {}
+    for r in ordered:
+        rel = release(r)
+        seen = versions.setdefault(rel, [])
+        if r["v"] not in seen:
+            if len(seen) >= KEEP_VERSIONS: continue
+            seen.append(r["v"])
+        n = copies.get((rel, r["v"]), 0)
+        if n >= KEEP_COPIES: continue      # same version, listed per processor type; the app tries the next if one doesn't fit
+        copies[(rel, r["v"])] = n + 1
+        out.append(r)
+    return out
+
+def search(q):
+    rows = parse(get(SEARCH + urllib.parse.quote(q)))
+    # The first page holds 25 results, mostly Windows 11. Windows 10's have to be asked for by its release name.
+    if rows and len(rows) >= 25 and not any("Windows 10" in r["p"] for r in rows):
+        time.sleep(PAUSE)
+        rows += parse(get(SEARCH + urllib.parse.quote(q + " Vibranium")))
+    return rows
 
 def load_queries(root):
     qs = set()
@@ -106,7 +132,7 @@ def main():
     done = fails = 0
     for q in due:
         try:
-            rows = useful(parse(get(SEARCH + urllib.parse.quote(q))))
+            rows = useful(search(q))
             s = load_shard(shard(q))
             s["queries"][q] = rows  # [] means "checked, nothing usable" - the app then doesn't search itself
             index["checked"][q] = iso(now())

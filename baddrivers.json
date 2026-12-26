@@ -1,7 +1,67 @@
 {
-  "copyright": "Copyright (c) 2026 Fubuki Works. All rights reserved. This database is proprietary and is provided solely for use by Fubuki Driver Updater. Copying, redistributing or reusing it, in whole or in part, without written permission is prohibited.",
-  "version": 1,
-  "updated": "2026-11-30",
-  "note": "Driver versions with confirmed, widespread problems. Entries need a public source (vendor advisory, known-issues list or Microsoft safeguard hold). Matched by hardware ID prefix + exact version.",
-  "entries": []
+  "copyright": "Copyright (c) 2026 Shizuri Software. All rights reserved. This database is proprietary and is provided solely for use by Shizuri Driver Updater. Copying, redistributing or reusing it, in whole or in part, without written permission is prohibited.",
+  "version": 3,
+  "updated": "2026-12-26",
+  "note": "entries = faults the driver's maker or Microsoft confirmed: skipped. cautions = widely reported, not confirmed: shown with a warning, never blocked. Matched by hardware ID prefix (or product) + exact version, and by Windows build where the fault depends on it.",
+  "entries": [
+    {
+      "id": "nvidia-595.59", "name": "NVIDIA graphics driver", "hardwareIdPrefix": "PCI\\VEN_10DE", "deviceClass": "DISPLAY",
+      "versions": ["595.59"], "fixedIn": "595.71",
+      "reason": "NVIDIA withdrew this driver the day it came out because of a fault with fan control, and told anyone affected to go back to 591.86.",
+      "link": "https://www.nvidia.com/en-us/geforce/news/resident-evil-requiem-geforce-game-ready-driver/"
+    },
+    {
+      "id": "nvidia-621-ssd-writes", "name": "NVIDIA graphics driver", "hardwareIdPrefix": "PCI\\VEN_10DE", "deviceClass": "DISPLAY",
+      "versions": ["621.14", "621.24"], "fixedIn": "621.40",
+      "reason": "It can keep writing to a log file on your system drive non-stop, which wears an SSD. NVIDIA lists this as bug 7116722 and released a fix.",
+      "link": "https://nvidia.custhelp.com/app/answers/detail/a_id/5940"
+    },
+    {
+      "id": "nvidia-576.02", "name": "NVIDIA graphics driver", "hardwareIdPrefix": "PCI\\VEN_10DE", "deviceClass": "DISPLAY",
+      "versions": ["576.02"], "fixedIn": "576.15",
+      "reason": "After sleep it can stop reporting the graphics card's temperature, so fan tools work from a wrong reading. It could also crash some games on RTX 50 cards. NVIDIA fixed both in a hotfix.",
+      "link": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/563010/geforce-grd-57602-feedback-thread-released-41625/3524072/"
+    },
+    {
+      "id": "amd-26.6.2-win10", "name": "AMD Software: Adrenalin Edition", "product": "amd-adrenalin", "maxBuild": 21999,
+      "versions": ["26.6.2"], "fixedIn": "26.6.4",
+      "reason": "On Windows 10 it can leave a Radeon RX card with an error in Device Manager and AMD Software unable to start. AMD confirmed it. Windows 11 isn't affected.",
+      "link": "https://www.amd.com/en/resources/support-articles/faqs/PA-622.html"
+    },
+    {
+      "id": "intel-sst-5152-lp", "name": "Intel Smart Sound Technology audio controller", "hardwareIdPrefix": "PCI\\VEN_8086&DEV_A0C8", "minBuild": 22000,
+      "versions": ["10.29.0.5152", "10.30.0.5152"], "fixedIn": "10.29.0.5714 / 10.30.0.5714",
+      "reason": "It can cause blue screens on Windows 11 with 11th Gen Intel Core processors. Microsoft and Intel confirmed it.",
+      "link": "https://learn.microsoft.com/en-us/windows/release-health/known-issues/known-issue-2746"
+    },
+    {
+      "id": "intel-sst-5152-h", "name": "Intel Smart Sound Technology audio controller", "hardwareIdPrefix": "PCI\\VEN_8086&DEV_43C8", "minBuild": 22000,
+      "versions": ["10.29.0.5152", "10.30.0.5152"], "fixedIn": "10.29.0.5714 / 10.30.0.5714",
+      "reason": "It can cause blue screens on Windows 11 with 11th Gen Intel Core processors. Microsoft and Intel confirmed it.",
+      "link": "https://learn.microsoft.com/en-us/windows/release-health/known-issues/known-issue-2746"
+    }
+  ],
+  "cautions": [
+    {
+      "id": "nvidia-621.47-reports", "name": "NVIDIA graphics driver", "hardwareIdPrefix": "PCI\\VEN_10DE", "deviceClass": "DISPLAY",
+      "versions": ["621.47"], "added": "2026-12-26",
+      "reason": "Some people report black screens and game crashes with it; others have no trouble. NVIDIA hasn't confirmed a fault.",
+      "link": "https://www.notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html",
+      "sources": ["https://www.pcguide.com/news/latest-nvidia-621-47-driver-still-has-issues-and-this-time-gamers-report-noticeable-performance-drops/"]
+    },
+    {
+      "id": "amd-26.12.1-video", "name": "AMD Software: Adrenalin Edition", "product": "amd-adrenalin",
+      "versions": ["26.12.1"], "added": "2026-12-26",
+      "reason": "Some Radeon owners report video stuttering or repeating frames in browsers and video players. AMD hasn't confirmed a fault.",
+      "link": "https://wccftech.com/amds-latest-adrenalin-26-12-1-driver-reportedly-breaks-hardware-accelerated-video-playback-causing-stuttering-and-endless-frame-loops/",
+      "sources": ["https://windowsforum.com/news/amd-adrenalin-26-12-1-adds-directx-ai-support-fixes-memory-leak-and-game-bugs-megathread.457330/"]
+    },
+    {
+      "id": "mediatek-mt7925-5.7.0.5659", "name": "MediaTek Wi-Fi 7 MT7925", "hardwareIdPrefix": "PCI\\VEN_14C3&DEV_7925", "minBuild": 26300,
+      "versions": ["5.7.0.5659"], "added": "2026-12-26",
+      "reason": "Some HP and ASUS laptop owners report repeated blue screens with it on Windows 11 26H2. Neither MediaTek nor Microsoft has confirmed a fault.",
+      "link": "https://whycrashed.com/why/driver/mtkwecx-sys",
+      "sources": ["https://kiosknews.app/article/6c9538e32f930df0"]
+    }
+  ]
 }

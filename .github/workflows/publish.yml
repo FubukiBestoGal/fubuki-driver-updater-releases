@@ -19,14 +19,14 @@ jobs:
         run: |
           VERSION=$(jq -r .version release/latest.json)
           EXPECTED=$(jq -r .sha256 release/latest.json | tr a-f A-F)
-          ACTUAL=$(sha256sum release/FubukiDriverUpdater.exe | cut -d' ' -f1 | tr a-f A-F)
+          ACTUAL=$(sha256sum release/ShizuriDriverUpdater.exe | cut -d' ' -f1 | tr a-f A-F)
           if [ "$EXPECTED" != "$ACTUAL" ]; then echo "Checksum mismatch: $EXPECTED vs $ACTUAL"; exit 1; fi
           NOTES=$(jq -r .notes release/latest.json)
           if gh release view "v$VERSION" >/dev/null 2>&1; then
-            gh release upload "v$VERSION" release/FubukiDriverUpdater.exe release/latest.json --clobber
+            gh release upload "v$VERSION" release/ShizuriDriverUpdater.exe release/latest.json --clobber
           else
-            gh release create "v$VERSION" release/FubukiDriverUpdater.exe release/latest.json \
-              --title "Fubuki Driver Updater $VERSION" --notes "$NOTES" --latest
+            gh release create "v$VERSION" release/ShizuriDriverUpdater.exe release/latest.json \
+              --title "Shizuri Driver Updater $VERSION" --notes "$NOTES" --latest
           fi
       - name: Keep only the newest 3 releases (work-in-progress builds)
         # Pre-launch rule (Justyn, Dec 1 2026): while the product is a work in progress, older builds are deleted

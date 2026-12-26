@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy — Fubuki Driver Updater</title>
-<meta name="description" content="What Fubuki Driver Updater keeps on your PC, what it sends and to whom.">
+<title>Privacy policy — Shizuri Driver Updater</title>
+<meta name="description" content="What Shizuri Driver Updater keeps on your PC, what it sends and to whom.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -20,17 +20,17 @@ footer{border-top:1px solid #2A2D52;margin-top:56px;padding-top:20px;font-size:1
 </head>
 <body>
 <main>
-<a href="./">← Fubuki Driver Updater</a>
+<a href="./">← Shizuri Driver Updater</a>
 <h1>Privacy policy</h1>
-<p class="muted">Effective 10 December 2026 · Fubuki Works · support@fubukiworks.com</p>
+<p class="muted">Effective 10 December 2026 · Shizuri Software · support@fubukiworks.com</p>
 
 <h2>The short version</h2>
-<p>Fubuki Driver Updater does its work on your PC. It has no account, shows no ads and sends no usage tracking or analytics.</p>
-<p>To find driver updates it needs to know whether something newer exists from the companies that publish drivers: Microsoft, NVIDIA, AMD and your PC or motherboard maker. Fubuki's own service checks most of them once a day, so your PC usually just downloads Fubuki's list of the latest versions, and asks a company directly only for hardware that list doesn't cover yet. Unless you turn it off, Fubuki also shares your devices' hardware IDs (chip maker and model numbers) so the daily check covers your hardware. None of this includes your name, your files or anything you type.</p>
-<p>Everything Fubuki records (scan results, history, backups, logs) stays in a folder on your PC, and you can delete it at any time.</p>
+<p>Shizuri Driver Updater does its work on your PC. It has no account, shows no ads and sends no usage tracking or analytics.</p>
+<p>To find driver updates it needs to know whether something newer exists from the companies that publish drivers: Microsoft, NVIDIA, AMD and your PC or motherboard maker. Shizuri's own service checks most of them once a day, so your PC usually just downloads Shizuri's list of the latest versions, and asks a company directly only for hardware that list doesn't cover yet. Unless you turn it off, Shizuri also shares your devices' hardware IDs (chip maker and model numbers) so the daily check covers your hardware. None of this includes your name, your files or anything you type.</p>
+<p>Everything Shizuri records (scan results, history, backups, logs) stays in a folder on your PC, and you can delete it at any time.</p>
 
 <h2>What stays on your PC</h2>
-<p>Fubuki keeps its records in C:\ProgramData\FubukiDriverUpdater and never uploads them.</p>
+<p>Shizuri keeps its records in C:\ProgramData\ShizuriDriverUpdater and never uploads them.</p>
 <div class="scroll"><table>
 <tr><th>What</th><th>Why it's kept</th><th>How long</th></tr>
 <tr><td>Last scan results</td><td>To show the app's tabs without rescanning</td><td>Replaced at each scan</td></tr>
@@ -40,30 +40,30 @@ footer{border-top:1px solid #2A2D52;margin-top:56px;padding-top:20px;font-size:1
 <tr><td>Activity log</td><td>To explain what happened if something goes wrong</td><td>One file per month</td></tr>
 <tr><td>Hardware health readings</td><td>Drive wear, temperatures and error counts from your own hardware</td><td>Replaced at each scan</td></tr>
 </table></div>
-<p>A support snapshot or report is a file Fubuki writes to a folder you choose. It reaches someone only if you send it yourself. Uninstalling Fubuki and deleting that folder removes everything it stored.</p>
+<p>A support snapshot or report is a file Shizuri writes to a folder you choose. It reaches someone only if you send it yourself. Uninstalling Shizuri and deleting that folder removes everything it stored.</p>
 
-<h2>What Fubuki sends, to whom, and why</h2>
-<p>Fubuki only sends what a source needs to answer "is there a newer driver for this hardware?". Like any internet request, each one also shows that company your IP address, and each company's own privacy policy covers what it does with a request.</p>
+<h2>What Shizuri sends, to whom, and why</h2>
+<p>Shizuri only sends what a source needs to answer "is there a newer driver for this hardware?". Like any internet request, each one also shows that company your IP address, and each company's own privacy policy covers what it does with a request.</p>
 <div class="scroll"><table>
-<tr><th>Who</th><th>What Fubuki sends</th><th>When</th></tr>
+<tr><th>Who</th><th>What Shizuri sends</th><th>When</th></tr>
 <tr><td>Microsoft (Windows Update)</td><td>Asked through Windows' own update service, under Microsoft's privacy statement</td><td>Each scan</td></tr>
-<tr><td>Microsoft Update Catalog</td><td>Hardware IDs of your devices, as search terms</td><td>Only for devices Fubuki's daily check doesn't cover yet</td></tr>
-<tr><td>NVIDIA</td><td>Your graphics card's device ID, Windows version and language</td><td>Only if your card isn't in Fubuki's driver feed</td></tr>
+<tr><td>Microsoft Update Catalog</td><td>Hardware IDs of your devices, as search terms</td><td>Only for devices Shizuri's daily check doesn't cover yet</td></tr>
+<tr><td>NVIDIA</td><td>Your graphics card's device ID, Windows version and language</td><td>Only if your card isn't in Shizuri's driver feed</td></tr>
 <tr><td>AMD</td><td>Your chipset or graphics model</td><td>Only on AMD systems the driver feed doesn't cover</td></tr>
 <tr><td>Your motherboard maker (ASUS, MSI or Gigabyte)</td><td>Your motherboard model</td><td>Only if your board isn't in the driver feed</td></tr>
 <tr><td>Your PC maker (Dell, HP or Lenovo)</td><td>Your model number, to fetch that model's driver list</td><td>Only if your model isn't in the driver feed</td></tr>
-<tr><td>LOLDrivers (loldrivers.io)</td><td>Nothing about you; Fubuki downloads the whole list</td><td>Each scan and the daily security watch</td></tr>
-<tr><td>Fubuki's update server and driver feed (GitHub)</td><td>Nothing about you; Fubuki downloads the latest app version, safety lists and driver versions</td><td>At start-up, each scan and the daily check</td></tr>
-<tr><td>Fubuki's device-report service</td><td>Your devices' hardware IDs (e.g. VEN_8086&amp;DEV_15F3), your motherboard model, on Dell, HP and Lenovo PCs the model ID, and the app version. No device names, driver versions, PC name, serial numbers or account. The service sees your IP address like any request but doesn't keep it.</td><td>When your hardware changes, otherwise at most once a week; on by default, and off at install or in Settings › Updates</td></tr>
+<tr><td>LOLDrivers (loldrivers.io)</td><td>Nothing about you; Shizuri downloads the whole list</td><td>Each scan and the daily security watch</td></tr>
+<tr><td>Shizuri's update server and driver feed (GitHub)</td><td>Nothing about you; Shizuri downloads the latest app version, safety lists and driver versions</td><td>At start-up, each scan and the daily check</td></tr>
+<tr><td>Shizuri's device-report service</td><td>Your devices' hardware IDs (e.g. VEN_8086&amp;DEV_15F3), your motherboard model, on Dell, HP and Lenovo PCs the model ID, and the app version. No device names, driver versions, PC name, serial numbers or account. The service sees your IP address like any request but doesn't keep it.</td><td>When your hardware changes, otherwise at most once a week; on by default, and off at install or in Settings › Updates</td></tr>
 <tr><td>Microsoft connection test (msftconnecttest.com)</td><td>A standard "am I online?" request</td><td>Only when you run the No internet fix</td></tr>
 </table></div>
-<p>Fubuki does not send your PC's name, your Windows user name, your files, the list of programs you have installed, or your scan results to anyone.</p>
+<p>Shizuri does not send your PC's name, your Windows user name, your files, the list of programs you have installed, or your scan results to anyone.</p>
 
 <h2>Purchases and licence keys</h2>
-<p>Paid plans are sold by the store you buy from, such as the Microsoft Store or Steam. That store collects your name, email and payment details, charges you, and handles tax, receipts and refunds under its own privacy policy. Fubuki Works never sees your card.</p>
-<p>When you activate a plan, Fubuki sends your licence key or store receipt and a random ID made for this PC, to activate the plan and count how many PCs use it. It re-checks from time to time so the plan stays on. Your PC's name is not sent. The Free plan needs no key, no account and no email.</p>
+<p>Paid plans are sold by the store you buy from, such as the Microsoft Store or Steam. That store collects your name, email and payment details, charges you, and handles tax, receipts and refunds under its own privacy policy. Shizuri Software never sees your card.</p>
+<p>When you activate a plan, Shizuri sends your licence key or store receipt and a random ID made for this PC, to activate the plan and count how many PCs use it. It re-checks from time to time so the plan stays on. Your PC's name is not sent. The Free plan needs no key, no account and no email.</p>
 
-<h2>What Fubuki never does</h2>
+<h2>What Shizuri never does</h2>
 <ul>
 <li>Sell, rent or share your information with advertisers or data brokers</li>
 <li>Track how you use the app, or send crash reports without asking</li>
@@ -73,22 +73,22 @@ footer{border-top:1px solid #2A2D52;margin-top:56px;padding-top:20px;font-size:1
 
 <h2>Your choices</h2>
 <ul>
-<li>Turn off the Microsoft Update Catalog, NVIDIA, AMD, motherboard-maker and PC-maker checks in Settings › Updates &amp; Hands-Off › Sources; Fubuki then sends nothing to them.</li>
+<li>Turn off the Microsoft Update Catalog, NVIDIA, AMD, motherboard-maker and PC-maker checks in Settings › Updates &amp; Hands-Off › Sources; Shizuri then sends nothing to them.</li>
 <li>Turn off the daily Game Ready check and security watch in Settings › Alerts.</li>
 <li>Turn off "Help improve driver coverage" when you install, or later in Settings › Updates. "See what's sent" there shows the exact list from your PC.</li>
-<li>Delete everything Fubuki stored by deleting C:\ProgramData\FubukiDriverUpdater.</li>
+<li>Delete everything Shizuri stored by deleting C:\ProgramData\ShizuriDriverUpdater.</li>
 <li>Ask us what we hold about you: at most a list of hardware model IDs that can't be linked back to you. If you're in the EU, UK or California, you have the rights your local law gives you; write to us and we'll help.</li>
 </ul>
 
 <h2>Children</h2>
-<p>Fubuki isn't aimed at children and doesn't knowingly collect information from anyone under 13.</p>
+<p>Shizuri isn't aimed at children and doesn't knowingly collect information from anyone under 13.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the new version and its date go on this page, and the app shows a note after updating.</p>
 
 <h2>Contact</h2>
-<p>Questions: <a href="mailto:support@fubukiworks.com">support@fubukiworks.com</a>. Fubuki Driver Updater is made by Fubuki Works, San Antonio, Texas, USA.</p>
-<footer>© 2026 Fubuki Works · <a href="./">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · support@fubukiworks.com</footer>
+<p>Questions: <a href="mailto:support@fubukiworks.com">support@fubukiworks.com</a>. Shizuri Driver Updater is made by Shizuri Software, San Antonio, Texas, USA.</p>
+<footer>© 2026 Shizuri Software · <a href="./">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · support@fubukiworks.com</footer>
 </main>
 </body>
 </html>

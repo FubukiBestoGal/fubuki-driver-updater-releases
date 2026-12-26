@@ -1,7 +1,7 @@
 {
-  "version": "2.11.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.11.1/FubukiDriverUpdater.exe",
-  "sha256": "D9F6B4CAB40D34A77E08E858479D41BA5A44716B65BCE17887BCA63300C29B6A",
-  "notes": "Stricter redundant check, smarter watchers, Nahimic link.",
-  "released": "2026-12-10"
+  "version": "2.12.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.12.0/ShizuriDriverUpdater.exe",
+  "sha256": "4758BEB0FF05AF27D50820921A01CCB053A8BFDDC2BAC152CF225DB2037DDDFB",
+  "notes": "Now called Shizuri Driver Updater. Your settings, licence, history and backups move over. Fixed: updates failing with \"No such host is known\" after a network driver installed.",
+  "released": "2026-12-26"
 }

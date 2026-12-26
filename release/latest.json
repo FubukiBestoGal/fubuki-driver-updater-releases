@@ -1,7 +1,7 @@
 {
-  "version": "2.12.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.12.1/ShizuriDriverUpdater.exe",
-  "sha256": "CF6C246DCE9F700ECDC50E8FAF906EA0C4A0D0E752FE6B05BB09E86FC8ED2F4F",
-  "notes": "Known-bad driver list: faulty versions are skipped or flagged. Undo now sticks on every plan. Better Update Catalog matching, 14-day watch on new drivers, and many reliability fixes.",
+  "version": "2.12.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.12.2/ShizuriDriverUpdater.exe",
+  "sha256": "A2AA043040D830C1B8C0E926469D2A00124275FCC26708953C367CD01400FB63",
+  "notes": "Gets licences ready for a new key, and corrects the wording about what can be undone.",
   "released": "2026-12-26"
 }

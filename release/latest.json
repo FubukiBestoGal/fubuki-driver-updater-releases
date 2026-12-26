@@ -1,7 +1,7 @@
 {
-  "version": "2.12.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.12.2/ShizuriDriverUpdater.exe",
-  "sha256": "A2AA043040D830C1B8C0E926469D2A00124275FCC26708953C367CD01400FB63",
-  "notes": "Gets licences ready for a new key, and corrects the wording about what can be undone.",
+  "version": "2.13.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.13.0/ShizuriDriverUpdater.exe",
+  "sha256": "BF1D419041F45EFDA90AEEBDF014DE49E1518FAA3C4E7E40E82900544A548806",
+  "notes": "The Free plan has a new look: five simple tabs, Undo you can watch rewind, and one button to clear out old driver copies. History and Settings are simpler too.",
   "released": "2026-12-26"
 }

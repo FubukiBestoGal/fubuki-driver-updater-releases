@@ -22,6 +22,7 @@ UA = "FubukiDriverFeed/1.0 (+https://github.com/FubukiBestoGal/fubuki-driver-upd
 SEARCH = "https://www.catalog.update.microsoft.com/Search.aspx?q="
 MAX_SEARCHES = int(os.environ.get("MAX_SEARCHES", "1500"))
 REFRESH_H = 22
+RULES = 2           # raise when what we keep changes, so everything is looked up again at once
 PAUSE = 1.0
 KEEP_VERSIONS = 3   # per Windows release
 KEEP_COPIES = 3     # of one version, per Windows release
@@ -114,6 +115,8 @@ def main():
     os.makedirs(out, exist_ok=True)
     index_path = os.path.join(out, "_index.json")
     index = json.load(open(index_path)) if os.path.exists(index_path) else {"checked": {}}
+    if index.get("rules") != RULES:
+        index["checked"], index["rules"] = {}, RULES
     shards = {}
     def load_shard(name):
         if name not in shards:

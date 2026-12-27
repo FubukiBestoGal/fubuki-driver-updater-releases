@@ -1,7 +1,7 @@
 {
-  "version": "2.14.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.14.1/ShizuriDriverUpdater.exe",
-  "sha256": "C566F01D83A765955397A747AF10FD20550F13CC9ED7021CAE0434B22CBEFF4C",
-  "notes": "Home on Plus shows the row of counts again: updates, clean-ups, drivers checked, and changes you can undo.",
+  "version": "2.15.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.15.0/ShizuriDriverUpdater.exe",
+  "sha256": "870C5CF0AA25A85445635DA5BD1513F9EF8A02C3913C8E030D1B6B650ADB832C",
+  "notes": "Pro has the new design: Crash Detective, Security watch, Hands-Off updates and Reports. Pages now go in order of importance, with what's worth doing first and paid features as small tiles you can open.",
   "released": "2026-12-26"
 }

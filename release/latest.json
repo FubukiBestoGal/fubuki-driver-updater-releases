@@ -1,7 +1,7 @@
 {
-  "version": "2.13.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.13.1/ShizuriDriverUpdater.exe",
-  "sha256": "245015C903F32056C9C014543E3AD445DA697F7A5AC6D07C55DCF1F9884900EA",
-  "notes": "Pages now fill a big window, headings use the designed font, and small alignment fixes.",
+  "version": "2.14.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.14.0/ShizuriDriverUpdater.exe",
+  "sha256": "CB5775D6FC1F8BCE83434337AC41F9338E7A1C296D89E322629FB4AB5CE72496",
+  "notes": "Plus in the new design: every Plus feature has its own card, and Gaming fixes what slows your games. Prices are now only on the plan page.",
   "released": "2026-12-26"
 }

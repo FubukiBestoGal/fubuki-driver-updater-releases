@@ -1,7 +1,7 @@
 {
-  "version": "2.15.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.15.0/ShizuriDriverUpdater.exe",
-  "sha256": "870C5CF0AA25A85445635DA5BD1513F9EF8A02C3913C8E030D1B6B650ADB832C",
-  "notes": "Pro has the new design: Crash Detective, Security watch, Hands-Off updates and Reports. Pages now go in order of importance, with what's worth doing first and paid features as small tiles you can open.",
+  "version": "2.15.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.15.1/ShizuriDriverUpdater.exe",
+  "sha256": "1B881E4050C944A7678A0008CA6D722F0671F8A89AA2E289F4363178F92CBFC4",
+  "notes": "Fixes a false alarm: Faulty versions now warns only about faults a driver's maker has confirmed. Gaming shows smaller tiles for anything that's fine.",
   "released": "2026-12-26"
 }

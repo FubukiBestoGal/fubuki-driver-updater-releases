@@ -1,7 +1,7 @@
 {
-  "version": "2.14.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.14.0/ShizuriDriverUpdater.exe",
-  "sha256": "CB5775D6FC1F8BCE83434337AC41F9338E7A1C296D89E322629FB4AB5CE72496",
-  "notes": "Plus in the new design: every Plus feature has its own card, and Gaming fixes what slows your games. Prices are now only on the plan page.",
+  "version": "2.14.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.14.1/ShizuriDriverUpdater.exe",
+  "sha256": "C566F01D83A765955397A747AF10FD20550F13CC9ED7021CAE0434B22CBEFF4C",
+  "notes": "Home on Plus shows the row of counts again: updates, clean-ups, drivers checked, and changes you can undo.",
   "released": "2026-12-26"
 }

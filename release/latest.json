@@ -1,7 +1,7 @@
 {
-  "version": "2.16.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.16.0/ShizuriDriverUpdater.exe",
-  "sha256": "BFD3441F46BAAB5D35363D8E625A5F429AFE69BB5999B2441F6409D9D2E01442",
-  "notes": "Max has the new design, so every plan now works the same way. Hardware shows your PC and its parts side by side, and Time Machine, Reinstall Kit and Offline mode are on Fix a problem.",
-  "released": "2026-12-26"
+  "version": "2.16.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-driver-updater-releases/releases/download/v2.16.1/ShizuriDriverUpdater.exe",
+  "sha256": "3ACA5D1766EFA3ECD25458BBF3C4CFE8A9D17746AAA7121CDD79D9116893ACE6",
+  "notes": "Hardware warnings now name the part in trouble, Reinstall Kit instructions point to the right place, and Hardware and Gaming are clearer.",
+  "released": "2026-12-30"
 }
